@@ -1,0 +1,3609 @@
+{
+ "batch_id": "2fc08e093e024ea9ba4826737772580c",
+ "definition": "Speedup = baseline / V5. Positive paired difference or Kerby rank-biserial favors V5.",
+ "primary": "Capped time to solver proof. An unproved run scores the full cap. Two two-sided conditional Wilcoxon tests, Holm within metric.",
+ "sensitivity": "Jointly certified and observed wall comparisons are secondary. Each bootstrap resamples complete instance pairs; networks and overlapping cohorts are fixed.",
+ "ci": "Two-sided 95% percentile intervals; deterministic NumPy PCG64, 10000 resamples per estimand.",
+ "comparisons": [
+  {
+   "n": 30,
+   "nonzero": 29,
+   "zero": 1,
+   "W_plus": 423.0,
+   "W_minus": 12.0,
+   "W": 12.0,
+   "p": 2.60770320892334e-07,
+   "method": "exact_conditional",
+   "rank_biserial": 0.9448275862068966,
+   "baseline": "V0",
+   "metric": "capped_time_to_proof",
+   "bootstrap_replicates": 10000,
+   "difference_effect_seed": 2026120600,
+   "ratio_seed": 2026120601,
+   "median_delta_s": 31.763383737001277,
+   "median_speedup": 6.3215749189917565,
+   "geometric_mean_speedup": 5.881800685411587,
+   "median_speedup_ci95": [
+    4.449110886663508,
+    10.201639936502971
+   ],
+   "geometric_mean_speedup_ci95": [
+    3.787626539382864,
+    8.986145109262152
+   ],
+   "wins": 25,
+   "ties": 1,
+   "losses": 4,
+   "pairs": [
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 4.202184235000459,
+     "v5_s": 1.3835820599997533,
+     "speedup": 3.037177451550079,
+     "delta_s": 2.8186021750007058,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 83.54759213999932,
+     "v5_s": 2.8823963519971585,
+     "speedup": 28.985462766808862,
+     "delta_s": 80.66519578800217,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 20.400404660002096,
+     "v5_s": 3.8363232140000036,
+     "speedup": 5.31769705575232,
+     "delta_s": 16.564081446002092,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 36.62740921300065,
+     "v5_s": 2.0053831139994145,
+     "speedup": 18.26454454378703,
+     "delta_s": 34.62202609900123,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 28.64647305100152,
+     "v5_s": 5.386880706999364,
+     "speedup": 5.317822058650779,
+     "delta_s": 23.259592344002158,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 2.531224876998749,
+     "v5_s": 1.9895688210017397,
+     "speedup": 1.272247961608228,
+     "delta_s": 0.5416560559970094,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 12.607185641998512,
+     "speedup": 14.277571942810393,
+     "delta_s": 167.3928143580015,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 6.130373096999392,
+     "speedup": 29.36199757370458,
+     "delta_s": 173.8696269030006,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 180.0,
+     "speedup": 1.0,
+     "delta_s": 0.0,
+     "baseline_certified": false,
+     "v5_certified": false
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 148.47658463699918,
+     "v5_s": 5.602378316998511,
+     "speedup": 26.50242026435407,
+     "delta_s": 142.87420632000067,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 5.765577103997202,
+     "speedup": 31.2197715429403,
+     "delta_s": 174.2344228960028,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 43.72225254500154,
+     "v5_s": 2.160545134000131,
+     "speedup": 20.23667631698681,
+     "delta_s": 41.56170741100141,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 8.360236189997522,
+     "speedup": 21.530492190562544,
+     "delta_s": 171.63976381000248,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 8.20328708499801,
+     "v5_s": 1.559159930999158,
+     "speedup": 5.261350629849171,
+     "delta_s": 6.644127153998852,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 24.28547597600118,
+     "v5_s": 4.812125213997206,
+     "speedup": 5.046725697278434,
+     "delta_s": 19.473350762003975,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 1.2075569230000838,
+     "v5_s": 1.6880834769981448,
+     "speedup": 0.7153419481052186,
+     "delta_s": -0.480526553998061,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 2.499830185999599,
+     "v5_s": 2.769937690001825,
+     "speedup": 0.9024860721679093,
+     "delta_s": -0.27010750400222605,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 0.7530247609975049,
+     "v5_s": 1.7301332049974008,
+     "speedup": 0.4352409160302985,
+     "delta_s": -0.9771084439998958,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 32.59996109500207,
+     "v5_s": 34.26066819699918,
+     "speedup": 0.9515272996881432,
+     "delta_s": -1.6607071019971045,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 18.198840941000526,
+     "speedup": 9.890739777524757,
+     "delta_s": 161.80115905899947,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 20.66698422099944,
+     "speedup": 8.709543592582051,
+     "delta_s": 159.33301577900056,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 8.004145290000451,
+     "v5_s": 2.718515180000395,
+     "speedup": 2.944307741551507,
+     "delta_s": 5.2856301100000564,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 46.755719945002056,
+     "v5_s": 14.67015425000136,
+     "speedup": 3.1871321288252794,
+     "delta_s": 32.085565695000696,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 27.7016068740013,
+     "speedup": 6.497818008129154,
+     "delta_s": 152.2983931259987,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 46.73508591099744,
+     "speedup": 3.8514960760485817,
+     "delta_s": 133.26491408900256,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 24.090881230000377,
+     "speedup": 7.471706754165804,
+     "delta_s": 155.90911876999962,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 6.2745031580016075,
+     "speedup": 28.687530385645537,
+     "delta_s": 173.7254968419984,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 25.481974449998233,
+     "v5_s": 4.146557932999713,
+     "speedup": 6.145331829854359,
+     "delta_s": 21.33541651699852,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 36.68151811200005,
+     "v5_s": 5.240316332998191,
+     "speedup": 6.999867141801555,
+     "delta_s": 31.441201779001858,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 25.734751610001695,
+     "v5_s": 2.4480050849997497,
+     "speedup": 10.512540095481185,
+     "delta_s": 23.286746525001945,
+     "baseline_certified": true,
+     "v5_certified": true
+    }
+   ],
+   "median_difference_ci95": [
+    18.018716104003033,
+    138.0695602045016
+   ],
+   "rank_biserial_ci95": [
+    0.8150537634408602,
+    0.9956989247311828
+   ],
+   "p_holm": 5.21540641784668e-07,
+   "family_size": 2
+  },
+  {
+   "n": 30,
+   "nonzero": 30,
+   "zero": 0,
+   "W_plus": 348.0,
+   "W_minus": 117.0,
+   "W": 117.0,
+   "p": 0.016431212425231934,
+   "method": "exact_conditional",
+   "rank_biserial": 0.4967741935483871,
+   "baseline": "V4",
+   "metric": "capped_time_to_proof",
+   "bootstrap_replicates": 10000,
+   "difference_effect_seed": 2026120610,
+   "ratio_seed": 2026120611,
+   "median_delta_s": 4.406061242998476,
+   "median_speedup": 1.9373045742181674,
+   "geometric_mean_speedup": 1.8298809448484195,
+   "median_speedup_ci95": [
+    1.332821592259996,
+    2.5152657804894787
+   ],
+   "geometric_mean_speedup_ci95": [
+    1.340456498572276,
+    2.465207235497235
+   ],
+   "wins": 23,
+   "ties": 0,
+   "losses": 7,
+   "pairs": [
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 6.193536423998012,
+     "v5_s": 1.3835820599997533,
+     "speedup": 4.476450369701322,
+     "delta_s": 4.8099543639982585,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 3.181854991998989,
+     "v5_s": 2.8823963519971585,
+     "speedup": 1.103892249167725,
+     "delta_s": 0.29945864000183064,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 5.007086587000231,
+     "v5_s": 3.8363232140000036,
+     "speedup": 1.3051785023555176,
+     "delta_s": 1.1707633730002271,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 5.118991149000067,
+     "v5_s": 2.0053831139994145,
+     "speedup": 2.552625038709467,
+     "delta_s": 3.1136080350006523,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 10.952181428001495,
+     "v5_s": 5.386880706999364,
+     "speedup": 2.0331212112737043,
+     "delta_s": 5.5653007210021315,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 1.5067161589977331,
+     "v5_s": 1.9895688210017397,
+     "speedup": 0.7573078865596153,
+     "delta_s": -0.48285266200400656,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 6.12321626099947,
+     "v5_s": 12.607185641998512,
+     "speedup": 0.48569255937670225,
+     "delta_s": -6.483969380999042,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 15.190491481000208,
+     "v5_s": 6.130373096999392,
+     "speedup": 2.4779065222694903,
+     "delta_s": 9.060118384000816,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 101.24144549599805,
+     "v5_s": 180.0,
+     "speedup": 0.562452474977767,
+     "delta_s": -78.75855450400195,
+     "baseline_certified": true,
+     "v5_certified": false
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 11.950845911000215,
+     "v5_s": 5.602378316998511,
+     "speedup": 2.1331736692503322,
+     "delta_s": 6.348467594001704,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 3.4179373599981773,
+     "v5_s": 5.765577103997202,
+     "speedup": 0.5928179084845755,
+     "delta_s": -2.347639743999025,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 7.807508808000421,
+     "v5_s": 2.160545134000131,
+     "speedup": 3.613675403089241,
+     "delta_s": 5.64696367400029,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 55.82112002299982,
+     "v5_s": 8.360236189997522,
+     "speedup": 6.676978826242512,
+     "delta_s": 47.4608838330023,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 7.3100191010016715,
+     "v5_s": 1.559159930999158,
+     "speedup": 4.688434429120549,
+     "delta_s": 5.750859170002514,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 42.449959609999496,
+     "v5_s": 4.812125213997206,
+     "speedup": 8.821457822112304,
+     "delta_s": 37.63783439600229,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 2.2965779510013817,
+     "v5_s": 1.6880834769981448,
+     "speedup": 1.3604646821644744,
+     "delta_s": 0.608494474003237,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 6.772105812000518,
+     "v5_s": 2.769937690001825,
+     "speedup": 2.4448585383146493,
+     "delta_s": 4.002168121998693,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 5.723962658998062,
+     "v5_s": 1.7301332049974008,
+     "speedup": 3.3083941990505066,
+     "delta_s": 3.993829454000661,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 9.136149343001307,
+     "v5_s": 34.26066819699918,
+     "speedup": 0.2666658248014417,
+     "delta_s": -25.12451885399787,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 34.113145375002205,
+     "v5_s": 18.198840941000526,
+     "speedup": 1.8744680216501057,
+     "delta_s": 15.914304434001679,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 34.13163531199825,
+     "v5_s": 20.66698422099944,
+     "speedup": 1.6515053646442313,
+     "delta_s": 13.464651090998814,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 4.035883823002223,
+     "v5_s": 2.718515180000395,
+     "speedup": 1.4845912403555666,
+     "delta_s": 1.3173686430018279,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 10.115069614999811,
+     "v5_s": 14.67015425000136,
+     "speedup": 0.6894998813662012,
+     "delta_s": -4.555084635001549,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 40.34959927000091,
+     "v5_s": 27.7016068740013,
+     "speedup": 1.4565797375411491,
+     "delta_s": 12.647992395999609,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 32.33333192400096,
+     "v5_s": 46.73508591099744,
+     "speedup": 0.6918427835048113,
+     "delta_s": -14.401753986996482,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 27.954415840002184,
+     "v5_s": 24.090881230000377,
+     "speedup": 1.1603733202250213,
+     "delta_s": 3.863534610001807,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 30.235264190003363,
+     "v5_s": 6.2745031580016075,
+     "speedup": 4.8187503342707885,
+     "delta_s": 23.960761032001756,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 17.552815250001004,
+     "v5_s": 4.146557932999713,
+     "speedup": 4.233105031599765,
+     "delta_s": 13.406257317001291,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 10.481372214999283,
+     "v5_s": 5.240316332998191,
+     "speedup": 2.0001411267862292,
+     "delta_s": 5.241055882001092,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 19.008545061002224,
+     "v5_s": 2.4480050849997497,
+     "speedup": 7.764912408670167,
+     "delta_s": 16.560539976002474,
+     "baseline_certified": true,
+     "v5_certified": true
+    }
+   ],
+   "median_difference_ci95": [
+    1.2440660080010275,
+    6.348467594001704
+   ],
+   "rank_biserial_ci95": [
+    0.11397849462365592,
+    0.8408602150537634
+   ],
+   "p_holm": 0.016431212425231934,
+   "family_size": 2
+  },
+  {
+   "n": 19,
+   "nonzero": 19,
+   "zero": 0,
+   "W_plus": 178.0,
+   "W_minus": 12.0,
+   "W": 12.0,
+   "p": 0.00026702880859375,
+   "method": "exact_conditional",
+   "rank_biserial": 0.8736842105263158,
+   "baseline": "V0",
+   "metric": "jointly_certified",
+   "bootstrap_replicates": 10000,
+   "difference_effect_seed": 2026120700,
+   "ratio_seed": 2026120701,
+   "median_delta_s": 19.473350762003975,
+   "median_speedup": 5.261350629849171,
+   "geometric_mean_speedup": 4.266131910100181,
+   "median_speedup_ci95": [
+    2.944307741551507,
+    6.999867141801555
+   ],
+   "geometric_mean_speedup_ci95": [
+    2.4430045120245603,
+    7.296601101127668
+   ],
+   "wins": 15,
+   "ties": 0,
+   "losses": 4,
+   "pairs": [
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 4.202184235000459,
+     "v5_s": 1.3835820599997533,
+     "speedup": 3.037177451550079,
+     "delta_s": 2.8186021750007058,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 83.54759213999932,
+     "v5_s": 2.8823963519971585,
+     "speedup": 28.985462766808862,
+     "delta_s": 80.66519578800217,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 20.400404660002096,
+     "v5_s": 3.8363232140000036,
+     "speedup": 5.31769705575232,
+     "delta_s": 16.564081446002092,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 36.62740921300065,
+     "v5_s": 2.0053831139994145,
+     "speedup": 18.26454454378703,
+     "delta_s": 34.62202609900123,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 28.64647305100152,
+     "v5_s": 5.386880706999364,
+     "speedup": 5.317822058650779,
+     "delta_s": 23.259592344002158,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 2.531224876998749,
+     "v5_s": 1.9895688210017397,
+     "speedup": 1.272247961608228,
+     "delta_s": 0.5416560559970094,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 148.47658463699918,
+     "v5_s": 5.602378316998511,
+     "speedup": 26.50242026435407,
+     "delta_s": 142.87420632000067,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 43.72225254500154,
+     "v5_s": 2.160545134000131,
+     "speedup": 20.23667631698681,
+     "delta_s": 41.56170741100141,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 8.20328708499801,
+     "v5_s": 1.559159930999158,
+     "speedup": 5.261350629849171,
+     "delta_s": 6.644127153998852,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 24.28547597600118,
+     "v5_s": 4.812125213997206,
+     "speedup": 5.046725697278434,
+     "delta_s": 19.473350762003975,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 1.2075569230000838,
+     "v5_s": 1.6880834769981448,
+     "speedup": 0.7153419481052186,
+     "delta_s": -0.480526553998061,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 2.499830185999599,
+     "v5_s": 2.769937690001825,
+     "speedup": 0.9024860721679093,
+     "delta_s": -0.27010750400222605,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 0.7530247609975049,
+     "v5_s": 1.7301332049974008,
+     "speedup": 0.4352409160302985,
+     "delta_s": -0.9771084439998958,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 32.59996109500207,
+     "v5_s": 34.26066819699918,
+     "speedup": 0.9515272996881432,
+     "delta_s": -1.6607071019971045,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 8.004145290000451,
+     "v5_s": 2.718515180000395,
+     "speedup": 2.944307741551507,
+     "delta_s": 5.2856301100000564,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 46.755719945002056,
+     "v5_s": 14.67015425000136,
+     "speedup": 3.1871321288252794,
+     "delta_s": 32.085565695000696,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 25.481974449998233,
+     "v5_s": 4.146557932999713,
+     "speedup": 6.145331829854359,
+     "delta_s": 21.33541651699852,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 36.68151811200005,
+     "v5_s": 5.240316332998191,
+     "speedup": 6.999867141801555,
+     "delta_s": 31.441201779001858,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 25.734751610001695,
+     "v5_s": 2.4480050849997497,
+     "speedup": 10.512540095481185,
+     "delta_s": 23.286746525001945,
+     "baseline_certified": true,
+     "v5_certified": true
+    }
+   ],
+   "median_difference_ci95": [
+    2.8186021750007058,
+    31.441201779001858
+   ],
+   "rank_biserial_ci95": [
+    0.6210526315789474,
+    0.9894736842105263
+   ],
+   "p_holm": 0.0005340576171875,
+   "family_size": 2
+  },
+  {
+   "n": 29,
+   "nonzero": 29,
+   "zero": 0,
+   "W_plus": 348.0,
+   "W_minus": 87.0,
+   "W": 87.0,
+   "p": 0.0037983879446983337,
+   "method": "exact_conditional",
+   "rank_biserial": 0.6,
+   "baseline": "V4",
+   "metric": "jointly_certified",
+   "bootstrap_replicates": 10000,
+   "difference_effect_seed": 2026120710,
+   "ratio_seed": 2026120711,
+   "median_delta_s": 4.8099543639982585,
+   "median_speedup": 2.0001411267862292,
+   "geometric_mean_speedup": 1.9058539996817339,
+   "median_speedup_ci95": [
+    1.3604646821644744,
+    2.552625038709467
+   ],
+   "geometric_mean_speedup_ci95": [
+    1.397776769577189,
+    2.5866215645797372
+   ],
+   "wins": 23,
+   "ties": 0,
+   "losses": 6,
+   "pairs": [
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 6.193536423998012,
+     "v5_s": 1.3835820599997533,
+     "speedup": 4.476450369701322,
+     "delta_s": 4.8099543639982585,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 3.181854991998989,
+     "v5_s": 2.8823963519971585,
+     "speedup": 1.103892249167725,
+     "delta_s": 0.29945864000183064,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 5.007086587000231,
+     "v5_s": 3.8363232140000036,
+     "speedup": 1.3051785023555176,
+     "delta_s": 1.1707633730002271,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 5.118991149000067,
+     "v5_s": 2.0053831139994145,
+     "speedup": 2.552625038709467,
+     "delta_s": 3.1136080350006523,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 10.952181428001495,
+     "v5_s": 5.386880706999364,
+     "speedup": 2.0331212112737043,
+     "delta_s": 5.5653007210021315,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 1.5067161589977331,
+     "v5_s": 1.9895688210017397,
+     "speedup": 0.7573078865596153,
+     "delta_s": -0.48285266200400656,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 6.12321626099947,
+     "v5_s": 12.607185641998512,
+     "speedup": 0.48569255937670225,
+     "delta_s": -6.483969380999042,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 15.190491481000208,
+     "v5_s": 6.130373096999392,
+     "speedup": 2.4779065222694903,
+     "delta_s": 9.060118384000816,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 11.950845911000215,
+     "v5_s": 5.602378316998511,
+     "speedup": 2.1331736692503322,
+     "delta_s": 6.348467594001704,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 3.4179373599981773,
+     "v5_s": 5.765577103997202,
+     "speedup": 0.5928179084845755,
+     "delta_s": -2.347639743999025,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 7.807508808000421,
+     "v5_s": 2.160545134000131,
+     "speedup": 3.613675403089241,
+     "delta_s": 5.64696367400029,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 55.82112002299982,
+     "v5_s": 8.360236189997522,
+     "speedup": 6.676978826242512,
+     "delta_s": 47.4608838330023,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 7.3100191010016715,
+     "v5_s": 1.559159930999158,
+     "speedup": 4.688434429120549,
+     "delta_s": 5.750859170002514,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 42.449959609999496,
+     "v5_s": 4.812125213997206,
+     "speedup": 8.821457822112304,
+     "delta_s": 37.63783439600229,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 2.2965779510013817,
+     "v5_s": 1.6880834769981448,
+     "speedup": 1.3604646821644744,
+     "delta_s": 0.608494474003237,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 6.772105812000518,
+     "v5_s": 2.769937690001825,
+     "speedup": 2.4448585383146493,
+     "delta_s": 4.002168121998693,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 5.723962658998062,
+     "v5_s": 1.7301332049974008,
+     "speedup": 3.3083941990505066,
+     "delta_s": 3.993829454000661,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 9.136149343001307,
+     "v5_s": 34.26066819699918,
+     "speedup": 0.2666658248014417,
+     "delta_s": -25.12451885399787,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 34.113145375002205,
+     "v5_s": 18.198840941000526,
+     "speedup": 1.8744680216501057,
+     "delta_s": 15.914304434001679,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 34.13163531199825,
+     "v5_s": 20.66698422099944,
+     "speedup": 1.6515053646442313,
+     "delta_s": 13.464651090998814,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 4.035883823002223,
+     "v5_s": 2.718515180000395,
+     "speedup": 1.4845912403555666,
+     "delta_s": 1.3173686430018279,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 10.115069614999811,
+     "v5_s": 14.67015425000136,
+     "speedup": 0.6894998813662012,
+     "delta_s": -4.555084635001549,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 40.34959927000091,
+     "v5_s": 27.7016068740013,
+     "speedup": 1.4565797375411491,
+     "delta_s": 12.647992395999609,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 32.33333192400096,
+     "v5_s": 46.73508591099744,
+     "speedup": 0.6918427835048113,
+     "delta_s": -14.401753986996482,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 27.954415840002184,
+     "v5_s": 24.090881230000377,
+     "speedup": 1.1603733202250213,
+     "delta_s": 3.863534610001807,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 30.235264190003363,
+     "v5_s": 6.2745031580016075,
+     "speedup": 4.8187503342707885,
+     "delta_s": 23.960761032001756,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 17.552815250001004,
+     "v5_s": 4.146557932999713,
+     "speedup": 4.233105031599765,
+     "delta_s": 13.406257317001291,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 10.481372214999283,
+     "v5_s": 5.240316332998191,
+     "speedup": 2.0001411267862292,
+     "delta_s": 5.241055882001092,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 19.008545061002224,
+     "v5_s": 2.4480050849997497,
+     "speedup": 7.764912408670167,
+     "delta_s": 16.560539976002474,
+     "baseline_certified": true,
+     "v5_certified": true
+    }
+   ],
+   "median_difference_ci95": [
+    1.3173686430018279,
+    6.348467594001704
+   ],
+   "rank_biserial_ci95": [
+    0.24597701149425288,
+    0.903448275862069
+   ],
+   "p_holm": 0.0037983879446983337,
+   "family_size": 2
+  },
+  {
+   "n": 30,
+   "nonzero": 29,
+   "zero": 1,
+   "W_plus": 423.0,
+   "W_minus": 12.0,
+   "W": 12.0,
+   "p": 2.60770320892334e-07,
+   "method": "exact_conditional",
+   "rank_biserial": 0.9448275862068966,
+   "baseline": "V0",
+   "metric": "observed_wall_time",
+   "bootstrap_replicates": 10000,
+   "difference_effect_seed": 2026120800,
+   "ratio_seed": 2026120801,
+   "median_delta_s": 31.763383737001277,
+   "median_speedup": 6.3215749189917565,
+   "geometric_mean_speedup": 5.881800685411587,
+   "median_speedup_ci95": [
+    4.449110886663508,
+    10.512540095481185
+   ],
+   "geometric_mean_speedup_ci95": [
+    3.778412744155167,
+    9.070401623747204
+   ],
+   "wins": 25,
+   "ties": 1,
+   "losses": 4,
+   "pairs": [
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 4.202184235000459,
+     "v5_s": 1.3835820599997533,
+     "speedup": 3.037177451550079,
+     "delta_s": 2.8186021750007058,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 83.54759213999932,
+     "v5_s": 2.8823963519971585,
+     "speedup": 28.985462766808862,
+     "delta_s": 80.66519578800217,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 20.400404660002096,
+     "v5_s": 3.8363232140000036,
+     "speedup": 5.31769705575232,
+     "delta_s": 16.564081446002092,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 36.62740921300065,
+     "v5_s": 2.0053831139994145,
+     "speedup": 18.26454454378703,
+     "delta_s": 34.62202609900123,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 28.64647305100152,
+     "v5_s": 5.386880706999364,
+     "speedup": 5.317822058650779,
+     "delta_s": 23.259592344002158,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 2.531224876998749,
+     "v5_s": 1.9895688210017397,
+     "speedup": 1.272247961608228,
+     "delta_s": 0.5416560559970094,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 12.607185641998512,
+     "speedup": 14.277571942810393,
+     "delta_s": 167.3928143580015,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 6.130373096999392,
+     "speedup": 29.36199757370458,
+     "delta_s": 173.8696269030006,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 180.0,
+     "speedup": 1.0,
+     "delta_s": 0.0,
+     "baseline_certified": false,
+     "v5_certified": false
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 148.47658463699918,
+     "v5_s": 5.602378316998511,
+     "speedup": 26.50242026435407,
+     "delta_s": 142.87420632000067,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 5.765577103997202,
+     "speedup": 31.2197715429403,
+     "delta_s": 174.2344228960028,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 43.72225254500154,
+     "v5_s": 2.160545134000131,
+     "speedup": 20.23667631698681,
+     "delta_s": 41.56170741100141,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 8.360236189997522,
+     "speedup": 21.530492190562544,
+     "delta_s": 171.63976381000248,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 8.20328708499801,
+     "v5_s": 1.559159930999158,
+     "speedup": 5.261350629849171,
+     "delta_s": 6.644127153998852,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 24.28547597600118,
+     "v5_s": 4.812125213997206,
+     "speedup": 5.046725697278434,
+     "delta_s": 19.473350762003975,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 1.2075569230000838,
+     "v5_s": 1.6880834769981448,
+     "speedup": 0.7153419481052186,
+     "delta_s": -0.480526553998061,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 2.499830185999599,
+     "v5_s": 2.769937690001825,
+     "speedup": 0.9024860721679093,
+     "delta_s": -0.27010750400222605,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 0.7530247609975049,
+     "v5_s": 1.7301332049974008,
+     "speedup": 0.4352409160302985,
+     "delta_s": -0.9771084439998958,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 32.59996109500207,
+     "v5_s": 34.26066819699918,
+     "speedup": 0.9515272996881432,
+     "delta_s": -1.6607071019971045,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 18.198840941000526,
+     "speedup": 9.890739777524757,
+     "delta_s": 161.80115905899947,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 20.66698422099944,
+     "speedup": 8.709543592582051,
+     "delta_s": 159.33301577900056,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 8.004145290000451,
+     "v5_s": 2.718515180000395,
+     "speedup": 2.944307741551507,
+     "delta_s": 5.2856301100000564,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 46.755719945002056,
+     "v5_s": 14.67015425000136,
+     "speedup": 3.1871321288252794,
+     "delta_s": 32.085565695000696,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 27.7016068740013,
+     "speedup": 6.497818008129154,
+     "delta_s": 152.2983931259987,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 46.73508591099744,
+     "speedup": 3.8514960760485817,
+     "delta_s": 133.26491408900256,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 24.090881230000377,
+     "speedup": 7.471706754165804,
+     "delta_s": 155.90911876999962,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 180.0,
+     "v5_s": 6.2745031580016075,
+     "speedup": 28.687530385645537,
+     "delta_s": 173.7254968419984,
+     "baseline_certified": false,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 25.481974449998233,
+     "v5_s": 4.146557932999713,
+     "speedup": 6.145331829854359,
+     "delta_s": 21.33541651699852,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 36.68151811200005,
+     "v5_s": 5.240316332998191,
+     "speedup": 6.999867141801555,
+     "delta_s": 31.441201779001858,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 25.734751610001695,
+     "v5_s": 2.4480050849997497,
+     "speedup": 10.512540095481185,
+     "delta_s": 23.286746525001945,
+     "baseline_certified": true,
+     "v5_certified": true
+    }
+   ],
+   "median_difference_ci95": [
+    18.018716104003033,
+    138.0695602045016
+   ],
+   "rank_biserial_ci95": [
+    0.8177322358356841,
+    0.9956989247311828
+   ],
+   "p_holm": 5.21540641784668e-07,
+   "family_size": 2
+  },
+  {
+   "n": 30,
+   "nonzero": 30,
+   "zero": 0,
+   "W_plus": 348.0,
+   "W_minus": 117.0,
+   "W": 117.0,
+   "p": 0.016431212425231934,
+   "method": "exact_conditional",
+   "rank_biserial": 0.4967741935483871,
+   "baseline": "V4",
+   "metric": "observed_wall_time",
+   "bootstrap_replicates": 10000,
+   "difference_effect_seed": 2026120810,
+   "ratio_seed": 2026120811,
+   "median_delta_s": 4.406061242998476,
+   "median_speedup": 1.9373045742181674,
+   "geometric_mean_speedup": 1.8298809448484195,
+   "median_speedup_ci95": [
+    1.332821592259996,
+    2.552625038709467
+   ],
+   "geometric_mean_speedup_ci95": [
+    1.344503323393458,
+    2.504467170963172
+   ],
+   "wins": 23,
+   "ties": 0,
+   "losses": 7,
+   "pairs": [
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 6.193536423998012,
+     "v5_s": 1.3835820599997533,
+     "speedup": 4.476450369701322,
+     "delta_s": 4.8099543639982585,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 3.181854991998989,
+     "v5_s": 2.8823963519971585,
+     "speedup": 1.103892249167725,
+     "delta_s": 0.29945864000183064,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 5.007086587000231,
+     "v5_s": 3.8363232140000036,
+     "speedup": 1.3051785023555176,
+     "delta_s": 1.1707633730002271,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 5.118991149000067,
+     "v5_s": 2.0053831139994145,
+     "speedup": 2.552625038709467,
+     "delta_s": 3.1136080350006523,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 10.952181428001495,
+     "v5_s": 5.386880706999364,
+     "speedup": 2.0331212112737043,
+     "delta_s": 5.5653007210021315,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Winterswijk_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 1.5067161589977331,
+     "v5_s": 1.9895688210017397,
+     "speedup": 0.7573078865596153,
+     "delta_s": -0.48285266200400656,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 6.12321626099947,
+     "v5_s": 12.607185641998512,
+     "speedup": 0.48569255937670225,
+     "delta_s": -6.483969380999042,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 15.190491481000208,
+     "v5_s": 6.130373096999392,
+     "speedup": 2.4779065222694903,
+     "delta_s": 9.060118384000816,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 101.24144549599805,
+     "v5_s": 180.0,
+     "speedup": 0.562452474977767,
+     "delta_s": -78.75855450400195,
+     "baseline_certified": true,
+     "v5_certified": false
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 11.950845911000215,
+     "v5_s": 5.602378316998511,
+     "speedup": 2.1331736692503322,
+     "delta_s": 6.348467594001704,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 3.4179373599981773,
+     "v5_s": 5.765577103997202,
+     "speedup": 0.5928179084845755,
+     "delta_s": -2.347639743999025,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Manhattan_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 7.807508808000421,
+     "v5_s": 2.160545134000131,
+     "speedup": 3.613675403089241,
+     "delta_s": 5.64696367400029,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 55.82112002299982,
+     "v5_s": 8.360236189997522,
+     "speedup": 6.676978826242512,
+     "delta_s": 47.4608838330023,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 7.3100191010016715,
+     "v5_s": 1.559159930999158,
+     "speedup": 4.688434429120549,
+     "delta_s": 5.750859170002514,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 42.449959609999496,
+     "v5_s": 4.812125213997206,
+     "speedup": 8.821457822112304,
+     "delta_s": 37.63783439600229,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 2.2965779510013817,
+     "v5_s": 1.6880834769981448,
+     "speedup": 1.3604646821644744,
+     "delta_s": 0.608494474003237,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 6.772105812000518,
+     "v5_s": 2.769937690001825,
+     "speedup": 2.4448585383146493,
+     "delta_s": 4.002168121998693,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Amsterdam_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 5.723962658998062,
+     "v5_s": 1.7301332049974008,
+     "speedup": 3.3083941990505066,
+     "delta_s": 3.993829454000661,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 9.136149343001307,
+     "v5_s": 34.26066819699918,
+     "speedup": 0.2666658248014417,
+     "delta_s": -25.12451885399787,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 34.113145375002205,
+     "v5_s": 18.198840941000526,
+     "speedup": 1.8744680216501057,
+     "delta_s": 15.914304434001679,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 34.13163531199825,
+     "v5_s": 20.66698422099944,
+     "speedup": 1.6515053646442313,
+     "delta_s": 13.464651090998814,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 4.035883823002223,
+     "v5_s": 2.718515180000395,
+     "speedup": 1.4845912403555666,
+     "delta_s": 1.3173686430018279,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 10.115069614999811,
+     "v5_s": 14.67015425000136,
+     "speedup": 0.6894998813662012,
+     "delta_s": -4.555084635001549,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Utrecht_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 40.34959927000091,
+     "v5_s": 27.7016068740013,
+     "speedup": 1.4565797375411491,
+     "delta_s": 12.647992395999609,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 32.33333192400096,
+     "v5_s": 46.73508591099744,
+     "speedup": 0.6918427835048113,
+     "delta_s": -14.401753986996482,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 27.954415840002184,
+     "v5_s": 24.090881230000377,
+     "speedup": 1.1603733202250213,
+     "delta_s": 3.863534610001807,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Unif_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 30.235264190003363,
+     "v5_s": 6.2745031580016075,
+     "speedup": 4.8187503342707885,
+     "delta_s": 23.960761032001756,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "baseline_s": 17.552815250001004,
+     "v5_s": 4.146557932999713,
+     "speedup": 4.233105031599765,
+     "delta_s": 13.406257317001291,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261131_20_25_0.5_None_None_None",
+     "baseline_s": 10.481372214999283,
+     "v5_s": 5.240316332998191,
+     "speedup": 2.0001411267862292,
+     "delta_s": 5.241055882001092,
+     "baseline_certified": true,
+     "v5_certified": true
+    },
+    {
+     "id": "4_Rotterdam_Prox_Unit_20261132_20_25_0.5_None_None_None",
+     "baseline_s": 19.008545061002224,
+     "v5_s": 2.4480050849997497,
+     "speedup": 7.764912408670167,
+     "delta_s": 16.560539976002474,
+     "baseline_certified": true,
+     "v5_certified": true
+    }
+   ],
+   "median_difference_ci95": [
+    1.2440660080010275,
+    6.049663382002109
+   ],
+   "rank_biserial_ci95": [
+    0.10967741935483871,
+    0.8451612903225807
+   ],
+   "p_holm": 0.016431212425231934,
+   "family_size": 2
+  }
+ ],
+ "frontier": {
+  "Urban Esc": {
+   "cases": 15,
+   "methods": {
+    "Naive-Benders": {
+     "certified": 15,
+     "zero_ip": 0,
+     "median_capped_time_s": 2.4157950330009044,
+     "median_interval_width": 0,
+     "median_phase_s": {
+      "kernel": 0.0,
+      "root_lp": 0.0,
+      "rounding": 0.0,
+      "master": 1.3124804430008226,
+      "separation": 0.3885101730011229,
+      "replay": 0.008933722998335725,
+      "greedy": 0.0,
+      "initial_split": 0.0,
+      "other": 0.09053112800029339
+     }
+    },
+    "V4": {
+     "certified": 15,
+     "zero_ip": 0,
+     "median_capped_time_s": 8.56633666199923,
+     "median_interval_width": 0,
+     "median_phase_s": {
+      "kernel": 0.7426830370022799,
+      "root_lp": 6.945272573997499,
+      "rounding": 0.0,
+      "master": 0.2604551930016896,
+      "separation": 0.11732807300359127,
+      "replay": 0.017913390998728573,
+      "greedy": 0.0,
+      "initial_split": 0.0,
+      "other": 0.6149760919979599
+     }
+    },
+    "V5": {
+     "certified": 15,
+     "zero_ip": 11,
+     "median_capped_time_s": 4.216835811999772,
+     "median_interval_width": 0,
+     "median_phase_s": {
+      "kernel": 0.6995408850016247,
+      "root_lp": 0.6786200339993229,
+      "rounding": 0.173140967002837,
+      "master": 0.0,
+      "separation": 0.045392813997750636,
+      "replay": 1.0977218159969198,
+      "greedy": 0.6577551119989948,
+      "initial_split": 0.06972175400005654,
+      "other": 0.012042471000313526
+     }
+    }
+   },
+   "jointly_certified": 15,
+   "median_joint_v4_speedup": 3.399411942532179,
+   "median_capped_v4_speedup": 3.399411942532179,
+   "narrower": 0,
+   "equal_width": 15,
+   "wider": 0,
+   "strict_containment_v4_in_v2": 0,
+   "median_width_reduction": 0,
+   "pairs": [
+    {
+     "id": "5a_Amsterdam_Esc_Unit_20261130_20_10_0.5_None_None_None",
+     "v2_interval": [
+      6,
+      6
+     ],
+     "v2_native_interval": [
+      6,
+      6
+     ],
+     "v4_interval": [
+      6,
+      6
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 1.8464695533040092,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Amsterdam_Esc_Unit_20261130_20_25_0.5_None_None_None",
+     "v2_interval": [
+      6,
+      6
+     ],
+     "v2_native_interval": [
+      6,
+      6
+     ],
+     "v4_interval": [
+      6,
+      6
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 8.127935508398886,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Amsterdam_Esc_Unit_20261130_20_50_0.5_None_None_None",
+     "v2_interval": [
+      6,
+      6
+     ],
+     "v2_native_interval": [
+      6,
+      6
+     ],
+     "v4_interval": [
+      6,
+      6
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 3.427886350195373,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Amsterdam_Esc_Unit_20261130_20_100_0.5_None_None_None",
+     "v2_interval": [
+      8,
+      8
+     ],
+     "v2_native_interval": [
+      8,
+      8
+     ],
+     "v4_interval": [
+      8,
+      8
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 3.5979232206225316,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Amsterdam_Esc_Unit_20261130_20_200_0.5_None_None_None",
+     "v2_interval": [
+      8,
+      8
+     ],
+     "v2_native_interval": [
+      8,
+      8
+     ],
+     "v4_interval": [
+      8,
+      8
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 2.1323575592968504,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Utrecht_Esc_Unit_20261130_20_10_0.5_None_None_None",
+     "v2_interval": [
+      6,
+      6
+     ],
+     "v2_native_interval": [
+      6,
+      6
+     ],
+     "v4_interval": [
+      6,
+      6
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 3.399411942532179,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Utrecht_Esc_Unit_20261130_20_25_0.5_None_None_None",
+     "v2_interval": [
+      7,
+      7
+     ],
+     "v2_native_interval": [
+      7,
+      7
+     ],
+     "v4_interval": [
+      7,
+      7
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 2.6639554552240203,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Utrecht_Esc_Unit_20261130_20_50_0.5_None_None_None",
+     "v2_interval": [
+      8,
+      8
+     ],
+     "v2_native_interval": [
+      8,
+      8
+     ],
+     "v4_interval": [
+      8,
+      8
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 2.1425479772867777,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Utrecht_Esc_Unit_20261130_20_100_0.5_None_None_None",
+     "v2_interval": [
+      10,
+      10
+     ],
+     "v2_native_interval": [
+      10,
+      10
+     ],
+     "v4_interval": [
+      10,
+      10
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 4.648338152293448,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Utrecht_Esc_Unit_20261130_20_200_0.5_None_None_None",
+     "v2_interval": [
+      10,
+      10
+     ],
+     "v2_native_interval": [
+      10,
+      10
+     ],
+     "v4_interval": [
+      10,
+      10
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 3.75935442012261,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Rotterdam_Esc_Unit_20261130_20_10_0.5_None_None_None",
+     "v2_interval": [
+      6,
+      6
+     ],
+     "v2_native_interval": [
+      6,
+      6
+     ],
+     "v4_interval": [
+      6,
+      6
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 1.6649639717901619,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Rotterdam_Esc_Unit_20261130_20_25_0.5_None_None_None",
+     "v2_interval": [
+      6,
+      6
+     ],
+     "v2_native_interval": [
+      6,
+      6
+     ],
+     "v4_interval": [
+      6,
+      6
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 3.7227955624235842,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Rotterdam_Esc_Unit_20261130_20_50_0.5_None_None_None",
+     "v2_interval": [
+      6,
+      6
+     ],
+     "v2_native_interval": [
+      6,
+      6
+     ],
+     "v4_interval": [
+      6,
+      6
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 0.8282039656517209,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Rotterdam_Esc_Unit_20261130_20_100_0.5_None_None_None",
+     "v2_interval": [
+      6,
+      6
+     ],
+     "v2_native_interval": [
+      6,
+      6
+     ],
+     "v4_interval": [
+      6,
+      6
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 1.2992505295315493,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Rotterdam_Esc_Unit_20261130_20_200_0.5_None_None_None",
+     "v2_interval": [
+      6,
+      6
+     ],
+     "v2_native_interval": [
+      6,
+      6
+     ],
+     "v4_interval": [
+      6,
+      6
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 4.9372860355347505,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    }
+   ]
+  },
+  "Urban Prox": {
+   "cases": 9,
+   "methods": {
+    "Naive-Benders": {
+     "certified": 5,
+     "zero_ip": 0,
+     "median_capped_time_s": 120.31205295100153,
+     "median_interval_width": 0,
+     "median_phase_s": {
+      "kernel": 0.0,
+      "root_lp": 0.0,
+      "rounding": 0.0,
+      "master": 119.04756770898894,
+      "separation": 0.8476280200011388,
+      "replay": 0.0010655559999577235,
+      "greedy": 0.0,
+      "initial_split": 0.0,
+      "other": 0.07323212000119383
+     }
+    },
+    "V4": {
+     "certified": 6,
+     "zero_ip": 0,
+     "median_capped_time_s": 67.52789437300089,
+     "median_interval_width": 0,
+     "median_phase_s": {
+      "kernel": 0.6896963219987811,
+      "root_lp": 19.62487919799969,
+      "rounding": 0.0,
+      "master": 26.16990116800298,
+      "separation": 0.13680437600123696,
+      "replay": 0.007215645997348474,
+      "greedy": 0.0,
+      "initial_split": 0.0,
+      "other": 0.5613136770043639
+     }
+    },
+    "V5": {
+     "certified": 6,
+     "zero_ip": 2,
+     "median_capped_time_s": 61.99177809500179,
+     "median_interval_width": 0,
+     "median_phase_s": {
+      "kernel": 0.8293721500012907,
+      "root_lp": 4.48354175699933,
+      "rounding": 2.835349760000099,
+      "master": 40.74660853300156,
+      "separation": 0.057658431000163546,
+      "replay": 0.655212643003324,
+      "greedy": 0.8141920460002439,
+      "initial_split": 0.22370236900314922,
+      "other": 0.010678888000256848
+     }
+    }
+   },
+   "jointly_certified": 6,
+   "median_joint_v4_speedup": 1.2818651798297922,
+   "median_capped_v4_speedup": 1.1134932440720364,
+   "narrower": 3,
+   "equal_width": 6,
+   "wider": 0,
+   "strict_containment_v4_in_v2": 2,
+   "median_width_reduction": 0,
+   "pairs": [
+    {
+     "id": "5a_Amsterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "v2_interval": [
+      23,
+      23
+     ],
+     "v2_native_interval": [
+      23,
+      23
+     ],
+     "v4_interval": [
+      23,
+      23
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 1.1134932440720364,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Amsterdam_Prox_Unit_20261130_20_50_0.5_None_None_None",
+     "v2_interval": [
+      44,
+      44
+     ],
+     "v2_native_interval": [
+      44,
+      44
+     ],
+     "v4_interval": [
+      44,
+      44
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 1.6244321296271083,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Amsterdam_Prox_Unit_20261130_20_100_0.5_None_None_None",
+     "v2_interval": [
+      77,
+      77
+     ],
+     "v2_native_interval": [
+      77,
+      77
+     ],
+     "v4_interval": [
+      77,
+      77
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 0.5518311360614979,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Utrecht_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "v2_interval": [
+      27,
+      27
+     ],
+     "v2_native_interval": [
+      27,
+      27
+     ],
+     "v4_interval": [
+      27,
+      27
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 1.4177053557156774,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Utrecht_Prox_Unit_20261130_20_50_0.5_None_None_None",
+     "v2_interval": [
+      47,
+      47
+     ],
+     "v2_native_interval": [
+      47,
+      47
+     ],
+     "v4_interval": [
+      47,
+      47
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 1.2486531087134551,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Utrecht_Prox_Unit_20261130_20_100_0.5_None_None_None",
+     "v2_interval": [
+      70,
+      114
+     ],
+     "v2_native_interval": [
+      70,
+      114
+     ],
+     "v4_interval": [
+      68,
+      73
+     ],
+     "width_reduction": 39,
+     "lower_change": -2,
+     "upper_reduction": 41,
+     "v4_capped_speedup": 1.0,
+     "jointly_certified": false,
+     "v4_subset": false,
+     "v2_subset": false
+    },
+    {
+     "id": "5a_Rotterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+     "v2_interval": [
+      33,
+      33
+     ],
+     "v2_native_interval": [
+      33,
+      33
+     ],
+     "v4_interval": [
+      33,
+      33
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 1.3150772509461293,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5a_Rotterdam_Prox_Unit_20261130_20_50_0.5_None_None_None",
+     "v2_interval": [
+      59,
+      95
+     ],
+     "v2_native_interval": [
+      59,
+      95
+     ],
+     "v4_interval": [
+      59,
+      61
+     ],
+     "width_reduction": 34,
+     "lower_change": 0,
+     "upper_reduction": 34,
+     "v4_capped_speedup": 1.0,
+     "jointly_certified": false,
+     "v4_subset": true,
+     "v2_subset": false
+    },
+    {
+     "id": "5a_Rotterdam_Prox_Unit_20261130_20_100_0.5_None_None_None",
+     "v2_interval": [
+      87,
+      161
+     ],
+     "v2_native_interval": [
+      2,
+      161
+     ],
+     "v4_interval": [
+      88,
+      111
+     ],
+     "width_reduction": 51,
+     "lower_change": 1,
+     "upper_reduction": 50,
+     "v4_capped_speedup": 1.0,
+     "jointly_certified": false,
+     "v4_subset": true,
+     "v2_subset": false
+    }
+   ]
+  },
+  "Grid Esc": {
+   "cases": 6,
+   "methods": {
+    "Naive-Benders": {
+     "certified": 4,
+     "zero_ip": 0,
+     "median_capped_time_s": 80.902716310502,
+     "median_interval_width": 0.0,
+     "median_phase_s": {
+      "kernel": 0.0,
+      "root_lp": 0.0,
+      "rounding": 0.0,
+      "master": 80.35951659100101,
+      "separation": 0.5598725815034413,
+      "replay": 0.003173910999976215,
+      "greedy": 0.0,
+      "initial_split": 0.0,
+      "other": 0.019619308000983438
+     }
+    },
+    "V4": {
+     "certified": 4,
+     "zero_ip": 0,
+     "median_capped_time_s": 6.21829586900094,
+     "median_interval_width": 0.0,
+     "median_phase_s": {
+      "kernel": 0.09434473449982761,
+      "root_lp": 5.556149426500269,
+      "rounding": 0.0,
+      "master": 0.3379265675011993,
+      "separation": 0.0351864519980154,
+      "replay": 0.00444764399981068,
+      "greedy": 0.0,
+      "initial_split": 0.0,
+      "other": 0.18632331500157306
+     }
+    },
+    "V5": {
+     "certified": 4,
+     "zero_ip": 3,
+     "median_capped_time_s": 6.373754838499735,
+     "median_interval_width": 0.0,
+     "median_phase_s": {
+      "kernel": 0.1624698454997997,
+      "root_lp": 5.583230479500344,
+      "rounding": 0.06358968450149405,
+      "master": 0.33874183199986874,
+      "separation": 0.011719832498783944,
+      "replay": 0.09586832799868716,
+      "greedy": 0.18679474700002174,
+      "initial_split": 0.10494878950157727,
+      "other": 0.004143120497246855
+     }
+    }
+   },
+   "jointly_certified": 4,
+   "median_joint_v4_speedup": 1.3681988422849196,
+   "median_capped_v4_speedup": 1.066741015439462,
+   "narrower": 2,
+   "equal_width": 4,
+   "wider": 0,
+   "strict_containment_v4_in_v2": 1,
+   "median_width_reduction": 0.0,
+   "pairs": [
+    {
+     "id": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_10_3",
+     "v2_interval": [
+      9,
+      9
+     ],
+     "v2_native_interval": [
+      9,
+      9
+     ],
+     "v4_interval": [
+      9,
+      9
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 1.1334820308789244,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_15_3",
+     "v2_interval": [
+      9,
+      9
+     ],
+     "v2_native_interval": [
+      9,
+      9
+     ],
+     "v4_interval": [
+      9,
+      9
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 1.8890287308136373,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_20_3",
+     "v2_interval": [
+      12,
+      12
+     ],
+     "v2_native_interval": [
+      12,
+      12
+     ],
+     "v4_interval": [
+      12,
+      12
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 0.3379341998705769,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_30_3",
+     "v2_interval": [
+      15,
+      15
+     ],
+     "v2_native_interval": [
+      15,
+      15
+     ],
+     "v4_interval": [
+      15,
+      15
+     ],
+     "width_reduction": 0,
+     "lower_change": 0,
+     "upper_reduction": 0,
+     "v4_capped_speedup": 1.6029156536909146,
+     "jointly_certified": true,
+     "v4_subset": true,
+     "v2_subset": true
+    },
+    {
+     "id": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_40_3",
+     "v2_interval": [
+      22,
+      54
+     ],
+     "v2_native_interval": [
+      2,
+      54
+     ],
+     "v4_interval": [
+      22,
+      30
+     ],
+     "width_reduction": 24,
+     "lower_change": 0,
+     "upper_reduction": 24,
+     "v4_capped_speedup": 1.0,
+     "jointly_certified": false,
+     "v4_subset": true,
+     "v2_subset": false
+    },
+    {
+     "id": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_50_3",
+     "v2_interval": [
+      25,
+      81
+     ],
+     "v2_native_interval": [
+      2,
+      81
+     ],
+     "v4_interval": [
+      24,
+      30
+     ],
+     "width_reduction": 50,
+     "lower_change": -1,
+     "upper_reduction": 51,
+     "v4_capped_speedup": 1.0,
+     "jointly_certified": false,
+     "v4_subset": false,
+     "v2_subset": false
+    }
+   ]
+  },
+  "Grid Prox": {
+   "cases": 3,
+   "methods": {
+    "Naive-Benders": {
+     "certified": 0,
+     "zero_ip": 0,
+     "median_capped_time_s": 240.0,
+     "median_interval_width": 738,
+     "median_phase_s": {
+      "kernel": 0.0,
+      "root_lp": 0.0,
+      "rounding": 0.0,
+      "master": 239.72618552100903,
+      "separation": 0.2550137969919888,
+      "replay": 0.0,
+      "greedy": 0.0,
+      "initial_split": 0.0,
+      "other": 0.01686194899957627
+     }
+    },
+    "V4": {
+     "certified": 0,
+     "zero_ip": 0,
+     "median_capped_time_s": 240.0,
+     "median_interval_width": 14,
+     "median_phase_s": {
+      "kernel": 0.06997210500048823,
+      "root_lp": 18.541694038998685,
+      "rounding": 0.0,
+      "master": 221.22134900899982,
+      "separation": 0.019508924000547267,
+      "replay": 0.0,
+      "greedy": 0.0,
+      "initial_split": 0.0,
+      "other": 0.11790018499959842
+     }
+    },
+    "V5": {
+     "certified": 0,
+     "zero_ip": 0,
+     "median_capped_time_s": 240.0,
+     "median_interval_width": 4,
+     "median_phase_s": {
+      "kernel": 0.04550601400114829,
+      "root_lp": 2.831709071997466,
+      "rounding": 0.22919924900270416,
+      "master": 236.73897011499866,
+      "separation": 0.00398191299973405,
+      "replay": 0.03329187200142769,
+      "greedy": 0.05614945200068178,
+      "initial_split": 0.021342967000236968,
+      "other": 0.0036373849980009254
+     }
+    }
+   },
+   "jointly_certified": 0,
+   "median_joint_v4_speedup": null,
+   "median_capped_v4_speedup": 1.0,
+   "narrower": 3,
+   "equal_width": 0,
+   "wider": 0,
+   "strict_containment_v4_in_v2": 3,
+   "median_width_reduction": 11,
+   "pairs": [
+    {
+     "id": "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_2",
+     "v2_interval": [
+      29,
+      50
+     ],
+     "v2_native_interval": [
+      2,
+      50
+     ],
+     "v4_interval": [
+      29,
+      33
+     ],
+     "width_reduction": 17,
+     "lower_change": 0,
+     "upper_reduction": 17,
+     "v4_capped_speedup": 1.0,
+     "jointly_certified": false,
+     "v4_subset": true,
+     "v2_subset": false
+    },
+    {
+     "id": "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_3",
+     "v2_interval": [
+      21,
+      35
+     ],
+     "v2_native_interval": [
+      2,
+      35
+     ],
+     "v4_interval": [
+      21,
+      24
+     ],
+     "width_reduction": 11,
+     "lower_change": 0,
+     "upper_reduction": 11,
+     "v4_capped_speedup": 1.0,
+     "jointly_certified": false,
+     "v4_subset": true,
+     "v2_subset": false
+    },
+    {
+     "id": "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_4",
+     "v2_interval": [
+      19,
+      28
+     ],
+     "v2_native_interval": [
+      19,
+      28
+     ],
+     "v4_interval": [
+      19,
+      24
+     ],
+     "width_reduction": 4,
+     "lower_change": 0,
+     "upper_reduction": 4,
+     "v4_capped_speedup": 1.0,
+     "jointly_certified": false,
+     "v4_subset": true,
+     "v2_subset": false
+    }
+   ]
+  }
+ },
+ "frontier_all": {
+  "cases": 33,
+  "methods": {
+   "Naive-Benders": {
+    "certified": 24,
+    "zero_ip": 0,
+    "median_capped_time_s": 8.538125615999888,
+    "median_interval_width": 0,
+    "median_phase_s": {
+     "kernel": 0.0,
+     "root_lp": 0.0,
+     "rounding": 0.0,
+     "master": 6.623036741999385,
+     "separation": 0.48337320900100167,
+     "replay": 0.0034075969997502398,
+     "greedy": 0.0,
+     "initial_split": 0.0,
+     "other": 0.06316000400329358
+    }
+   },
+   "V4": {
+    "certified": 25,
+    "zero_ip": 0,
+    "median_capped_time_s": 12.163454909001302,
+    "median_interval_width": 0,
+    "median_phase_s": {
+     "kernel": 0.6815214509988436,
+     "root_lp": 8.388423415999569,
+     "rounding": 0.0,
+     "master": 0.6680383649982105,
+     "separation": 0.06886957300230279,
+     "replay": 0.007801304000167875,
+     "greedy": 0.0,
+     "initial_split": 0.0,
+     "other": 0.3569751460017869
+    }
+   },
+   "V5": {
+    "certified": 25,
+    "zero_ip": 16,
+    "median_capped_time_s": 6.721113642001001,
+    "median_interval_width": 0,
+    "median_phase_s": {
+     "kernel": 0.6977825899994059,
+     "root_lp": 2.1639061140012927,
+     "rounding": 0.24958046800020384,
+     "master": 0.19067267100035679,
+     "separation": 0.024577232001320226,
+     "replay": 0.5787260170000081,
+     "greedy": 0.41369343399856007,
+     "initial_split": 0.11758396200093557,
+     "other": 0.00968056700003217
+    }
+   }
+  },
+  "jointly_certified": 25,
+  "median_joint_v4_speedup": 1.8464695533040092,
+  "median_capped_v4_speedup": 1.4177053557156774,
+  "narrower": 8,
+  "equal_width": 25,
+  "wider": 0,
+  "strict_containment_v4_in_v2": 6,
+  "median_width_reduction": 0,
+  "pairs": [
+   {
+    "id": "5a_Amsterdam_Esc_Unit_20261130_20_10_0.5_None_None_None",
+    "v2_interval": [
+     6,
+     6
+    ],
+    "v2_native_interval": [
+     6,
+     6
+    ],
+    "v4_interval": [
+     6,
+     6
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 1.8464695533040092,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Amsterdam_Esc_Unit_20261130_20_25_0.5_None_None_None",
+    "v2_interval": [
+     6,
+     6
+    ],
+    "v2_native_interval": [
+     6,
+     6
+    ],
+    "v4_interval": [
+     6,
+     6
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 8.127935508398886,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Amsterdam_Esc_Unit_20261130_20_50_0.5_None_None_None",
+    "v2_interval": [
+     6,
+     6
+    ],
+    "v2_native_interval": [
+     6,
+     6
+    ],
+    "v4_interval": [
+     6,
+     6
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 3.427886350195373,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Amsterdam_Esc_Unit_20261130_20_100_0.5_None_None_None",
+    "v2_interval": [
+     8,
+     8
+    ],
+    "v2_native_interval": [
+     8,
+     8
+    ],
+    "v4_interval": [
+     8,
+     8
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 3.5979232206225316,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Amsterdam_Esc_Unit_20261130_20_200_0.5_None_None_None",
+    "v2_interval": [
+     8,
+     8
+    ],
+    "v2_native_interval": [
+     8,
+     8
+    ],
+    "v4_interval": [
+     8,
+     8
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 2.1323575592968504,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Amsterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+    "v2_interval": [
+     23,
+     23
+    ],
+    "v2_native_interval": [
+     23,
+     23
+    ],
+    "v4_interval": [
+     23,
+     23
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 1.1134932440720364,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Amsterdam_Prox_Unit_20261130_20_50_0.5_None_None_None",
+    "v2_interval": [
+     44,
+     44
+    ],
+    "v2_native_interval": [
+     44,
+     44
+    ],
+    "v4_interval": [
+     44,
+     44
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 1.6244321296271083,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Amsterdam_Prox_Unit_20261130_20_100_0.5_None_None_None",
+    "v2_interval": [
+     77,
+     77
+    ],
+    "v2_native_interval": [
+     77,
+     77
+    ],
+    "v4_interval": [
+     77,
+     77
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 0.5518311360614979,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Utrecht_Esc_Unit_20261130_20_10_0.5_None_None_None",
+    "v2_interval": [
+     6,
+     6
+    ],
+    "v2_native_interval": [
+     6,
+     6
+    ],
+    "v4_interval": [
+     6,
+     6
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 3.399411942532179,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Utrecht_Esc_Unit_20261130_20_25_0.5_None_None_None",
+    "v2_interval": [
+     7,
+     7
+    ],
+    "v2_native_interval": [
+     7,
+     7
+    ],
+    "v4_interval": [
+     7,
+     7
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 2.6639554552240203,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Utrecht_Esc_Unit_20261130_20_50_0.5_None_None_None",
+    "v2_interval": [
+     8,
+     8
+    ],
+    "v2_native_interval": [
+     8,
+     8
+    ],
+    "v4_interval": [
+     8,
+     8
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 2.1425479772867777,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Utrecht_Esc_Unit_20261130_20_100_0.5_None_None_None",
+    "v2_interval": [
+     10,
+     10
+    ],
+    "v2_native_interval": [
+     10,
+     10
+    ],
+    "v4_interval": [
+     10,
+     10
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 4.648338152293448,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Utrecht_Esc_Unit_20261130_20_200_0.5_None_None_None",
+    "v2_interval": [
+     10,
+     10
+    ],
+    "v2_native_interval": [
+     10,
+     10
+    ],
+    "v4_interval": [
+     10,
+     10
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 3.75935442012261,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Utrecht_Prox_Unit_20261130_20_25_0.5_None_None_None",
+    "v2_interval": [
+     27,
+     27
+    ],
+    "v2_native_interval": [
+     27,
+     27
+    ],
+    "v4_interval": [
+     27,
+     27
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 1.4177053557156774,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Utrecht_Prox_Unit_20261130_20_50_0.5_None_None_None",
+    "v2_interval": [
+     47,
+     47
+    ],
+    "v2_native_interval": [
+     47,
+     47
+    ],
+    "v4_interval": [
+     47,
+     47
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 1.2486531087134551,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Utrecht_Prox_Unit_20261130_20_100_0.5_None_None_None",
+    "v2_interval": [
+     70,
+     114
+    ],
+    "v2_native_interval": [
+     70,
+     114
+    ],
+    "v4_interval": [
+     68,
+     73
+    ],
+    "width_reduction": 39,
+    "lower_change": -2,
+    "upper_reduction": 41,
+    "v4_capped_speedup": 1.0,
+    "jointly_certified": false,
+    "v4_subset": false,
+    "v2_subset": false
+   },
+   {
+    "id": "5a_Rotterdam_Esc_Unit_20261130_20_10_0.5_None_None_None",
+    "v2_interval": [
+     6,
+     6
+    ],
+    "v2_native_interval": [
+     6,
+     6
+    ],
+    "v4_interval": [
+     6,
+     6
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 1.6649639717901619,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Rotterdam_Esc_Unit_20261130_20_25_0.5_None_None_None",
+    "v2_interval": [
+     6,
+     6
+    ],
+    "v2_native_interval": [
+     6,
+     6
+    ],
+    "v4_interval": [
+     6,
+     6
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 3.7227955624235842,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Rotterdam_Esc_Unit_20261130_20_50_0.5_None_None_None",
+    "v2_interval": [
+     6,
+     6
+    ],
+    "v2_native_interval": [
+     6,
+     6
+    ],
+    "v4_interval": [
+     6,
+     6
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 0.8282039656517209,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Rotterdam_Esc_Unit_20261130_20_100_0.5_None_None_None",
+    "v2_interval": [
+     6,
+     6
+    ],
+    "v2_native_interval": [
+     6,
+     6
+    ],
+    "v4_interval": [
+     6,
+     6
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 1.2992505295315493,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Rotterdam_Esc_Unit_20261130_20_200_0.5_None_None_None",
+    "v2_interval": [
+     6,
+     6
+    ],
+    "v2_native_interval": [
+     6,
+     6
+    ],
+    "v4_interval": [
+     6,
+     6
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 4.9372860355347505,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Rotterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+    "v2_interval": [
+     33,
+     33
+    ],
+    "v2_native_interval": [
+     33,
+     33
+    ],
+    "v4_interval": [
+     33,
+     33
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 1.3150772509461293,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5a_Rotterdam_Prox_Unit_20261130_20_50_0.5_None_None_None",
+    "v2_interval": [
+     59,
+     95
+    ],
+    "v2_native_interval": [
+     59,
+     95
+    ],
+    "v4_interval": [
+     59,
+     61
+    ],
+    "width_reduction": 34,
+    "lower_change": 0,
+    "upper_reduction": 34,
+    "v4_capped_speedup": 1.0,
+    "jointly_certified": false,
+    "v4_subset": true,
+    "v2_subset": false
+   },
+   {
+    "id": "5a_Rotterdam_Prox_Unit_20261130_20_100_0.5_None_None_None",
+    "v2_interval": [
+     87,
+     161
+    ],
+    "v2_native_interval": [
+     2,
+     161
+    ],
+    "v4_interval": [
+     88,
+     111
+    ],
+    "width_reduction": 51,
+    "lower_change": 1,
+    "upper_reduction": 50,
+    "v4_capped_speedup": 1.0,
+    "jointly_certified": false,
+    "v4_subset": true,
+    "v2_subset": false
+   },
+   {
+    "id": "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_2",
+    "v2_interval": [
+     29,
+     50
+    ],
+    "v2_native_interval": [
+     2,
+     50
+    ],
+    "v4_interval": [
+     29,
+     33
+    ],
+    "width_reduction": 17,
+    "lower_change": 0,
+    "upper_reduction": 17,
+    "v4_capped_speedup": 1.0,
+    "jointly_certified": false,
+    "v4_subset": true,
+    "v2_subset": false
+   },
+   {
+    "id": "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_3",
+    "v2_interval": [
+     21,
+     35
+    ],
+    "v2_native_interval": [
+     2,
+     35
+    ],
+    "v4_interval": [
+     21,
+     24
+    ],
+    "width_reduction": 11,
+    "lower_change": 0,
+    "upper_reduction": 11,
+    "v4_capped_speedup": 1.0,
+    "jointly_certified": false,
+    "v4_subset": true,
+    "v2_subset": false
+   },
+   {
+    "id": "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_4",
+    "v2_interval": [
+     19,
+     28
+    ],
+    "v2_native_interval": [
+     19,
+     28
+    ],
+    "v4_interval": [
+     19,
+     24
+    ],
+    "width_reduction": 4,
+    "lower_change": 0,
+    "upper_reduction": 4,
+    "v4_capped_speedup": 1.0,
+    "jointly_certified": false,
+    "v4_subset": true,
+    "v2_subset": false
+   },
+   {
+    "id": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_10_3",
+    "v2_interval": [
+     9,
+     9
+    ],
+    "v2_native_interval": [
+     9,
+     9
+    ],
+    "v4_interval": [
+     9,
+     9
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 1.1334820308789244,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_15_3",
+    "v2_interval": [
+     9,
+     9
+    ],
+    "v2_native_interval": [
+     9,
+     9
+    ],
+    "v4_interval": [
+     9,
+     9
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 1.8890287308136373,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_20_3",
+    "v2_interval": [
+     12,
+     12
+    ],
+    "v2_native_interval": [
+     12,
+     12
+    ],
+    "v4_interval": [
+     12,
+     12
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 0.3379341998705769,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_30_3",
+    "v2_interval": [
+     15,
+     15
+    ],
+    "v2_native_interval": [
+     15,
+     15
+    ],
+    "v4_interval": [
+     15,
+     15
+    ],
+    "width_reduction": 0,
+    "lower_change": 0,
+    "upper_reduction": 0,
+    "v4_capped_speedup": 1.6029156536909146,
+    "jointly_certified": true,
+    "v4_subset": true,
+    "v2_subset": true
+   },
+   {
+    "id": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_40_3",
+    "v2_interval": [
+     22,
+     54
+    ],
+    "v2_native_interval": [
+     2,
+     54
+    ],
+    "v4_interval": [
+     22,
+     30
+    ],
+    "width_reduction": 24,
+    "lower_change": 0,
+    "upper_reduction": 24,
+    "v4_capped_speedup": 1.0,
+    "jointly_certified": false,
+    "v4_subset": true,
+    "v2_subset": false
+   },
+   {
+    "id": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_50_3",
+    "v2_interval": [
+     25,
+     81
+    ],
+    "v2_native_interval": [
+     2,
+     81
+    ],
+    "v4_interval": [
+     24,
+     30
+    ],
+    "width_reduction": 50,
+    "lower_change": -1,
+    "upper_reduction": 51,
+    "v4_capped_speedup": 1.0,
+    "jointly_certified": false,
+    "v4_subset": false,
+    "v2_subset": false
+   }
+  ]
+ },
+ "adaptive_schedule": {
+  "A": {
+   "exits": {
+    "small_gap": 7,
+    "closed": 16,
+    "full_and_repair": 7
+   },
+   "thresholds_executed": {
+    "1": 19,
+    "2": 4,
+    "8": 7
+   },
+   "residual_repairs": 7
+  },
+  "B": {
+   "exits": {
+    "small_gap": 3,
+    "closed": 12,
+    "full_and_repair": 15,
+    "closed_before_rounding": 3
+   },
+   "thresholds_executed": {
+    "0": 3,
+    "1": 14,
+    "6": 1,
+    "8": 15
+   },
+   "residual_repairs": 15
+  }
+ },
+ "ablation_zero_ip_transitions": [
+  {
+   "archived_v3": false,
+   "fresh_v4": false,
+   "count": 11
+  },
+  {
+   "archived_v3": false,
+   "fresh_v4": true,
+   "count": 0
+  },
+  {
+   "archived_v3": true,
+   "fresh_v4": false,
+   "count": 3
+  },
+  {
+   "archived_v3": true,
+   "fresh_v4": true,
+   "count": 16
+  }
+ ]
+}

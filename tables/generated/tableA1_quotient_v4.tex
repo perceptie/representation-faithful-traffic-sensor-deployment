@@ -1,0 +1,33 @@
+\begin{table}[tbp]
+\tbl{Exact canonical quotient $\Pi_{\mathrm{PSCC}}$ vs.\ whole-site consolidation (R3) across five cities and four candidate footprint radii ($500$ OD envelopes verified with zero extra local merges).}
+{\scriptsize\setlength{\tabcolsep}{3.2pt}\renewcommand{\arraystretch}{0.94}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+City & $r$ (m) & Total & Multi-port & Full-PSCC & Partial-PSCC & R3 ports & $\Pi_{\mathrm{PSCC}}$ ports & $\Pi_{\mathrm{PSCC}}$ arcs \\
+ &  & ports & sites & sites & sites & removed & removed & removed \\
+\midrule
+Winterswijk & 15 & 3\,205 & 522 & 184 & 21 & 217 & 239 & 494 \\
+Winterswijk & 20 & 3\,474 & 695 & 245 & 40 & 282 & 323 & 666 \\
+Winterswijk & 30 & 4\,024 & 1\,044 & 318 & 87 & 354 & 447 & 916 \\
+Winterswijk & 50 & 5\,288 & 1\,662 & 282 & 203 & 316 & 523 & 1\,060 \\
+Manhattan & 15 & 6\,175 & 1\,012 & 5 & 3 & 5 & 8 & 16 \\
+Manhattan & 20 & 6\,783 & 1\,329 & 11 & 5 & 11 & 16 & 32 \\
+Manhattan & 30 & 7\,631 & 1\,595 & 19 & 8 & 19 & 27 & 54 \\
+Manhattan & 50 & 11\,977 & 3\,101 & 18 & 67 & 22 & 94 & 188 \\
+Amsterdam & 15 & 11\,282 & 3\,484 & 0 & 0 & 0 & 0 & 0 \\
+Amsterdam & 20 & 12\,613 & 3\,893 & 1 & 0 & 1 & 1 & 2 \\
+Amsterdam & 30 & 14\,266 & 4\,208 & 1 & 2 & 1 & 3 & 6 \\
+Amsterdam & 50 & 16\,081 & 4\,337 & 1 & 0 & 1 & 1 & 2 \\
+Utrecht & 15 & 9\,647 & 1\,946 & 222 & 55 & 266 & 325 & 660 \\
+Utrecht & 20 & 10\,793 & 2\,528 & 320 & 87 & 388 & 479 & 980 \\
+Utrecht & 30 & 13\,123 & 3\,605 & 420 & 214 & 515 & 741 & 1\,508 \\
+Utrecht & 50 & 17\,595 & 5\,201 & 292 & 440 & 330 & 793 & 1\,606 \\
+Rotterdam & 15 & 16\,970 & 3\,906 & 178 & 55 & 221 & 276 & 552 \\
+Rotterdam & 20 & 18\,935 & 4\,821 & 282 & 98 & 340 & 440 & 880 \\
+Rotterdam & 30 & 22\,507 & 6\,250 & 390 & 220 & 461 & 687 & 1\,374 \\
+Rotterdam & 50 & 29\,425 & 8\,426 & 308 & 467 & 344 & 826 & 1\,652 \\
+\bottomrule
+\end{tabular}}
+\tabnote{``Full-PSCC'' counts multi-port sites whose entire port set forms a single private SCC; ``Partial-PSCC'' counts multi-port sites with a proper nontrivial private-SCC subset that whole-site R3 misses but canonical $\Pi_{\mathrm{PSCC}}$ merges safely. Across all 500 OD envelope occurrences (25 ODs $\times$ 20 configurations, yielding 36 deduplicated materialized envelope checks), restricting global $\Pi_{\mathrm{PSCC}}$ to $P[W_q]$ yields zero extra merges, numerically confirming Corollary~1.}
+\label{tab:A1_quotient}
+\end{table}

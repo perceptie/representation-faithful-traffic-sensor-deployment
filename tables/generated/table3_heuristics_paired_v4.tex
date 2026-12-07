@@ -1,0 +1,28 @@
+\begin{table}[tbp]
+\tbl{Physical deployment heuristics and paired hub-distortion tests across all five cities (250/250 jointly certified instances).}
+{\scriptsize\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{lcccccc}
+\toprule
+\multicolumn{7}{l}{\textbf{Panel A: Physical Min-Cost ratios ($c(S)/z_P^\star$) across 90/90 certified instances ($r=20$\,m)}} \\
+\midrule
+Method & Med. & IQR & Mean & Max & Exact & Beats Hub-Opt \\
+\midrule
+PACE-Opt & 1.00$\times$ & [1.00, 1.00] & 1.00$\times$ & 1.00$\times$ & 90/90 & Exact ref. \\
+Hub-Opt & 1.04$\times$ & [1.00, 1.14] & 1.11$\times$ & 1.76$\times$ & 39/90 & 51/90 > P \\
+Port-Split & 1.24$\times$ & [1.11, 1.56] & 1.79$\times$ & 8.09$\times$ & 12/90 & 17/90 (11/15 Prox-H) \\
+PACE-Greedy & 1.86$\times$ & [1.39, 2.55] & 2.02$\times$ & 4.50$\times$ & 6/90 & 4/90 \\
+OD-Freq & 1.92$\times$ & [1.46, 2.39] & 2.22$\times$ & 7.31$\times$ & 6/90 & 3/90 \\
+Degree & 2.50$\times$ & [1.80, 3.33] & 3.34$\times$ & 14.75$\times$ & 0/90 & 2/90 \\
+\midrule
+\multicolumn{7}{l}{\textbf{Panel B: Paired Hub-Opt vs.\ physical tests (10\,000-resample 95\% CI; Holm $p$; 5-city sign $p$)}} \\
+\midrule
+Contrast & Pos./$n$ & Med.\ (rel.) & 95\% CI (abs.) & Max (rel.) & Holm $p$ & City med./mean $p$ \\
+\midrule
+Min-Cost ($n{=}90$) & 51/90 & 1.0 (4.10\%) & [0.0, 1.5] & 75.68\% & $3.19\times 10^{-9}$ & 0.250 / 0.0625 \\
+Equal Max-Cov ($n{=}80$) & 27/80 & 0 (0.00\%) & [0, 0] & 8 (85.71\%) & $4.47\times 10^{-8}$ & 0.500 / 0.125 \\
+Gravity Max-Cov ($n{=}80$) & 49/80 & 49 (2.38\%) & [4.0, 79.5] & 857 (81.44\%) & $1.42\times 10^{-14}$ & 0.250 / 0.0625 \\
+\bottomrule
+\end{tabular}}
+\tabnote{In Panel A, ``Prox-H'' denotes the 15 \textit{Prox-Hetero} cases where \texttt{Port-Split} beats exact \texttt{Hub-Opt} on 11/15 instances. In Panel B, ``City med./mean $p$'' reports the primary two-sided exact binomial sign test over five city medians ($0.25, 0.50, 0.25$) alongside the five-city mean sensitivity ($0.0625, 0.125, 0.0625$; minimum attainable $p = 0.0625$ for five concordant cities). Because $z_Q^\star \ge z_P^\star$ and physical optimal coverage weakly dominates hub deployment by Theorem~3, all three contrasts have Kerby $r_{\mathrm{rb}} = 1.000$ on nonzero differences; the 90 Min-Cost and 80 Max-Cov cohorts each reuse 45 distinct OD query hashes across cost/budget regimes. In Gravity Max-Cov, the max absolute loss (857/2\,473 = 34.65\%, Rotterdam Esc-Unit, seed 20261131, $B=2$) and max relative loss (566/695 = 81.44\%, Rotterdam Esc-Hetero, seed 20261130, $B=2$) arise on distinct instances.}
+\label{tab:heuristics_paired}
+\end{table}

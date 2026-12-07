@@ -1,0 +1,18 @@
+\begin{table}[tbp]
+\tbl{Detour-bounded route-set interception across five cities and two heterogeneous workloads ($250/250$ core optima and $150/150$ exact physical repairs certified; $r = 20$\,m; $R = 20$\,m for \texttt{edge-drop}/\texttt{cluster-absorb}, $R = 0$\,m for \texttt{snap-nearest}).}
+{\footnotesize\setlength{\tabcolsep}{2.7pt}
+\begin{tabular}{lcccccccc}
+\toprule
+Detour & Hub & Med.\ & Max & \texttt{absorb} & Med.\ net & \texttt{snap} & Med.\ net & \texttt{edge-drop} \\
+tol.\ $\theta$ & $>1$ & $z_Q^\star/z_P^\star$ & $z_Q^\star/z_P^\star$ & cost.\,\&\,leak & \texttt{absorb}/$P$ & false ec. & \texttt{snap}/$P$ & phys.\ leaks \\
+\midrule
+1.15 (+15\%) & 9/10 & 1.29$\times$ & 1.68$\times$ & 6/10 & 1.24$\times$ & 10/10 & 1.24$\times$ & 0/250 \\
+1.30 (+30\%) & 8/10 & 1.26$\times$ & 1.76$\times$ & 5/10 & 1.21$\times$ & 10/10 & 1.27$\times$ & 0/250 \\
+1.50 (+50\%) & 9/10 & 1.30$\times$ & 1.67$\times$ & 5/10 & 1.15$\times$ & 10/10 & 1.25$\times$ & 0/250 \\
+2.00 (+100\%) & 9/10 & 1.23$\times$ & 1.67$\times$ & 5/10 & 1.23$\times$ & 10/10 & 1.25$\times$ & 0/250 \\
+$\infty$ & 9/10 & 1.23$\times$ & 1.76$\times$ & 5/10 & 1.22$\times$ & 10/10 & 1.27$\times$ & 0/250 \\
+\bottomrule
+\end{tabular}}
+\tabnote{Each row pools 10 five-city instances (5 cities $\times$ \{Prox-Hetero, Esc-Hetero\}) across five representations ($P, Q$, \texttt{edge-drop}, \texttt{cluster-absorb}, \texttt{snap-nearest}). All 250 model plans and all 150 repaired unions passed independent physical replay with zero discrepancies; the $\theta=\infty$ row agrees identically across all 50 distinct overlapping cells (20 physical/hub overlaps with Suite~1 and 50 spatial/baseline overlaps with Suite~2).}
+\label{tab:detour}
+\end{table}

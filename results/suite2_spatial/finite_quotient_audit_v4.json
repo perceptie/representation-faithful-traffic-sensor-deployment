@@ -1,0 +1,237 @@
+{
+  "c11_compile_flags": [
+    "-std=c11",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "c11_compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0",
+  "c11_fresh_counts": [
+    {
+      "block_on_any_deleted_conservative_only": 0,
+      "block_on_any_deleted_exact": 4096,
+      "block_on_any_deleted_incomparable": 44218,
+      "block_on_any_deleted_optimistic_only": 13126,
+      "candidate_partitions_orbit_representatives": 39022,
+      "candidate_partitions_weighted": 733184,
+      "colours": 52,
+      "cpu_seconds": 0.004057,
+      "exact_partitions_weighted": 413628,
+      "exact_strict_coarsenings": 0,
+      "graph_colour_cases": 212992,
+      "graph_partition_pairs": 61440,
+      "labelled_graphs": 4096,
+      "n": 4,
+      "orbits": 218,
+      "partial_cases": 12483,
+      "partitions": 15,
+      "refinement_iff_exact_discrepancies": 0,
+      "strict_coarsenings_weighted": 235412,
+      "survival_projection_violations": 0,
+      "surviving_pair_plan_tests": 4915200
+    },
+    {
+      "block_on_any_deleted_conservative_only": 0,
+      "block_on_any_deleted_exact": 1048576,
+      "block_on_any_deleted_incomparable": 43565736,
+      "block_on_any_deleted_optimistic_only": 9911640,
+      "candidate_partitions_orbit_representatives": 11289400,
+      "candidate_partitions_weighted": 1232076800,
+      "colours": 203,
+      "cpu_seconds": 1.277877,
+      "exact_partitions_weighted": 642407183,
+      "exact_strict_coarsenings": 0,
+      "graph_colour_cases": 212860928,
+      "graph_partition_pairs": 54525952,
+      "labelled_graphs": 1048576,
+      "n": 5,
+      "orbits": 9608,
+      "partial_cases": 20949320,
+      "partitions": 52,
+      "refinement_iff_exact_discrepancies": 0,
+      "strict_coarsenings_weighted": 341191717,
+      "survival_projection_violations": 0,
+      "surviving_pair_plan_tests": 13086228480
+    }
+  ],
+  "c11_matches_fresh_reference": true,
+  "c11_skeleton_and_radius": {
+    "minimal_skeleton": {
+      "configurations": 27693,
+      "witnesses": 0
+    },
+    "radius_reversal": [
+      {
+        "R": 0,
+        "optimal_cost": 1,
+        "physical_leaks": 0,
+        "plan": "A"
+      },
+      {
+        "R": 15,
+        "optimal_cost": 3,
+        "physical_leaks": 0,
+        "plan": "C"
+      },
+      {
+        "R": 20,
+        "optimal_cost": 3,
+        "physical_leaks": 0,
+        "plan": "C"
+      },
+      {
+        "R": 30,
+        "optimal_cost": 1,
+        "physical_leaks": 1,
+        "plan": "B"
+      },
+      {
+        "R": 50,
+        "optimal_cost": 3,
+        "physical_leaks": 0,
+        "plan": "C"
+      }
+    ]
+  },
+  "c11_source_sha256": {
+    "audit.c": "64d5c8027766b08da445df937b3f8e49db1cada6c12c47b37a97f9bd55300573",
+    "skeleton.c": "e2b72f706ba0abb9bcdc9daf1c0851ec0384c55b6c5d6ae37964cd071ce23757"
+  },
+  "counting": "Labeled graph counts recovered by weighting graph-isomorphism orbits.",
+  "endpoints": {
+    "OD_plan_tests": 10400,
+    "endpoint_conventions": 2,
+    "random_graphs": 52
+  },
+  "fixture": [
+    {
+      "cost": 0,
+      "hybrid_intercepted": 0,
+      "physical_intercepted": 0,
+      "plan": "empty"
+    },
+    {
+      "cost": 1,
+      "hybrid_intercepted": 0,
+      "physical_intercepted": 1,
+      "plan": "A"
+    },
+    {
+      "cost": 2,
+      "hybrid_intercepted": 1,
+      "physical_intercepted": 0,
+      "plan": "B"
+    },
+    {
+      "cost": 3,
+      "hybrid_intercepted": 1,
+      "physical_intercepted": 1,
+      "plan": "AB"
+    }
+  ],
+  "minimal_skeleton": {
+    "configurations": 27693,
+    "witnesses": 0
+  },
+  "minimality_scope": "Four road vertices, one protected OD, simple skeleton, at most three roads, each with a nonempty direction set and two ordered nonempty site footprints. The separate four-road fixture supplies the positive example.",
+  "pair_plan_tests_total": 13091143680,
+  "radius_reversal": [
+    {
+      "R": 0,
+      "optimal_cost": 1,
+      "physical_leaks": 0,
+      "plan": "A"
+    },
+    {
+      "R": 15,
+      "optimal_cost": 3,
+      "physical_leaks": 0,
+      "plan": "C"
+    },
+    {
+      "R": 20,
+      "optimal_cost": 3,
+      "physical_leaks": 0,
+      "plan": "C"
+    },
+    {
+      "R": 30,
+      "optimal_cost": 1,
+      "physical_leaks": 1,
+      "plan": "B"
+    },
+    {
+      "R": 50,
+      "optimal_cost": 3,
+      "physical_leaks": 0,
+      "plan": "C"
+    }
+  ],
+  "reference_rerun_wall_seconds": 5.717572565001319,
+  "residual_projection": [
+    {
+      "block_on_any_deleted_conservative_only": 0,
+      "block_on_any_deleted_exact": 4096,
+      "block_on_any_deleted_incomparable": 44218,
+      "block_on_any_deleted_optimistic_only": 13126,
+      "graph_partition_pairs": 61440,
+      "labelled_graphs": 4096,
+      "n": 4,
+      "orbits": 218,
+      "survival_projection_violations": 0,
+      "surviving_pair_plan_tests": 4915200
+    },
+    {
+      "block_on_any_deleted_conservative_only": 0,
+      "block_on_any_deleted_exact": 1048576,
+      "block_on_any_deleted_incomparable": 43565736,
+      "block_on_any_deleted_optimistic_only": 9911640,
+      "graph_partition_pairs": 54525952,
+      "labelled_graphs": 1048576,
+      "n": 5,
+      "orbits": 9608,
+      "survival_projection_violations": 0,
+      "surviving_pair_plan_tests": 13086228480
+    }
+  ],
+  "site_respecting_round1_rerun": [
+    {
+      "candidate_partitions_orbit_representatives": 39022,
+      "candidate_partitions_weighted": 733184,
+      "colour_assignments_per_graph": 52,
+      "exact_partitions_weighted": 413628,
+      "exact_strict_coarsenings": 0,
+      "graph_colour_cases": 212992,
+      "graph_orbits": 218,
+      "labeled_graphs": 4096,
+      "n": 4,
+      "partial_cases": 12483,
+      "partitions_per_graph_before_site_filter": 15,
+      "refinement_iff_exact_discrepancies": 0,
+      "seconds": 0.0035019,
+      "strict_coarsenings_weighted": 235412
+    },
+    {
+      "candidate_partitions_orbit_representatives": 11289400,
+      "candidate_partitions_weighted": 1232076800,
+      "colour_assignments_per_graph": 203,
+      "exact_partitions_weighted": 642407183,
+      "exact_strict_coarsenings": 0,
+      "graph_colour_cases": 212860928,
+      "graph_orbits": 9608,
+      "labeled_graphs": 1048576,
+      "n": 5,
+      "partial_cases": 20949320,
+      "partitions_per_graph_before_site_filter": 52,
+      "refinement_iff_exact_discrepancies": 0,
+      "seconds": 1.35495,
+      "strict_coarsenings_weighted": 341191717
+    }
+  ],
+  "source_sha256": {
+    "exhaustive.cpp": "b01cd4f694745640de6c9968a10629891b75c577a51592bd5f0fc8e5224f8438",
+    "finite.cpp": "b2395c7807124017712176a410e3b1446a474f90046ec24b454ed01041b59d44",
+    "witness_checks.py": "5717b613b8a15f8215c0e9fa60b3be1544f5c93f79cb5da49ce30c16d36a4179"
+  }
+}

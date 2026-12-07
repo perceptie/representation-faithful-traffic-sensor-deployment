@@ -1,0 +1,619 @@
+{
+  "geometry": "physical",
+  "model": "I / per-port",
+  "radius_m": 20,
+  "regime": "Esc-Unit",
+  "seed": 20261130,
+  "queries": 25,
+  "cap_s": 180,
+  "cbc_threads": 1,
+  "timer": "Input generation and replay excluded; R2, formulation, master and separation included.",
+  "cut_timing": "Reuses the direct, independently timed B1 attempt, including its original timeout status.",
+  "timeouts": "A paired certificate-time lower bound uses the lesser of wall cap and observed censoring time.",
+  "stats": {
+    "cut": {
+      "scheduled": 10,
+      "finished": 10,
+      "certified": 10,
+      "median_observed_all_s": 1.3533373435002432,
+      "median_certified_s": 1.3533373435002432
+    },
+    "compact": {
+      "scheduled": 10,
+      "finished": 10,
+      "certified": 0,
+      "median_observed_all_s": 180.16897191249882,
+      "median_certified_s": null
+    },
+    "joint_certified": 0,
+    "median_joint_ratio": null,
+    "joint_median_cut_s": null,
+    "joint_median_compact_s": null,
+    "censored_pairs_with_bound": 10,
+    "median_censored_pair_lower_bound": 133.1092007549758,
+    "censored_pairs_lower_bound_over_25": 9
+  },
+  "rows": [
+    {
+      "city": "Winterswijk",
+      "target": "k2",
+      "input": {
+        "graphml_sha256": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+        "OD_sha256": "43706435eabc3db7e8a90e12d3b342418ddb007b655c58fa036969a5ccfe7bc0",
+        "costs_sha256": "9a743d63e609ebb033b12fb3b854774f84494d2d411f22d45025b4503cb98309",
+        "score_sha256": "86dbfe0f460fd97f8cb12db7e29225b835b2ce1ae073c8970e0ed5677700bac3"
+      },
+      "cut": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 0.2716490339989832,
+        "root_rounds": 4,
+        "root_basis_restarts": 3,
+        "integer_rounds": 1,
+        "paths": 222,
+        "rows": 222,
+        "active_columns": 908,
+        "c_calls": 296,
+        "kernel": [
+          5400,
+          4855,
+          10821,
+          9792
+        ],
+        "preprocessing_s": 0.04179394699895056,
+        "total_s": 0.3146789620004711,
+        "cap_s": 180
+      },
+      "compact": {
+        "status": "time_limit",
+        "objective": null,
+        "wall_s": 180.1012913420018,
+        "arc_rows": 185573,
+        "terminal_groups": 19,
+        "preprocessing_s": 0.04194891500083031,
+        "total_s": 180.1433175759994,
+        "cap_s": 180
+      },
+      "ratio_compact_over_cut": null,
+      "observed_ratio_exact": null,
+      "timing_utc": {
+        "cut": [
+          "2026-12-06T07:55:29.048810+00:00",
+          "2026-12-06T07:55:29.364092+00:00"
+        ],
+        "compact": [
+          "2026-12-06T07:55:29.048742+00:00",
+          "2026-12-06T07:58:29.193416+00:00"
+        ]
+      },
+      "speedup_lower_bound": 572.0115474377678,
+      "censoring_horizon_s": 180,
+      "speedup_lower_bound_exact": "1800000000000000000/3146789620004711"
+    },
+    {
+      "city": "Winterswijk",
+      "target": "p95",
+      "input": {
+        "graphml_sha256": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+        "OD_sha256": "43706435eabc3db7e8a90e12d3b342418ddb007b655c58fa036969a5ccfe7bc0",
+        "costs_sha256": "9a743d63e609ebb033b12fb3b854774f84494d2d411f22d45025b4503cb98309",
+        "score_sha256": "86dbfe0f460fd97f8cb12db7e29225b835b2ce1ae073c8970e0ed5677700bac3"
+      },
+      "cut": {
+        "status": "optimal",
+        "objective": 12,
+        "lower_bound": 12,
+        "wall_s": 2.3874948429984215,
+        "root_rounds": 17,
+        "root_basis_restarts": 16,
+        "integer_rounds": 2,
+        "paths": 306,
+        "rows": 661,
+        "active_columns": 940,
+        "c_calls": 649,
+        "kernel": [
+          5400,
+          4855,
+          10821,
+          9792
+        ],
+        "preprocessing_s": 0.04119166600139579,
+        "total_s": 2.4363486290021683,
+        "cap_s": 180
+      },
+      "compact": {
+        "status": "time_limit",
+        "objective": null,
+        "wall_s": 180.0845507490012,
+        "arc_rows": 185573,
+        "terminal_groups": 19,
+        "preprocessing_s": 0.0418305679995683,
+        "total_s": 180.12646021899855,
+        "cap_s": 180
+      },
+      "ratio_compact_over_cut": null,
+      "observed_ratio_exact": null,
+      "timing_utc": {
+        "cut": [
+          "2026-12-06T07:55:29.048601+00:00",
+          "2026-12-06T07:55:31.486281+00:00"
+        ],
+        "compact": [
+          "2026-12-06T07:55:29.048774+00:00",
+          "2026-12-06T07:58:29.176780+00:00"
+        ]
+      },
+      "speedup_lower_bound": 73.88105210284328,
+      "censoring_horizon_s": 180,
+      "speedup_lower_bound_exact": "1800000000000000000/24363486290021683"
+    },
+    {
+      "city": "Manhattan",
+      "target": "k2",
+      "input": {
+        "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+        "OD_sha256": "e41ba0122fbd5b2482869b1720fd0598a34082ce836230865b3f4c8759662f67",
+        "costs_sha256": "dd60f03689f080b4dba11b3c60d9b7145aa4415b608733a64add18c8a7cd8721",
+        "score_sha256": "cddaeed19a7353acb1d10f0d304079df8cdc1500e390c46a9022515c3562f81f"
+      },
+      "cut": {
+        "status": "optimal",
+        "objective": 9,
+        "lower_bound": 9,
+        "wall_s": 1.3401310959998227,
+        "root_rounds": 11,
+        "root_basis_restarts": 10,
+        "integer_rounds": 4,
+        "paths": 575,
+        "rows": 575,
+        "active_columns": 1513,
+        "c_calls": 625,
+        "kernel": [
+          9316,
+          8627,
+          12681,
+          11931
+        ],
+        "preprocessing_s": 0.0475266460016428,
+        "total_s": 1.3912872380024055,
+        "cap_s": 180
+      },
+      "compact": {
+        "status": "time_limit",
+        "objective": null,
+        "wall_s": 180.04844388999845,
+        "arc_rows": 261303,
+        "terminal_groups": 23,
+        "preprocessing_s": 0.0748325480017229,
+        "total_s": 180.1234618210001,
+        "cap_s": 180
+      },
+      "ratio_compact_over_cut": null,
+      "observed_ratio_exact": null,
+      "timing_utc": {
+        "cut": [
+          "2026-12-06T07:55:29.049010+00:00",
+          "2026-12-06T07:55:30.441820+00:00"
+        ],
+        "compact": [
+          "2026-12-06T07:55:29.049117+00:00",
+          "2026-12-06T07:58:29.174591+00:00"
+        ]
+      },
+      "speedup_lower_bound": 129.37659103266265,
+      "censoring_horizon_s": 180,
+      "speedup_lower_bound_exact": "120000000000000000/927524825334937"
+    },
+    {
+      "city": "Manhattan",
+      "target": "p95",
+      "input": {
+        "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+        "OD_sha256": "e41ba0122fbd5b2482869b1720fd0598a34082ce836230865b3f4c8759662f67",
+        "costs_sha256": "dd60f03689f080b4dba11b3c60d9b7145aa4415b608733a64add18c8a7cd8721",
+        "score_sha256": "cddaeed19a7353acb1d10f0d304079df8cdc1500e390c46a9022515c3562f81f"
+      },
+      "cut": {
+        "status": "optimal",
+        "objective": 10,
+        "lower_bound": 10,
+        "wall_s": 13.049215487000765,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 2,
+        "paths": 825,
+        "rows": 2147,
+        "active_columns": 1562,
+        "c_calls": 850,
+        "kernel": [
+          9316,
+          8627,
+          12681,
+          11931
+        ],
+        "preprocessing_s": 0.04769440800009761,
+        "total_s": 13.115289399996982,
+        "cap_s": 180
+      },
+      "compact": {
+        "status": "time_limit",
+        "objective": null,
+        "wall_s": 180.07101935699757,
+        "arc_rows": 261303,
+        "terminal_groups": 23,
+        "preprocessing_s": 0.07880693799961591,
+        "total_s": 180.14992400999836,
+        "cap_s": 180
+      },
+      "ratio_compact_over_cut": null,
+      "observed_ratio_exact": null,
+      "timing_utc": {
+        "cut": [
+          "2026-12-06T07:55:29.048846+00:00",
+          "2026-12-06T07:55:42.165805+00:00"
+        ],
+        "compact": [
+          "2026-12-06T07:55:29.048387+00:00",
+          "2026-12-06T07:58:29.199280+00:00"
+        ]
+      },
+      "speedup_lower_bound": 13.724439812974422,
+      "censoring_horizon_s": 180,
+      "speedup_lower_bound_exact": "90000000000000000/6557644699998491"
+    },
+    {
+      "city": "Amsterdam",
+      "target": "k2",
+      "input": {
+        "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+        "OD_sha256": "0f716613566dec6be61642c17d2725feec2e53512cb9af97c485539fa5b3ef83",
+        "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+        "score_sha256": "54c241102591bde246b00274ace16f469ea302b19327d7152f29dfdfd4896bec"
+      },
+      "cut": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 0.3131541609982378,
+        "root_rounds": 2,
+        "root_basis_restarts": 1,
+        "integer_rounds": 1,
+        "paths": 147,
+        "rows": 147,
+        "active_columns": 2917,
+        "c_calls": 198,
+        "kernel": [
+          15854,
+          14018,
+          18467,
+          16601
+        ],
+        "preprocessing_s": 0.1099889399993117,
+        "total_s": 0.4252963450016978,
+        "cap_s": 180
+      },
+      "compact": {
+        "status": "time_limit",
+        "objective": null,
+        "wall_s": 179.99163725200196,
+        "arc_rows": 384177,
+        "terminal_groups": 24,
+        "preprocessing_s": 0.18308119799985434,
+        "total_s": 180.17487536000044,
+        "cap_s": 180
+      },
+      "ratio_compact_over_cut": null,
+      "observed_ratio_exact": null,
+      "timing_utc": {
+        "cut": [
+          "2026-12-06T07:55:29.048930+00:00",
+          "2026-12-06T07:55:29.476416+00:00"
+        ],
+        "compact": [
+          "2026-12-06T07:55:29.048531+00:00",
+          "2026-12-06T07:58:29.225974+00:00"
+        ]
+      },
+      "speedup_lower_bound": 423.23429795589107,
+      "censoring_horizon_s": 180,
+      "speedup_lower_bound_exact": "900000000000000000/2126481725008489"
+    },
+    {
+      "city": "Amsterdam",
+      "target": "p95",
+      "input": {
+        "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+        "OD_sha256": "0f716613566dec6be61642c17d2725feec2e53512cb9af97c485539fa5b3ef83",
+        "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+        "score_sha256": "54c241102591bde246b00274ace16f469ea302b19327d7152f29dfdfd4896bec"
+      },
+      "cut": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 1.1976422170009755,
+        "root_rounds": 3,
+        "root_basis_restarts": 2,
+        "integer_rounds": 1,
+        "paths": 222,
+        "rows": 460,
+        "active_columns": 3361,
+        "c_calls": 273,
+        "kernel": [
+          15854,
+          14018,
+          18467,
+          16601
+        ],
+        "preprocessing_s": 0.11009269999703974,
+        "total_s": 1.3153874489980808,
+        "cap_s": 180
+      },
+      "compact": {
+        "status": "time_limit",
+        "objective": null,
+        "wall_s": 180.0222015190011,
+        "arc_rows": 384177,
+        "terminal_groups": 24,
+        "preprocessing_s": 0.1492887749991496,
+        "total_s": 180.17160404099923,
+        "cap_s": 180
+      },
+      "ratio_compact_over_cut": null,
+      "observed_ratio_exact": null,
+      "timing_utc": {
+        "cut": [
+          "2026-12-06T07:55:29.048884+00:00",
+          "2026-12-06T07:55:30.366678+00:00"
+        ],
+        "compact": [
+          "2026-12-06T07:55:29.048562+00:00",
+          "2026-12-06T07:58:29.221977+00:00"
+        ]
+      },
+      "speedup_lower_bound": 136.841810477289,
+      "censoring_horizon_s": 180,
+      "speedup_lower_bound_exact": "225000000000000000/1644234311247601"
+    },
+    {
+      "city": "Utrecht",
+      "target": "k2",
+      "input": {
+        "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+        "OD_sha256": "717d372e92d226cf1f6fb84c79b109056f5bd7e1a8bb03961ffaece971c823aa",
+        "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+        "score_sha256": "727597aa9f97028cec9da5e30cf8162150ccd8350c9b4b2f983e927793dd1a02"
+      },
+      "cut": {
+        "status": "optimal",
+        "objective": 13,
+        "lower_bound": 13,
+        "wall_s": 0.74484847200074,
+        "root_rounds": 6,
+        "root_basis_restarts": 5,
+        "integer_rounds": 2,
+        "paths": 210,
+        "rows": 210,
+        "active_columns": 2580,
+        "c_calls": 346,
+        "kernel": [
+          15350,
+          13887,
+          25342,
+          23233
+        ],
+        "preprocessing_s": 0.1469400850000966,
+        "total_s": 0.8938763389996893,
+        "cap_s": 180
+      },
+      "compact": {
+        "status": "time_limit",
+        "objective": null,
+        "wall_s": 180.03350872399824,
+        "arc_rows": 474864,
+        "terminal_groups": 21,
+        "preprocessing_s": 0.14739586799987592,
+        "total_s": 180.18111965000207,
+        "cap_s": 180
+      },
+      "ratio_compact_over_cut": null,
+      "observed_ratio_exact": null,
+      "timing_utc": {
+        "cut": [
+          "2026-12-06T07:55:29.048440+00:00",
+          "2026-12-06T07:55:29.944418+00:00"
+        ],
+        "compact": [
+          "2026-12-06T07:55:29.048709+00:00",
+          "2026-12-06T07:58:29.232457+00:00"
+        ]
+      },
+      "speedup_lower_bound": 201.37013605420265,
+      "censoring_horizon_s": 180,
+      "speedup_lower_bound_exact": "200000000000000000/993195932221877"
+    },
+    {
+      "city": "Utrecht",
+      "target": "p95",
+      "input": {
+        "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+        "OD_sha256": "717d372e92d226cf1f6fb84c79b109056f5bd7e1a8bb03961ffaece971c823aa",
+        "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+        "score_sha256": "727597aa9f97028cec9da5e30cf8162150ccd8350c9b4b2f983e927793dd1a02"
+      },
+      "cut": {
+        "status": "optimal",
+        "objective": 15,
+        "lower_bound": 15,
+        "wall_s": 3.342077626999526,
+        "root_rounds": 5,
+        "root_basis_restarts": 4,
+        "integer_rounds": 2,
+        "paths": 237,
+        "rows": 479,
+        "active_columns": 2501,
+        "c_calls": 350,
+        "kernel": [
+          15350,
+          13887,
+          25342,
+          23233
+        ],
+        "preprocessing_s": 0.1076415450006607,
+        "total_s": 3.4562728669989156,
+        "cap_s": 180
+      },
+      "compact": {
+        "status": "time_limit",
+        "objective": null,
+        "wall_s": 180.03589592099888,
+        "arc_rows": 474864,
+        "terminal_groups": 21,
+        "preprocessing_s": 0.14716552699974272,
+        "total_s": 180.1831819229992,
+        "cap_s": 180
+      },
+      "ratio_compact_over_cut": null,
+      "observed_ratio_exact": null,
+      "timing_utc": {
+        "cut": [
+          "2026-12-06T07:55:29.049052+00:00",
+          "2026-12-06T07:55:32.507802+00:00"
+        ],
+        "compact": [
+          "2026-12-06T07:55:29.048639+00:00",
+          "2026-12-06T07:58:29.233529+00:00"
+        ]
+      },
+      "speedup_lower_bound": 52.079221440723266,
+      "censoring_horizon_s": 180,
+      "speedup_lower_bound_exact": "150000000000000000/2880227389165763"
+    },
+    {
+      "city": "Rotterdam",
+      "target": "k2",
+      "input": {
+        "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+        "OD_sha256": "44d45e02207b4adf84d7aadd2d00875ee2afb2ac03b4b325c38ebea303204f75",
+        "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+        "score_sha256": "5a19d00a85d52c45904c0ef011c3d536036c590fda0e5f40a6a1a708d2370571"
+      },
+      "cut": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 0.4670546510023996,
+        "root_rounds": 2,
+        "root_basis_restarts": 1,
+        "integer_rounds": 1,
+        "paths": 141,
+        "rows": 141,
+        "active_columns": 3115,
+        "c_calls": 194,
+        "kernel": [
+          26043,
+          23535,
+          39350,
+          35967
+        ],
+        "preprocessing_s": 0.16989035599908675,
+        "total_s": 0.6386578749988985,
+        "cap_s": 180
+      },
+      "compact": {
+        "status": "time_limit",
+        "objective": null,
+        "wall_s": 179.93883967299917,
+        "arc_rows": 385363,
+        "terminal_groups": 11,
+        "preprocessing_s": 0.22725363999779802,
+        "total_s": 180.1663397839984,
+        "cap_s": 180
+      },
+      "ratio_compact_over_cut": null,
+      "observed_ratio_exact": null,
+      "timing_utc": {
+        "cut": [
+          "2026-12-06T07:55:29.048680+00:00",
+          "2026-12-06T07:55:29.690470+00:00"
+        ],
+        "compact": [
+          "2026-12-06T07:55:29.048329+00:00",
+          "2026-12-06T07:58:29.219285+00:00"
+        ]
+      },
+      "speedup_lower_bound": 281.84104047931834,
+      "censoring_horizon_s": 180,
+      "speedup_lower_bound_exact": "360000000000000000/1277315749997797"
+    },
+    {
+      "city": "Rotterdam",
+      "target": "p95",
+      "input": {
+        "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+        "OD_sha256": "44d45e02207b4adf84d7aadd2d00875ee2afb2ac03b4b325c38ebea303204f75",
+        "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+        "score_sha256": "5a19d00a85d52c45904c0ef011c3d536036c590fda0e5f40a6a1a708d2370571"
+      },
+      "cut": {
+        "status": "optimal",
+        "objective": 12,
+        "lower_bound": 12,
+        "wall_s": 1.499199972000497,
+        "root_rounds": 6,
+        "root_basis_restarts": 5,
+        "integer_rounds": 1,
+        "paths": 182,
+        "rows": 384,
+        "active_columns": 3676,
+        "c_calls": 316,
+        "kernel": [
+          26043,
+          23535,
+          39350,
+          35967
+        ],
+        "preprocessing_s": 0.2246968340004969,
+        "total_s": 1.7302038140005607,
+        "cap_s": 180
+      },
+      "compact": {
+        "status": "time_limit",
+        "objective": null,
+        "wall_s": 179.94799471499937,
+        "arc_rows": 385363,
+        "terminal_groups": 11,
+        "preprocessing_s": 0.2280732649996935,
+        "total_s": 180.17627996499868,
+        "cap_s": 180
+      },
+      "ratio_compact_over_cut": null,
+      "observed_ratio_exact": null,
+      "timing_utc": {
+        "cut": [
+          "2026-12-06T07:55:29.048515+00:00",
+          "2026-12-06T07:55:30.782922+00:00"
+        ],
+        "compact": [
+          "2026-12-06T07:55:29.048315+00:00",
+          "2026-12-06T07:58:29.228218+00:00"
+        ]
+      },
+      "speedup_lower_bound": 104.03398636823353,
+      "censoring_horizon_s": 180,
+      "speedup_lower_bound_exact": "1800000000000000000/17302038140005607"
+    }
+  ],
+  "cbc_version": "2.10.3",
+  "same_batch": "20 workers, 10 paired inputs; shared barrier before timed Model I and after return.",
+  "batch_start_spread_s": 0.000802,
+  "host_window": {
+    "first_start_utc": "2026-12-06T07:55:29.048315+00:00",
+    "last_return_utc": "2026-12-06T07:58:29.233529+00:00",
+    "load_1m_min": 8.73388671875,
+    "load_1m_max": 37.60595703125,
+    "min_available_memory_kib": 110751492,
+    "note": "Host-wide readings include other suites."
+  }
+}

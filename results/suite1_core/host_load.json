@@ -1,0 +1,137 @@
+{
+  "logical_cpus": 112,
+  "workers": 20,
+  "cbc_threads": 1,
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "cap_s": 180,
+  "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+  "numpy": "1.26.4",
+  "networkx": "3.2.1",
+  "pulp": "3.3.2",
+  "cbc_version": "Version: 2.10.3 ",
+  "system": "Linux-6.11.0-26-generic-x86_64-with-glibc2.39",
+  "started_utc": "2026-12-06T07:56:42.647692+00:00",
+  "samples": [
+    {
+      "utc": "2026-12-06T07:56:42.653320+00:00",
+      "load1": 12.39404296875,
+      "completed": 0
+    },
+    {
+      "utc": "2026-12-06T07:57:42.655511+00:00",
+      "load1": 26.740234375,
+      "completed": 14
+    },
+    {
+      "utc": "2026-12-06T07:58:42.655429+00:00",
+      "load1": 42.806640625,
+      "completed": 40
+    },
+    {
+      "utc": "2026-12-06T07:59:42.655690+00:00",
+      "load1": 48.05810546875,
+      "completed": 75
+    },
+    {
+      "utc": "2026-12-06T08:00:42.654865+00:00",
+      "load1": 47.48291015625,
+      "completed": 137
+    },
+    {
+      "utc": "2026-12-06T08:01:42.655485+00:00",
+      "load1": 42.95166015625,
+      "completed": 168
+    },
+    {
+      "utc": "2026-12-06T08:02:42.655050+00:00",
+      "load1": 37.31884765625,
+      "completed": 200
+    },
+    {
+      "utc": "2026-12-06T08:03:42.654403+00:00",
+      "load1": 32.1181640625,
+      "completed": 251
+    },
+    {
+      "utc": "2026-12-06T08:04:42.654234+00:00",
+      "load1": 29.23095703125,
+      "completed": 302
+    },
+    {
+      "utc": "2026-12-06T08:05:42.654149+00:00",
+      "load1": 27.45947265625,
+      "completed": 334
+    },
+    {
+      "utc": "2026-12-06T08:06:42.654096+00:00",
+      "load1": 26.6875,
+      "completed": 357
+    },
+    {
+      "utc": "2026-12-06T08:07:41.207302+00:00",
+      "load1": 14.814453125,
+      "completed": 370
+    }
+  ],
+  "fresh_jobs_submitted": 370,
+  "finished_utc": "2026-12-06T08:07:41.207261+00:00",
+  "supplemental_maxcov": {
+    "solves": 11,
+    "independent_wall_cap_s": 180,
+    "workers": 11,
+    "random_exhaustive_master_tests": 35,
+    "exhaustive_graph_model_tests": 20,
+    "samples": [
+      {
+        "utc": "2026-12-06T08:07:56.697071+00:00",
+        "load1": 11.759765625,
+        "completed": 0
+      },
+      {
+        "utc": "2026-12-06T08:08:56.719222+00:00",
+        "load1": 11.88232421875,
+        "completed": 0
+      },
+      {
+        "utc": "2026-12-06T08:09:56.719171+00:00",
+        "load1": 12.21875,
+        "completed": 0
+      },
+      {
+        "utc": "2026-12-06T08:10:56.719180+00:00",
+        "load1": 11.8037109375,
+        "completed": 0
+      },
+      {
+        "utc": "2026-12-06T08:10:58.498762+00:00",
+        "load1": 11.8037109375,
+        "completed": 11
+      }
+    ],
+    "finished_utc": "2026-12-06T08:10:58.498741+00:00"
+  },
+  "budget_enumeration": {
+    "solves": 11,
+    "independent_wall_cap_s": 180,
+    "workers": 11,
+    "exhaustive_graph_models_checked": 72,
+    "samples": [
+      {
+        "utc": "2026-12-06T08:13:09.825516+00:00",
+        "load1": 1.42138671875,
+        "completed": 0
+      },
+      {
+        "utc": "2026-12-06T08:13:16.691404+00:00",
+        "load1": 1.6279296875,
+        "completed": 11
+      }
+    ],
+    "finished_utc": "2026-12-06T08:13:16.691340+00:00"
+  }
+}

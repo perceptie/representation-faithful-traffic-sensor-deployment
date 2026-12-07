@@ -1,0 +1,32 @@
+\begin{table}[tbp]
+\tbl{Same-host computational efficiency: synchronized cutting-plane vs.\ compact reliability MILP (Panel A) and quiet-host solver ablation and scaling frontier (Panel B).}
+{\scriptsize\setlength{\tabcolsep}{2.3pt}
+\begin{tabular}{lccccc}
+\toprule
+\multicolumn{6}{l}{\textbf{Panel A: Synchronized barrier-start reliability benchmark (10 Esc-Unit 20\,m pairs, 180\,s cap)}} \\
+\midrule
+Formulation & Cert. & Min & Median & Max & Speedup lower bound \\
+\midrule
+\texttt{PACE-Cut-Rel v2} & 10/10 & 0.31\,s & 1.35\,s & 13.12\,s & $>\!133.10\times$ (max $>\!572\times$) \\
+\texttt{Compact-MILP-Env} & 0/10 & 180.00\,s & 180.00\,s & 180.00\,s & Cap score (9/10 $>\!50\times$) \\
+\midrule
+\multicolumn{6}{l}{\textbf{Panel B: Single-batch ablation ($n=30$, 180\,s) and frontier scaling ($n=33$, 240\,s)}} \\
+\midrule
+Configuration / Cohort & Cert. & Zero-IP & Med.\ time & Med.\ IP / V4 & Speedup (base/V5) / Gap \\
+\midrule
+V0: Plain lazy Benders & 19/30 & 0 & 40.20\,s & 39.74\,s & IP share: 99\% \\
+V1: + $\Pi_{\mathrm{PSCC}}$ kernel & 19/30 & 0 & 55.18\,s & 54.26\,s & IP share: 98\% \\
+V2: + Cut lifting & 21/30 & 0 & 58.07\,s & 56.79\,s & IP share: 98\% \\
+V3: + C11/CSR sep. & 20/30 & 0 & 41.91\,s & 40.83\,s & IP share: 97\% \\
+V4: + Root LP \& dual & 30/30 & 0 & 10.30\,s & 0.90\,s & 30/30 cert., 0 zero-IP \\
+V5 (\texttt{PACE-Opt v4}) & 29/30 & 16 & 5.31\,s & 0.00\,s & V0/V5 6.32$\times$; V4/V5 1.94$\times$ \\
+\midrule
+Urban Esc ($m{=}10$--$200$, $n{=}15$) & V5 15/15 & 11 & 4.22\,s & V4 8.57\,s & Naive 15/15; V4/V5: 3.40$\times$ (15/15) \\
+Urban Prox ($m{=}25$--$100$, $n{=}9$) & V5 6/9 & 2 & 61.99\,s & V4 67.53\,s & Naive 5/9; V4/V5: 1.28$\times$ (6/9) \\
+Grid Esc ($N{=}10$--$50$, $n{=}6$) & V5 4/6 & 3 & 6.37\,s & V4 6.22\,s & Naive 4/6; V4/V5: 1.37$\times$ (4/6) \\
+Grid Prox ($p{=}2$--$4$, $n{=}3$) & V5 0/3 & 0 & 240.00\,s & V4 240.00\,s & Naive 0/3; Gap: 14$\to$4 \\
+\bottomrule
+\end{tabular}}
+\tabnote{Panel A launches both formulations concurrently on dedicated threads (max within-pair start skew 0.0005\,s; total solver-plus-preprocessing wall time). Compact-MILP-Env times out on 10/10 pairs (observed wall time 180.12--180.18\,s, median 180.17\,s), scored conservatively at the 180.00\,s cap for the paired speedup lower bound (exact median 133.109$\times$, strictly $>\!133.10\times$). Panel B executes all 279 runs in one batch on 16 dedicated physical cores (median external host load 0.19 cores; $m = |\mathcal{Q}|$ denotes OD pair count). In ablation, V5 achieves median speedup V0/V5 = 6.32$\times$ (95\% CI $[4.45, 10.20]\times$, 25/1/4, Holm $p =$ $5.22\times 10^{-7}$) and V4/V5 = 1.94$\times$ (95\% CI $[1.33, 2.52]\times$, 23/0/7, Holm $p =$ 0.016). In frontier rows, V4/V5 ratios report mutually certified pairs (count in parentheses); full-cohort censored V4/V5 medians are 1.11$\times$ (Urban Prox) and 1.07$\times$ (Grid Esc). On Urban Esc, Naive-Benders certifies 15/15 (median 2.42\,s vs.\ V5 4.22\,s) while stalling on Urban Prox (5/9) and Grid Prox (0/3, median gap 738 vs.\ V5 gap 4). Across all 8/8 shared-timeout frontier cases, V5 strictly narrows $[\mathrm{LB},\mathrm{UB}]$ relative to V4.}
+\label{tab:computation}
+\end{table}

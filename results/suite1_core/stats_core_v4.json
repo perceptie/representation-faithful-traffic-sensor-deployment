@@ -1,0 +1,2513 @@
+{
+ "verification": {
+  "fingerprinted_rows": 370,
+  "physical_plan_replays": 1520,
+  "historical_interval_checks": 940,
+  "historical_point_optimum_checks": 931,
+  "additional_hub_model_replays": 370,
+  "deterministic_v2_v3_method_replay_matches": 360,
+  "recourse_plan_replays": 420,
+  "budget_revalidated_from_fresh_physical_certificates": 160,
+  "published_composite_maxcov_optima_checked": 153,
+  "v3_consolidation_counts_matched": 20,
+  "weighted_toy_exhaustive_checks": 8,
+  "matched_equal_gravity_pairs": 80,
+  "replay_errors": 0,
+  "bound_conflicts": 0,
+  "historically_joint_equal": 76,
+  "historic_unresolved_equal": [
+   "2_Manhattan_Esc_Hetero_20261130_20_25_0.75_None_None_None",
+   "2_Manhattan_Esc_Hetero_20261131_20_25_0.5_None_None_None",
+   "2_Manhattan_Esc_Unit_20261130_20_25_0.5_None_None_None",
+   "2_Manhattan_Esc_Unit_20261132_20_25_0.5_None_None_None"
+  ],
+  "gravity_historical_reference": "First weighted run; no matching prior weighted optimum.",
+  "cbc_binary_sha256": "2e17077752aa52b06385ad248c9e90bb4f1ce34038c34c94e1012ca6adea5cc7",
+  "port_split_binary_sha256": "d15c7453e8c9a6ff8ad549bd095861f8aa35192673af3d1df1c1b08b917028b5",
+  "primary_180s_certified_counts": {
+   "mincost": {
+    "joint": 90,
+    "physical": 90,
+    "hub": 90
+   },
+   "equal": {
+    "joint": 78,
+    "physical": 78,
+    "hub": 78
+   },
+   "gravity": {
+    "joint": 76,
+    "physical": 77,
+    "hub": 76
+   },
+   "radius": {
+    "joint": 120,
+    "physical": 120,
+    "hub": 120
+   }
+  },
+  "supplemental_certification": {
+   "mincost": {
+    "directly_certified_supplemental_models": 0,
+    "added_joint_from_supplemental_solves": 0,
+    "added_joint_from_valid_bound_combination": 0
+   },
+   "equal": {
+    "directly_certified_supplemental_models": 0,
+    "added_joint_from_supplemental_solves": 0,
+    "added_joint_from_valid_bound_combination": 0
+   },
+   "gravity": {
+    "directly_certified_supplemental_models": 0,
+    "added_joint_from_supplemental_solves": 0,
+    "added_joint_from_valid_bound_combination": 0
+   },
+   "radius": {
+    "directly_certified_supplemental_models": 0,
+    "added_joint_from_supplemental_solves": 0,
+    "added_joint_from_valid_bound_combination": 0
+   }
+  },
+  "supplemental_bounded_solves": 11,
+  "supplemental_physical_replays": 11,
+  "supplemental_hub_replays": 6,
+  "enumeration_bounded_solves": 11,
+  "enumeration_direct_certificates": 11,
+  "enumeration_physical_replays": 11,
+  "enumeration_hub_replays": 6,
+  "additional_joint_after_enumeration": {
+   "equal": 2,
+   "gravity": 4
+  }
+ },
+ "bootstrap_replicates": 10000,
+ "confidence_level": 0.95,
+ "bootstrap_unit": "paired instance, with replacement",
+ "bootstrap_intervals": "percentile [.025,.975] for the median difference and Kerby matched-pairs rank-biserial correlation; instance resampling does not model within-city dependence",
+ "zero_rule": "Wilcoxon discards zero differences, assigns tied absolute differences midranks; all-zero p=1 and r_rb=0.",
+ "wilcoxon": "two-sided conditional exact for at most 50 nonzero pairs; otherwise tie-corrected normal with continuity correction",
+ "holm": "Within each named family, separately for instance Wilcoxon and each cluster sign analysis.",
+ "cluster": "Two-sided exact binomial sign test across five city medians (primary) and five city means (sensitivity); ties excluded. With five nonzero concordant cities the smallest two-sided p is .0625.",
+ "selection": "Cost/value comparisons require individual optimality for exact methods and raw feasible replay for heuristics. A percentage is undefined when the physical optimum is zero. Missing observations are counted.",
+ "tests": [
+  {
+   "family": "equal_maxcov",
+   "contrast": "optimal physical demand minus hub deployment",
+   "scheduled": 80,
+   "eligible": 80,
+   "seed": 640649151,
+   "n": 80,
+   "nonzero": 27,
+   "zero": 53,
+   "W_plus": 378.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 1.4901161193847656e-08,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    0.0,
+    0.0
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 0.0,
+     "Utrecht": 1.0,
+     "Rotterdam": 2.0
+    },
+    "networks": 5,
+    "positive": 2,
+    "negative": 0,
+    "zero": 3,
+    "p": 0.5,
+    "p_holm": 1.0,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.1875,
+     "Manhattan": 0,
+     "Amsterdam": 0.75,
+     "Utrecht": 0.9375,
+     "Rotterdam": 1.9375
+    },
+    "networks": 5,
+    "positive": 4,
+    "negative": 0,
+    "zero": 1,
+    "p": 0.125,
+    "p_holm": 0.5,
+    "family_size": 4
+   },
+   "p_holm": 4.470348358154297e-08,
+   "family_size": 4
+  },
+  {
+   "family": "equal_maxcov",
+   "contrast": "optimal physical minus modeled hub demand",
+   "scheduled": 80,
+   "eligible": 80,
+   "seed": 3113809255,
+   "n": 80,
+   "nonzero": 29,
+   "zero": 51,
+   "W_plus": 435.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 3.725290298461914e-09,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    0.0,
+    0.0
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 0.0,
+     "Utrecht": 1.0,
+     "Rotterdam": 2.0
+    },
+    "networks": 5,
+    "positive": 2,
+    "negative": 0,
+    "zero": 3,
+    "p": 0.5,
+    "p_holm": 1.0,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.1875,
+     "Manhattan": 0,
+     "Amsterdam": 0.75,
+     "Utrecht": 1,
+     "Rotterdam": 2.9375
+    },
+    "networks": 5,
+    "positive": 4,
+    "negative": 0,
+    "zero": 1,
+    "p": 0.125,
+    "p_holm": 0.5,
+    "family_size": 4
+   },
+   "p_holm": 1.4901161193847656e-08,
+   "family_size": 4
+  },
+  {
+   "family": "equal_maxcov",
+   "contrast": "percent physical-optimal demand lost",
+   "scheduled": 80,
+   "eligible": 80,
+   "seed": 373137271,
+   "n": 80,
+   "nonzero": 27,
+   "zero": 53,
+   "W_plus": 378.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 1.4901161193847656e-08,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    0.0,
+    0.0
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 0.0,
+     "Utrecht": 4.554865424430641,
+     "Rotterdam": 8.893280632411066
+    },
+    "networks": 5,
+    "positive": 2,
+    "negative": 0,
+    "zero": 3,
+    "p": 0.5,
+    "p_holm": 1.0,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.8983055464748828,
+     "Manhattan": 0.0,
+     "Amsterdam": 5.2492559523809526,
+     "Utrecht": 4.964848281990141,
+     "Rotterdam": 13.140429920321225
+    },
+    "networks": 5,
+    "positive": 4,
+    "negative": 0,
+    "zero": 1,
+    "p": 0.125,
+    "p_holm": 0.5,
+    "family_size": 4
+   },
+   "p_holm": 4.470348358154297e-08,
+   "family_size": 4
+  },
+  {
+   "family": "equal_maxcov",
+   "contrast": "physical minus modeled demand of same hub plan",
+   "scheduled": 80,
+   "eligible": 80,
+   "seed": 1555174532,
+   "n": 80,
+   "nonzero": 5,
+   "zero": 75,
+   "W_plus": 15.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 0.0625,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    0.0,
+    0.0
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 0.0,
+     "Utrecht": 0.0,
+     "Rotterdam": 0.0
+    },
+    "networks": 5,
+    "positive": 0,
+    "negative": 0,
+    "zero": 5,
+    "p": 1,
+    "p_holm": 1.0,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0,
+     "Manhattan": 0,
+     "Amsterdam": 0,
+     "Utrecht": 0.0625,
+     "Rotterdam": 1
+    },
+    "networks": 5,
+    "positive": 2,
+    "negative": 0,
+    "zero": 3,
+    "p": 0.5,
+    "p_holm": 0.5,
+    "family_size": 4
+   },
+   "p_holm": 0.0625,
+   "family_size": 4
+  },
+  {
+   "family": "gravity_maxcov",
+   "contrast": "optimal physical demand minus hub deployment",
+   "scheduled": 80,
+   "eligible": 80,
+   "seed": 1764718194,
+   "n": 80,
+   "nonzero": 49,
+   "zero": 31,
+   "W_plus": 1225.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 3.552713678800501e-15,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    3.9750000000000227,
+    79.5
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 49.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 103.5,
+     "Utrecht": 71.0,
+     "Rotterdam": 171.0
+    },
+    "networks": 5,
+    "positive": 3,
+    "negative": 0,
+    "zero": 2,
+    "p": 0.25,
+    "p_holm": 1.0,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 44.5625,
+     "Manhattan": 12.4375,
+     "Amsterdam": 157.25,
+     "Utrecht": 124.875,
+     "Rotterdam": 215.3125
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.25,
+    "family_size": 4
+   },
+   "p_holm": 1.4210854715202004e-14,
+   "family_size": 4
+  },
+  {
+   "family": "gravity_maxcov",
+   "contrast": "optimal physical minus modeled hub demand",
+   "scheduled": 80,
+   "eligible": 80,
+   "seed": 87981273,
+   "n": 80,
+   "nonzero": 49,
+   "zero": 31,
+   "W_plus": 1225.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 3.552713678800501e-15,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    4.0,
+    90.0
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 54.5,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 103.5,
+     "Utrecht": 88.0,
+     "Rotterdam": 179.0
+    },
+    "networks": 5,
+    "positive": 3,
+    "negative": 0,
+    "zero": 2,
+    "p": 0.25,
+    "p_holm": 1.0,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 44.5625,
+     "Manhattan": 12.4375,
+     "Amsterdam": 157.25,
+     "Utrecht": 133.375,
+     "Rotterdam": 317.3125
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.25,
+    "family_size": 4
+   },
+   "p_holm": 1.4210854715202004e-14,
+   "family_size": 4
+  },
+  {
+   "family": "gravity_maxcov",
+   "contrast": "percent physical-optimal demand lost",
+   "scheduled": 80,
+   "eligible": 80,
+   "seed": 1102278885,
+   "n": 80,
+   "nonzero": 49,
+   "zero": 31,
+   "W_plus": 1225.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 3.552713678800501e-15,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    0.13677276013641065,
+    3.6225779275484413
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 2.3780239837568766,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 4.132096659744931,
+     "Utrecht": 3.4584178498985803,
+     "Rotterdam": 6.201719919934762
+    },
+    "networks": 5,
+    "positive": 3,
+    "negative": 0,
+    "zero": 2,
+    "p": 0.25,
+    "p_holm": 1.0,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 1.408626904826117,
+     "Manhattan": 0.6213258811177368,
+     "Amsterdam": 5.559945615905425,
+     "Utrecht": 5.557077004780631,
+     "Rotterdam": 12.371429768969092
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.25,
+    "family_size": 4
+   },
+   "p_holm": 1.4210854715202004e-14,
+   "family_size": 4
+  },
+  {
+   "family": "gravity_maxcov",
+   "contrast": "physical minus modeled demand of same hub plan",
+   "scheduled": 80,
+   "eligible": 80,
+   "seed": 963466290,
+   "n": 80,
+   "nonzero": 6,
+   "zero": 74,
+   "W_plus": 21.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 0.03125,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    0.0,
+    0.0
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 0.0,
+     "Utrecht": 0.0,
+     "Rotterdam": 0.0
+    },
+    "networks": 5,
+    "positive": 0,
+    "negative": 0,
+    "zero": 5,
+    "p": 1,
+    "p_holm": 1.0,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0,
+     "Manhattan": 0,
+     "Amsterdam": 0,
+     "Utrecht": 8.5,
+     "Rotterdam": 102
+    },
+    "networks": 5,
+    "positive": 2,
+    "negative": 0,
+    "zero": 3,
+    "p": 0.5,
+    "p_holm": 0.5,
+    "family_size": 4
+   },
+   "p_holm": 0.03125,
+   "family_size": 4
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "Degree minus Hub-Opt",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 3651437135,
+   "n": 90,
+   "nonzero": 90,
+   "zero": 0,
+   "W_plus": 4035.5,
+   "W_minus": 59.5,
+   "W": 59.5,
+   "p": 1.263109296839279e-15,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 0.9709401709401709,
+   "median_difference_ci95": [
+    19.5,
+    26.0
+   ],
+   "rank_biserial_ci95": [
+    0.9211172161172161,
+    1.0
+   ],
+   "median_difference": 22.5,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 21.0,
+     "Manhattan": 52.5,
+     "Amsterdam": 18.0,
+     "Utrecht": 26.0,
+     "Rotterdam": 32.5
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 18.88888888888889,
+     "Manhattan": 45.388888888888886,
+     "Amsterdam": 15.61111111111111,
+     "Utrecht": 40.22222222222222,
+     "Rotterdam": 49.55555555555556
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "p_holm": 1.7683530155749907e-14,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "Degree minus OD-Freq",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 2581472389,
+   "n": 90,
+   "nonzero": 85,
+   "zero": 5,
+   "W_plus": 2352.5,
+   "W_minus": 1302.5,
+   "W": 1302.5,
+   "p": 0.021526948657947267,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 0.2872777017783858,
+   "median_difference_ci95": [
+    4.0,
+    12.0
+   ],
+   "rank_biserial_ci95": [
+    0.04462887637156486,
+    0.523532595877164
+   ],
+   "median_difference": 9.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 4.0,
+     "Manhattan": -21.5,
+     "Amsterdam": 13.5,
+     "Utrecht": 6.5,
+     "Rotterdam": 13.5
+    },
+    "networks": 5,
+    "positive": 4,
+    "negative": 1,
+    "zero": 0,
+    "p": 0.375,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 1.8333333333333333,
+     "Manhattan": -13.833333333333334,
+     "Amsterdam": 11.944444444444445,
+     "Utrecht": 19.666666666666668,
+     "Rotterdam": 28.77777777777778
+    },
+    "networks": 5,
+    "positive": 4,
+    "negative": 1,
+    "zero": 0,
+    "p": 0.375,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "p_holm": 0.04305389731589453,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "Degree minus PACE-Greedy",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 326552289,
+   "n": 90,
+   "nonzero": 88,
+   "zero": 2,
+   "W_plus": 3223.5,
+   "W_minus": 692.5,
+   "W": 692.5,
+   "p": 1.4003002500000972e-07,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 0.6463227783452502,
+   "median_difference_ci95": [
+    4.5,
+    11.5
+   ],
+   "rank_biserial_ci95": [
+    0.45942571785268416,
+    0.8082456588355464
+   ],
+   "median_difference": 8.5,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 4.5,
+     "Manhattan": 7.5,
+     "Amsterdam": 9.5,
+     "Utrecht": 10.0,
+     "Rotterdam": 10.0
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 7.666666666666667,
+     "Manhattan": 11.5,
+     "Amsterdam": 6.388888888888889,
+     "Utrecht": 21.61111111111111,
+     "Rotterdam": 27.444444444444443
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "p_holm": 8.401801500000582e-07,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "Degree minus PACE-Opt",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 2825678368,
+   "n": 90,
+   "nonzero": 90,
+   "zero": 0,
+   "W_plus": 4095.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 1.7627618234172832e-16,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    21.0,
+    32.5
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 25.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 21.0,
+     "Manhattan": 56.5,
+     "Amsterdam": 18.5,
+     "Utrecht": 34.0,
+     "Rotterdam": 47.0
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 19.833333333333332,
+     "Manhattan": 49.166666666666664,
+     "Amsterdam": 20.88888888888889,
+     "Utrecht": 44.5,
+     "Rotterdam": 54.94444444444444
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "p_holm": 2.644142735125925e-15,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "Degree minus Port-Split",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 3118663851,
+   "n": 90,
+   "nonzero": 90,
+   "zero": 0,
+   "W_plus": 3721.0,
+   "W_minus": 374.0,
+   "W": 374.0,
+   "p": 1.6549167765749522e-11,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 0.8173382173382173,
+   "median_difference_ci95": [
+    16.0,
+    26.512499999999818
+   ],
+   "rank_biserial_ci95": [
+    0.6634859584859585,
+    0.9443223443223443
+   ],
+   "median_difference": 18.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 9.0,
+     "Manhattan": 42.0,
+     "Amsterdam": 16.0,
+     "Utrecht": 27.5,
+     "Rotterdam": 33.0
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 13.166666666666666,
+     "Manhattan": 23.666666666666668,
+     "Amsterdam": 14.666666666666666,
+     "Utrecht": 36.166666666666664,
+     "Rotterdam": 49.44444444444444
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "p_holm": 1.3239334212599617e-10,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "Hub-Opt minus PACE-Opt",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 2817959371,
+   "n": 90,
+   "nonzero": 51,
+   "zero": 39,
+   "W_plus": 1326.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 4.5547521888712265e-10,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    0.0,
+    1.5
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 1.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 1.5,
+     "Utrecht": 1.5,
+     "Rotterdam": 2.0
+    },
+    "networks": 5,
+    "positive": 3,
+    "negative": 0,
+    "zero": 2,
+    "p": 0.25,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.9444444444444444,
+     "Manhattan": 3.7777777777777777,
+     "Amsterdam": 5.277777777777778,
+     "Utrecht": 4.277777777777778,
+     "Rotterdam": 5.388888888888889
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "p_holm": 3.1883265322098584e-09,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "OD-Freq minus Hub-Opt",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 1929695087,
+   "n": 90,
+   "nonzero": 83,
+   "zero": 7,
+   "W_plus": 3434.0,
+   "W_minus": 52.0,
+   "W": 52.0,
+   "p": 1.6332824277966245e-14,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 0.970166379804934,
+   "median_difference_ci95": [
+    8.5,
+    20.5
+   ],
+   "rank_biserial_ci95": [
+    0.9120840504876649,
+    1.0
+   ],
+   "median_difference": 14.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 12.5,
+     "Manhattan": 48.5,
+     "Amsterdam": 2.5,
+     "Utrecht": 14.0,
+     "Rotterdam": 17.5
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 17.055555555555557,
+     "Manhattan": 59.22222222222222,
+     "Amsterdam": 3.6666666666666665,
+     "Utrecht": 20.555555555555557,
+     "Rotterdam": 20.77777777777778
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "p_holm": 1.796610670576287e-13,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "OD-Freq minus PACE-Greedy",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 465565704,
+   "n": 90,
+   "nonzero": 89,
+   "zero": 1,
+   "W_plus": 2322.5,
+   "W_minus": 1682.5,
+   "W": 1682.5,
+   "p": 0.19098099373771854,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 0.15980024968789014,
+   "median_difference_ci95": [
+    -1.0,
+    3.0
+   ],
+   "rank_biserial_ci95": [
+    -0.07668989250449924,
+    0.3902332437677265
+   ],
+   "median_difference": 2.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 3.0,
+     "Manhattan": 16.5,
+     "Amsterdam": -2.5,
+     "Utrecht": 2.0,
+     "Rotterdam": -0.5
+    },
+    "networks": 5,
+    "positive": 3,
+    "negative": 2,
+    "zero": 0,
+    "p": 1,
+    "p_holm": 1.0,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 5.833333333333333,
+     "Manhattan": 25.333333333333332,
+     "Amsterdam": -5.555555555555555,
+     "Utrecht": 1.9444444444444444,
+     "Rotterdam": -1.3333333333333333
+    },
+    "networks": 5,
+    "positive": 3,
+    "negative": 2,
+    "zero": 0,
+    "p": 1,
+    "p_holm": 1.0,
+    "family_size": 15
+   },
+   "p_holm": 0.19098099373771854,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "OD-Freq minus PACE-Opt",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 2764508788,
+   "n": 90,
+   "nonzero": 84,
+   "zero": 6,
+   "W_plus": 3570.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 1.7247146774963846e-15,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    12.0,
+    22.5
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 16.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 12.5,
+     "Manhattan": 48.5,
+     "Amsterdam": 6.5,
+     "Utrecht": 15.5,
+     "Rotterdam": 18.5
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 18,
+     "Manhattan": 63,
+     "Amsterdam": 8.944444444444445,
+     "Utrecht": 24.833333333333332,
+     "Rotterdam": 26.166666666666668
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "p_holm": 2.2421290807453e-14,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "OD-Freq minus Port-Split",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 3583836315,
+   "n": 90,
+   "nonzero": 85,
+   "zero": 5,
+   "W_plus": 3013.5,
+   "W_minus": 641.5,
+   "W": 641.5,
+   "p": 2.0357935052178053e-07,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 0.6489740082079344,
+   "median_difference_ci95": [
+    4.0,
+    11.5
+   ],
+   "rank_biserial_ci95": [
+    0.4660343729968477,
+    0.8042016806722689
+   ],
+   "median_difference": 6.5,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 7.5,
+     "Manhattan": 29.5,
+     "Amsterdam": 3.0,
+     "Utrecht": 6.0,
+     "Rotterdam": 9.0
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 11.333333333333334,
+     "Manhattan": 37.5,
+     "Amsterdam": 2.7222222222222223,
+     "Utrecht": 16.5,
+     "Rotterdam": 20.666666666666668
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "p_holm": 1.0178967526089027e-06,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "PACE-Greedy minus Hub-Opt",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 2730675173,
+   "n": 90,
+   "nonzero": 83,
+   "zero": 7,
+   "W_plus": 3390.5,
+   "W_minus": 95.5,
+   "W": 95.5,
+   "p": 7.463348903760875e-14,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 0.9452094090648308,
+   "median_difference_ci95": [
+    8.0,
+    18.0
+   ],
+   "rank_biserial_ci95": [
+    0.8646004577230163,
+    0.9991596638655462
+   ],
+   "median_difference": 13.5,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 9.0,
+     "Manhattan": 29.0,
+     "Amsterdam": 5.0,
+     "Utrecht": 17.0,
+     "Rotterdam": 19.0
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 11.222222222222221,
+     "Manhattan": 33.888888888888886,
+     "Amsterdam": 9.222222222222221,
+     "Utrecht": 18.61111111111111,
+     "Rotterdam": 22.11111111111111
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "p_holm": 6.717014013384788e-13,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "PACE-Greedy minus PACE-Opt",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 3657816865,
+   "n": 90,
+   "nonzero": 84,
+   "zero": 6,
+   "W_plus": 3570.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 1.7255426215275711e-15,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    10.5,
+    24.5
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 17.5,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 9.5,
+     "Manhattan": 29.0,
+     "Amsterdam": 10.5,
+     "Utrecht": 21.0,
+     "Rotterdam": 27.5
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 12.166666666666666,
+     "Manhattan": 37.666666666666664,
+     "Amsterdam": 14.5,
+     "Utrecht": 22.88888888888889,
+     "Rotterdam": 27.5
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "p_holm": 2.2421290807453e-14,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "PACE-Greedy minus Port-Split",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 1320298154,
+   "n": 90,
+   "nonzero": 83,
+   "zero": 7,
+   "W_plus": 2794.5,
+   "W_minus": 691.5,
+   "W": 691.5,
+   "p": 1.8168189788121449e-06,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 0.6032702237521514,
+   "median_difference_ci95": [
+    2.5,
+    16.0
+   ],
+   "rank_biserial_ci95": [
+    0.40258647987814655,
+    0.7837222421755676
+   ],
+   "median_difference": 7.5,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 3.5,
+     "Manhattan": 14.5,
+     "Amsterdam": 5.5,
+     "Utrecht": 17.0,
+     "Rotterdam": 17.0
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 5.5,
+     "Manhattan": 12.166666666666666,
+     "Amsterdam": 8.277777777777779,
+     "Utrecht": 14.555555555555555,
+     "Rotterdam": 22
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "p_holm": 7.2672759152485794e-06,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "Port-Split minus Hub-Opt",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 494288368,
+   "n": 90,
+   "nonzero": 78,
+   "zero": 12,
+   "W_plus": 2428.5,
+   "W_minus": 652.5,
+   "W": 652.5,
+   "p": 9.633340940803734e-06,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 0.5764362220058422,
+   "median_difference_ci95": [
+    1.0,
+    5.0
+   ],
+   "rank_biserial_ci95": [
+    0.36395851135688534,
+    0.7645257490677211
+   ],
+   "median_difference": 2.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 2.5,
+     "Manhattan": 8.5,
+     "Amsterdam": 1.5,
+     "Utrecht": 2.5,
+     "Rotterdam": 1.0
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 5.722222222222222,
+     "Manhattan": 21.72222222222222,
+     "Amsterdam": 0.9444444444444444,
+     "Utrecht": 4.055555555555555,
+     "Rotterdam": 0.1111111111111111
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "p_holm": 2.8900022822411202e-05,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_pairwise",
+   "contrast": "Port-Split minus PACE-Opt",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 2912313824,
+   "n": 90,
+   "nonzero": 78,
+   "zero": 12,
+   "W_plus": 3081.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 1.6586376988203044e-14,
+   "method": "tie_corrected_normal",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    4.0,
+    8.5
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 6.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 3.5,
+     "Manhattan": 14.5,
+     "Amsterdam": 4.5,
+     "Utrecht": 8.0,
+     "Rotterdam": 4.5
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 6.666666666666667,
+     "Manhattan": 25.5,
+     "Amsterdam": 6.222222222222222,
+     "Utrecht": 8.333333333333334,
+     "Rotterdam": 5.5
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.9375,
+    "family_size": 15
+   },
+   "p_holm": 1.796610670576287e-13,
+   "family_size": 15
+  },
+  {
+   "family": "mincost_recourse",
+   "contrast": "delta_greedy",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 2997099437,
+   "n": 90,
+   "nonzero": 31,
+   "zero": 59,
+   "W_plus": 496.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 9.313225746154785e-10,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    0.0,
+    0.0
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 0.0,
+     "Utrecht": 0.0,
+     "Rotterdam": 1.0
+    },
+    "networks": 5,
+    "positive": 1,
+    "negative": 0,
+    "zero": 4,
+    "p": 1,
+    "p_holm": 1.0,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.3888888888888889,
+     "Manhattan": 0.5,
+     "Amsterdam": 2,
+     "Utrecht": 1.2222222222222223,
+     "Rotterdam": 1.6666666666666667
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.25,
+    "family_size": 4
+   },
+   "p_holm": 2.7939677238464355e-09,
+   "family_size": 4
+  },
+  {
+   "family": "mincost_recourse",
+   "contrast": "delta_subst",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 903081844,
+   "n": 90,
+   "nonzero": 42,
+   "zero": 48,
+   "W_plus": 903.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 4.547473508864641e-13,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    0.0,
+    1.0
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 0.5,
+     "Utrecht": 1.0,
+     "Rotterdam": 1.0
+    },
+    "networks": 5,
+    "positive": 3,
+    "negative": 0,
+    "zero": 2,
+    "p": 0.25,
+    "p_holm": 1.0,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.5555555555555556,
+     "Manhattan": 3.2777777777777777,
+     "Amsterdam": 3.2777777777777777,
+     "Utrecht": 3.0555555555555554,
+     "Rotterdam": 3.7222222222222223
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.25,
+    "family_size": 4
+   },
+   "p_holm": 1.8189894035458565e-12,
+   "family_size": 4
+  },
+  {
+   "family": "mincost_recourse",
+   "contrast": "delta_synergy",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 3348165001,
+   "n": 90,
+   "nonzero": 0,
+   "zero": 90,
+   "W_plus": 0.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 1.0,
+   "method": "all_zero",
+   "rank_biserial": 0.0,
+   "median_difference_ci95": [
+    0.0,
+    0.0
+   ],
+   "rank_biserial_ci95": [
+    0.0,
+    0.0
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 0.0,
+     "Utrecht": 0.0,
+     "Rotterdam": 0.0
+    },
+    "networks": 5,
+    "positive": 0,
+    "negative": 0,
+    "zero": 5,
+    "p": 1,
+    "p_holm": 1.0,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0,
+     "Manhattan": 0,
+     "Amsterdam": 0,
+     "Utrecht": 0,
+     "Rotterdam": 0
+    },
+    "networks": 5,
+    "positive": 0,
+    "negative": 0,
+    "zero": 5,
+    "p": 1,
+    "p_holm": 1.0,
+    "family_size": 4
+   },
+   "p_holm": 1.0,
+   "family_size": 4
+  },
+  {
+   "family": "mincost_recourse",
+   "contrast": "hub_only_necessary_count",
+   "scheduled": 90,
+   "eligible": 90,
+   "seed": 94379885,
+   "n": 90,
+   "nonzero": 31,
+   "zero": 59,
+   "W_plus": 496.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 9.313225746154785e-10,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    0.0,
+    0.0
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 0.0,
+     "Utrecht": 0.0,
+     "Rotterdam": 1.0
+    },
+    "networks": 5,
+    "positive": 1,
+    "negative": 0,
+    "zero": 4,
+    "p": 1,
+    "p_holm": 1.0,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.2777777777777778,
+     "Manhattan": 0.5,
+     "Amsterdam": 1.3888888888888888,
+     "Utrecht": 0.9444444444444444,
+     "Rotterdam": 1.2777777777777777
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.25,
+    "family_size": 4
+   },
+   "p_holm": 2.7939677238464355e-09,
+   "family_size": 4
+  },
+  {
+   "family": "paired_weight_sensitivity",
+   "contrast": "gravity minus equal deployment-loss percentage points",
+   "scheduled": 80,
+   "eligible": 80,
+   "seed": 1906731946,
+   "n": 80,
+   "nonzero": 50,
+   "zero": 30,
+   "W_plus": 716.0,
+   "W_minus": 559.0,
+   "W": 559.0,
+   "p": 0.4547879869752496,
+   "method": "exact_conditional",
+   "rank_biserial": 0.12313725490196079,
+   "median_difference_ci95": [
+    0.0,
+    0.0
+   ],
+   "rank_biserial_ci95": [
+    -0.19889347039805963,
+    0.43117215439634965
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 0.0,
+     "Utrecht": 0.11870218939593774,
+     "Rotterdam": 0.12844465203176086
+    },
+    "networks": 5,
+    "positive": 2,
+    "negative": 0,
+    "zero": 3,
+    "p": 0.5,
+    "p_holm": 0.5,
+    "family_size": 1
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.5103213583512342,
+     "Manhattan": 0.6213258811177368,
+     "Amsterdam": 0.3106896635244724,
+     "Utrecht": 0.5922287227904891,
+     "Rotterdam": -0.7690001513521324
+    },
+    "networks": 5,
+    "positive": 4,
+    "negative": 1,
+    "zero": 0,
+    "p": 0.375,
+    "p_holm": 0.375,
+    "family_size": 1
+   },
+   "p_holm": 0.4547879869752496,
+   "family_size": 1
+  },
+  {
+   "family": "radius_change",
+   "contrast": "Hub-Opt: r=15 minus r=20 cost",
+   "scheduled": 30,
+   "eligible": 30,
+   "seed": 288263579,
+   "n": 30,
+   "nonzero": 19,
+   "zero": 11,
+   "W_plus": 136.5,
+   "W_minus": 53.5,
+   "W": 53.5,
+   "p": 0.09284591674804688,
+   "method": "exact_conditional",
+   "rank_biserial": 0.4368421052631579,
+   "median_difference_ci95": [
+    0.0,
+    1.0
+   ],
+   "rank_biserial_ci95": [
+    -0.02858178053830227,
+    0.8210796754732678
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 1.0,
+     "Utrecht": 0.0,
+     "Rotterdam": 1.0
+    },
+    "networks": 5,
+    "positive": 2,
+    "negative": 0,
+    "zero": 3,
+    "p": 0.5,
+    "p_holm": 1.0,
+    "family_size": 9
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": -0.16666666666666666,
+     "Manhattan": 0.16666666666666666,
+     "Amsterdam": 2,
+     "Utrecht": 0,
+     "Rotterdam": 0.8333333333333334
+    },
+    "networks": 5,
+    "positive": 3,
+    "negative": 1,
+    "zero": 1,
+    "p": 0.625,
+    "p_holm": 1.0,
+    "family_size": 9
+   },
+   "p_holm": 0.3713836669921875,
+   "family_size": 9
+  },
+  {
+   "family": "radius_change",
+   "contrast": "Hub-Opt: r=30 minus r=20 cost",
+   "scheduled": 30,
+   "eligible": 30,
+   "seed": 1497227828,
+   "n": 30,
+   "nonzero": 21,
+   "zero": 9,
+   "W_plus": 145.5,
+   "W_minus": 85.5,
+   "W": 85.5,
+   "p": 0.3084678649902344,
+   "method": "exact_conditional",
+   "rank_biserial": 0.2597402597402597,
+   "median_difference_ci95": [
+    0.0,
+    1.0
+   ],
+   "rank_biserial_ci95": [
+    -0.2318840579710145,
+    0.6783771929824559
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": -0.5,
+     "Amsterdam": 0.5,
+     "Utrecht": 1.0,
+     "Rotterdam": 0.0
+    },
+    "networks": 5,
+    "positive": 2,
+    "negative": 1,
+    "zero": 2,
+    "p": 1,
+    "p_holm": 1.0,
+    "family_size": 9
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0,
+     "Manhattan": 0,
+     "Amsterdam": 0.5,
+     "Utrecht": 1,
+     "Rotterdam": 0.16666666666666666
+    },
+    "networks": 5,
+    "positive": 3,
+    "negative": 0,
+    "zero": 2,
+    "p": 0.25,
+    "p_holm": 1.0,
+    "family_size": 9
+   },
+   "p_holm": 0.6169357299804688,
+   "family_size": 9
+  },
+  {
+   "family": "radius_change",
+   "contrast": "Hub-Opt: r=50 minus r=20 cost",
+   "scheduled": 30,
+   "eligible": 30,
+   "seed": 1783917780,
+   "n": 30,
+   "nonzero": 23,
+   "zero": 7,
+   "W_plus": 120.5,
+   "W_minus": 155.5,
+   "W": 120.5,
+   "p": 0.6041257381439209,
+   "method": "exact_conditional",
+   "rank_biserial": -0.12681159420289856,
+   "median_difference_ci95": [
+    -1.0,
+    1.5
+   ],
+   "rank_biserial_ci95": [
+    -0.5691857257074648,
+    0.35064935064935066
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.5,
+     "Manhattan": -3.5,
+     "Amsterdam": 0.0,
+     "Utrecht": 1.0,
+     "Rotterdam": -1.0
+    },
+    "networks": 5,
+    "positive": 2,
+    "negative": 2,
+    "zero": 1,
+    "p": 1,
+    "p_holm": 1.0,
+    "family_size": 9
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 1,
+     "Manhattan": -2.6666666666666665,
+     "Amsterdam": 0.3333333333333333,
+     "Utrecht": 0.8333333333333334,
+     "Rotterdam": -1.1666666666666667
+    },
+    "networks": 5,
+    "positive": 3,
+    "negative": 2,
+    "zero": 0,
+    "p": 1,
+    "p_holm": 1.0,
+    "family_size": 9
+   },
+   "p_holm": 0.6169357299804688,
+   "family_size": 9
+  },
+  {
+   "family": "radius_change",
+   "contrast": "PACE-Opt: r=15 minus r=20 cost",
+   "scheduled": 30,
+   "eligible": 30,
+   "seed": 2029925871,
+   "n": 30,
+   "nonzero": 15,
+   "zero": 15,
+   "W_plus": 120.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 6.103515625e-05,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    0.0,
+    1.0
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 0.5,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 1.0,
+     "Utrecht": 0.5,
+     "Rotterdam": 1.5
+    },
+    "networks": 5,
+    "positive": 3,
+    "negative": 0,
+    "zero": 2,
+    "p": 0.25,
+    "p_holm": 1.0,
+    "family_size": 9
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.3333333333333333,
+     "Manhattan": 0.5,
+     "Amsterdam": 1.3333333333333333,
+     "Utrecht": 0.6666666666666666,
+     "Rotterdam": 1.6666666666666667
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.5625,
+    "family_size": 9
+   },
+   "p_holm": 0.00048828125,
+   "family_size": 9
+  },
+  {
+   "family": "radius_change",
+   "contrast": "PACE-Opt: r=30 minus r=20 cost",
+   "scheduled": 30,
+   "eligible": 30,
+   "seed": 1385286662,
+   "n": 30,
+   "nonzero": 14,
+   "zero": 16,
+   "W_plus": 0.0,
+   "W_minus": 105.0,
+   "W": 0.0,
+   "p": 0.0001220703125,
+   "method": "exact_conditional",
+   "rank_biserial": -1.0,
+   "median_difference_ci95": [
+    -1.0,
+    0.0
+   ],
+   "rank_biserial_ci95": [
+    -1.0,
+    -1.0
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": -0.5,
+     "Amsterdam": 0.0,
+     "Utrecht": -1.0,
+     "Rotterdam": 0.0
+    },
+    "networks": 5,
+    "positive": 0,
+    "negative": 2,
+    "zero": 3,
+    "p": 0.5,
+    "p_holm": 1.0,
+    "family_size": 9
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": -0.3333333333333333,
+     "Manhattan": -1,
+     "Amsterdam": -0.3333333333333333,
+     "Utrecht": -1.1666666666666667,
+     "Rotterdam": -0.3333333333333333
+    },
+    "networks": 5,
+    "positive": 0,
+    "negative": 5,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.5625,
+    "family_size": 9
+   },
+   "p_holm": 0.0008544921875,
+   "family_size": 9
+  },
+  {
+   "family": "radius_change",
+   "contrast": "PACE-Opt: r=50 minus r=20 cost",
+   "scheduled": 30,
+   "eligible": 30,
+   "seed": 2944942546,
+   "n": 30,
+   "nonzero": 25,
+   "zero": 5,
+   "W_plus": 0.0,
+   "W_minus": 325.0,
+   "W": 0.0,
+   "p": 5.960464477539063e-08,
+   "method": "exact_conditional",
+   "rank_biserial": -1.0,
+   "median_difference_ci95": [
+    -3.0,
+    -1.0
+   ],
+   "rank_biserial_ci95": [
+    -1.0,
+    -1.0
+   ],
+   "median_difference": -2.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": -1.5,
+     "Manhattan": -7.0,
+     "Amsterdam": -1.0,
+     "Utrecht": -3.0,
+     "Rotterdam": -1.5
+    },
+    "networks": 5,
+    "positive": 0,
+    "negative": 5,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.5625,
+    "family_size": 9
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": -1.5,
+     "Manhattan": -6,
+     "Amsterdam": -1,
+     "Utrecht": -3.6666666666666665,
+     "Rotterdam": -1.5
+    },
+    "networks": 5,
+    "positive": 0,
+    "negative": 5,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.5625,
+    "family_size": 9
+   },
+   "p_holm": 5.364418029785156e-07,
+   "family_size": 9
+  },
+  {
+   "family": "radius_change",
+   "contrast": "premium: r=15 minus r=20",
+   "scheduled": 30,
+   "eligible": 30,
+   "seed": 3386452772,
+   "n": 30,
+   "nonzero": 15,
+   "zero": 15,
+   "W_plus": 34.0,
+   "W_minus": 86.0,
+   "W": 34.0,
+   "p": 0.16168212890625,
+   "method": "exact_conditional",
+   "rank_biserial": -0.43333333333333335,
+   "median_difference_ci95": [
+    -1.0,
+    0.0
+   ],
+   "rank_biserial_ci95": [
+    -0.9333333333333333,
+    0.12380952380952381
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.0,
+     "Amsterdam": 0.5,
+     "Utrecht": -0.5,
+     "Rotterdam": -0.5
+    },
+    "networks": 5,
+    "positive": 1,
+    "negative": 2,
+    "zero": 2,
+    "p": 1,
+    "p_holm": 1.0,
+    "family_size": 9
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": -0.5,
+     "Manhattan": -0.3333333333333333,
+     "Amsterdam": 0.6666666666666666,
+     "Utrecht": -0.6666666666666666,
+     "Rotterdam": -0.8333333333333334
+    },
+    "networks": 5,
+    "positive": 1,
+    "negative": 4,
+    "zero": 0,
+    "p": 0.375,
+    "p_holm": 1.0,
+    "family_size": 9
+   },
+   "p_holm": 0.48504638671875,
+   "family_size": 9
+  },
+  {
+   "family": "radius_change",
+   "contrast": "premium: r=30 minus r=20",
+   "scheduled": 30,
+   "eligible": 30,
+   "seed": 2477547064,
+   "n": 30,
+   "nonzero": 15,
+   "zero": 15,
+   "W_plus": 116.5,
+   "W_minus": 3.5,
+   "W": 3.5,
+   "p": 0.00042724609375,
+   "method": "exact_conditional",
+   "rank_biserial": 0.9416666666666667,
+   "median_difference_ci95": [
+    0.0,
+    1.0
+   ],
+   "rank_biserial_ci95": [
+    0.7582251082251082,
+    1.0
+   ],
+   "median_difference": 0.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.5,
+     "Amsterdam": 0.5,
+     "Utrecht": 2.0,
+     "Rotterdam": 0.0
+    },
+    "networks": 5,
+    "positive": 3,
+    "negative": 0,
+    "zero": 2,
+    "p": 0.25,
+    "p_holm": 1.0,
+    "family_size": 9
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.3333333333333333,
+     "Manhattan": 1,
+     "Amsterdam": 0.8333333333333334,
+     "Utrecht": 2.1666666666666665,
+     "Rotterdam": 0.5
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.5625,
+    "family_size": 9
+   },
+   "p_holm": 0.00213623046875,
+   "family_size": 9
+  },
+  {
+   "family": "radius_change",
+   "contrast": "premium: r=50 minus r=20",
+   "scheduled": 30,
+   "eligible": 30,
+   "seed": 3393790226,
+   "n": 30,
+   "nonzero": 25,
+   "zero": 5,
+   "W_plus": 291.0,
+   "W_minus": 34.0,
+   "W": 34.0,
+   "p": 0.00018590688705444336,
+   "method": "exact_conditional",
+   "rank_biserial": 0.7907692307692308,
+   "median_difference_ci95": [
+    1.5,
+    3.0
+   ],
+   "rank_biserial_ci95": [
+    0.47293447293447294,
+    1.0
+   ],
+   "median_difference": 3.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 2.0,
+     "Manhattan": 3.0,
+     "Amsterdam": 1.0,
+     "Utrecht": 4.0,
+     "Rotterdam": 0.0
+    },
+    "networks": 5,
+    "positive": 4,
+    "negative": 0,
+    "zero": 1,
+    "p": 0.125,
+    "p_holm": 1.0,
+    "family_size": 9
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 2.5,
+     "Manhattan": 3.3333333333333335,
+     "Amsterdam": 1.3333333333333333,
+     "Utrecht": 4.5,
+     "Rotterdam": 0.3333333333333333
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.5625,
+    "family_size": 9
+   },
+   "p_holm": 0.0011154413223266602,
+   "family_size": 9
+  },
+  {
+   "family": "radius_premium",
+   "contrast": "r=15: hub minus physical cost",
+   "scheduled": 30,
+   "eligible": 30,
+   "seed": 4081423684,
+   "n": 30,
+   "nonzero": 19,
+   "zero": 11,
+   "W_plus": 190.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 3.814697265625e-06,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    0.0,
+    3.0
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 1.5,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 0.5,
+     "Amsterdam": 3.5,
+     "Utrecht": 1.5,
+     "Rotterdam": 2.5
+    },
+    "networks": 5,
+    "positive": 4,
+    "negative": 0,
+    "zero": 1,
+    "p": 0.125,
+    "p_holm": 0.25,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0,
+     "Manhattan": 1.5,
+     "Amsterdam": 3.3333333333333335,
+     "Utrecht": 2.1666666666666665,
+     "Rotterdam": 3
+    },
+    "networks": 5,
+    "positive": 4,
+    "negative": 0,
+    "zero": 1,
+    "p": 0.125,
+    "p_holm": 0.25,
+    "family_size": 4
+   },
+   "p_holm": 3.814697265625e-06,
+   "family_size": 4
+  },
+  {
+   "family": "radius_premium",
+   "contrast": "r=20: hub minus physical cost",
+   "scheduled": 30,
+   "eligible": 30,
+   "seed": 1454528049,
+   "n": 30,
+   "nonzero": 23,
+   "zero": 7,
+   "W_plus": 276.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 2.384185791015625e-07,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    1.0,
+    3.0
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 2.5,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.0,
+     "Manhattan": 1.0,
+     "Amsterdam": 3.0,
+     "Utrecht": 3.0,
+     "Rotterdam": 4.0
+    },
+    "networks": 5,
+    "positive": 4,
+    "negative": 0,
+    "zero": 1,
+    "p": 0.125,
+    "p_holm": 0.25,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.5,
+     "Manhattan": 1.8333333333333333,
+     "Amsterdam": 2.6666666666666665,
+     "Utrecht": 2.8333333333333335,
+     "Rotterdam": 3.8333333333333335
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.25,
+    "family_size": 4
+   },
+   "p_holm": 4.76837158203125e-07,
+   "family_size": 4
+  },
+  {
+   "family": "radius_premium",
+   "contrast": "r=30: hub minus physical cost",
+   "scheduled": 30,
+   "eligible": 30,
+   "seed": 3324410295,
+   "n": 30,
+   "nonzero": 26,
+   "zero": 4,
+   "W_plus": 351.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 2.9802322387695312e-08,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    2.0,
+    4.0
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 3.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.5,
+     "Manhattan": 2.0,
+     "Amsterdam": 3.0,
+     "Utrecht": 4.5,
+     "Rotterdam": 4.0
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.25,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 0.8333333333333334,
+     "Manhattan": 2.8333333333333335,
+     "Amsterdam": 3.5,
+     "Utrecht": 5,
+     "Rotterdam": 4.333333333333333
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.25,
+    "family_size": 4
+   },
+   "p_holm": 8.940696716308594e-08,
+   "family_size": 4
+  },
+  {
+   "family": "radius_premium",
+   "contrast": "r=50: hub minus physical cost",
+   "scheduled": 30,
+   "eligible": 30,
+   "seed": 1480343085,
+   "n": 30,
+   "nonzero": 29,
+   "zero": 1,
+   "W_plus": 435.0,
+   "W_minus": 0.0,
+   "W": 0.0,
+   "p": 3.725290298461914e-09,
+   "method": "exact_conditional",
+   "rank_biserial": 1.0,
+   "median_difference_ci95": [
+    3.0,
+    6.0
+   ],
+   "rank_biserial_ci95": [
+    1.0,
+    1.0
+   ],
+   "median_difference": 4.0,
+   "city_median_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 3.0,
+     "Manhattan": 5.0,
+     "Amsterdam": 3.0,
+     "Utrecht": 7.5,
+     "Rotterdam": 3.0
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.25,
+    "family_size": 4
+   },
+   "city_mean_sign_test": {
+    "city_aggregates": {
+     "Winterswijk": 3,
+     "Manhattan": 5.166666666666667,
+     "Amsterdam": 4,
+     "Utrecht": 7.333333333333333,
+     "Rotterdam": 4.166666666666667
+    },
+    "networks": 5,
+    "positive": 5,
+    "negative": 0,
+    "zero": 0,
+    "p": 0.0625,
+    "p_holm": 0.25,
+    "family_size": 4
+   },
+   "p_holm": 1.4901161193847656e-08,
+   "family_size": 4
+  }
+ ]
+}

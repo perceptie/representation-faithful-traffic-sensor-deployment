@@ -1,0 +1,51 @@
+{
+  "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+  "platform": "Linux-6.11.0-26-generic-x86_64-with-glibc2.39",
+  "cpu_count": 112,
+  "numpy": "1.26.4",
+  "pulp": "3.3.2",
+  "cbc_sha256": "2e17077752aa52b06385ad248c9e90bb4f1ce34038c34c94e1012ca6adea5cc7",
+  "thread_env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "cbc_threads": 1,
+  "source_sha256": {
+    "_rel_dijkstra.so": "2158fcee5867ec3bd3841251f93b7411415850f3f468bcdf5ccca57e6848738c",
+    "audit.py": "b4364bbc661ef7ba86dc58cd434fa63e8c7dfb0873b9c72398fc7bcbe3383649",
+    "city_screen.json": "fec92ac997d059bb4cebbdb0d08a565078be7c7fe95b715683b5adafda194e9f",
+    "compact.py": "fa45d790644c7a208cb7a333a6be17cb7c82a7671ae3169dfb1fd31b5a09c43c",
+    "edge_checks.py": "e956919f2f4aeff9fdfbd168600fdcae38ac6eb6c4d187bd7ee0fff061f1e04c",
+    "engine.py": "b5bf03ad78772e582b09ed7c9a2a0a04dd1ced2bd2042306d47d81d4ad8d402e",
+    "finite.py": "02858c3f713c5511b0816a6fca3e4c79e46d666d4fd9680578a35e833ffe7bee",
+    "package_results.py": "a3499bbc0235f98728941c6c923da377738db18384df09ce64936d52a350cd6b",
+    "production.py": "443e23818a502e72d33f0f75bb8015a3c2a2e3b1a3ec70cc5ec33d03ff06b615",
+    "rel_dijkstra.c": "acc37331fe17af9071a509cc5ed3c28951e6ae61bfaf727b972f56afb787b046",
+    "reliability.py": "bbace6c7043e39e7e75c3cca268c403cabf37950a8c0768916af71dfccbbf907",
+    "verification.py": "43e278d5c03a00d44cb16874f55861e03810ca464677df578ccdcaf24ce8e4b0"
+  },
+  "dependency_sha256": {
+    "pilot_full_cities.py": "e82655701107a7d0c6e6fca334925e1878c5353c7adff579d720dbf72c4cedbc",
+    "production_evidence.py": "4bcd5140dfed6721c2fa902b2f08092d66ce23a84042d5b0870f991e6c2d41ef",
+    "data/cities/manifest.json": "124671b0bd23bdf81466013bfadc9e9149303a51b54846918768ad713e7bab93",
+    "pace_opt/__init__.py": "11d8eff2577e6ab280f1830e4c1d992a9bd835aa425501f95e22002400ada103",
+    "pace_opt/abstract_graph.py": "6bd87b8a54636acdab5523977ab39e04eb2940cd7a850852e5c466a7fd3e3973",
+    "pace_opt/motifs.py": "a8d8ba73fe447f0247dbcd180d2bdc28a5743149fe61aa66482f03f25e0c1a26",
+    "pace_opt/native_traversal.py": "f38f9be89092bb755ccb9a61ec64ea0e64ff95670bf715ef4aeab258715fbffb",
+    "pace_opt/port_graph.py": "12c29a4ee4a36d63e4589b36ccb431fda70be928093b9ff8f155d201e57ddbb6",
+    "pace_opt/pp_kernel.py": "20751b8e6d17532c47871cb48335bfa9256b85fc2e64d325164f89900b2156e0",
+    "pace_opt/provenance.py": "546732a428f468ec1e65923fe55479b8143e2e7bf17c5eab99086f867d5dd140",
+    "pace_opt/runtime_limits.py": "c9665f6d121a7183c16d1806f2cef41403ab76d99f9bcee572072f692a1e7b19",
+    "pace_opt/solvers.py": "a130886ba07f8422aa3e0c84783659ac00d0c31ca0d19001a542b03828c7d730",
+    "pace_opt/workloads.py": "98d12c33cae41d0a0fc291231d0f39520d7d862151be3d032badb98e0c31c7c9",
+    "pace_opt/_traverse.so": "e5ab490d9de336e048d6c61265296c10a780b34cdaa4e0e84a8435fca3aed677"
+  },
+  "gcc": "13.3.0",
+  "build": "gcc -O3 -std=c11 -fPIC -shared rel_dijkstra.c -o _rel_dijkstra.so",
+  "cbc_version": "Version: 2.10.3 ",
+  "root_lp_round_cap": 25,
+  "root_method": "CLP basisIn/basisOut after first root LP",
+  "fractional_site_pricing_budget_s": 2
+}
