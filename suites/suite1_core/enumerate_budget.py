@@ -21,7 +21,7 @@ from assemble import data,load
 from combine import combine
 
 CALL=ct.CFUNCTYPE(ct.c_int,ct.POINTER(ct.c_int),ct.c_int,ct.c_void_p)
-lib=ct.CDLL(str(Path('engine/separators.so').resolve()))
+lib=ct.CDLL(str(Path(__file__).resolve().with_name('separators.so')))
 lib.enumerate_separators.argtypes=[ct.c_int,ct.c_int,*([ct.c_void_p]*4),ct.c_int,ct.c_int,ct.c_int,CALL,ct.c_void_p]
 
 def families(graph,queries,costs,budget):

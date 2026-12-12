@@ -3,16 +3,12 @@ import json
 import pickle
 from datetime import datetime,timezone
 from time import monotonic
-from inputs import WORK,write,digest
+from inputs import BASE, WORK, SPATIAL_CASES, SPATIAL_MATRIX, write, digest, spatial_row
 from run import inputs,model,queries,baseline,audit,key,read_cache
 from graph import INF
 from optimization import solve
 
-NAMES={"edge":"edge_20","absorb":"absorb_20","snap":"nearest_0"}
 def read(f):return json.loads(f.read_text())
-def sha_file(f):
-    import hashlib
-    return hashlib.sha256(f.read_bytes()).hexdigest()
 
 def finish(row):
     city=row["city"];work=row["workload"].split("-")[0];kind=row["representation"]
@@ -26,13 +22,16 @@ def finish(row):
     top=WORK/"cache"/(name+"_topological.json")
     if top.exists() and read(top)["solve"]["status"]=="optimal":
         proof=read(top);sol=set(read_cache(name+"_topological"));row.update(proof)
-    elif kind in NAMES:
-        ref=WORK.parent/"suite2_spatial"/"cells"/(f"{city}_{work}_"+NAMES[kind]+".json")
-        sol=set(read(ref)["selected_sites"])
+    elif kind in SPATIAL_CASES:
+        peer, source_hash = spatial_row(city, work, kind)
+        assert digest(inp["qs"]) == row["OD_sha256"] == peer["baseline"]["cohort_sha256"]
+        assert digest(c) == row["costs_sha256"] == peer["baseline"]["costs_sha256"]
+        sol=set(peer["selected_sites"])
         opt=sum(c[a] for a in sol)
-        assert opt==initial["lower_bound"]
+        assert opt==initial["lower_bound"]==peer["solve"]["raw_cost"]
         row["solve"]=dict(status="optimal",objective=opt,lower_bound=opt,optimal=opt,
-                          cap_s=180,seconds=initial["seconds"],certificate="first-pass integer master lower bound meets independently replayed Suite 2 witness cost",witness_source_sha256=sha_file(ref))
+                          cap_s=180,seconds=initial["seconds"],certificate="first-pass integer master lower bound meets independently replayed Suite 2 witness cost",
+                          witness_source=str(SPATIAL_MATRIX.relative_to(BASE)),witness_source_sha256=source_hash)
     else:raise ValueError(("missing unrestricted certificate",name))
     assert not any(audit(g,qs,sol))
     flags=audit(p,pq,sol)
@@ -40,7 +39,7 @@ def finish(row):
     if kind in ("P","Q"):assert not any(flags)
     row.update(plan_sha256=digest(sorted(sol)),plan_size=len(sol),first_pass=initial,
                physical_leaks=sum(flags),independent_model_replay_leaks=0)
-    if kind in NAMES:
+    if kind in SPATIAL_CASES:
         rq=[q for b,q in zip(flags,pq) if b]
         if rq:
             rr,extra,_=solve(p,rq,c,[1]*len(c),1,base=sol)

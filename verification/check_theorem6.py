@@ -1,4 +1,4 @@
-"""Independent finite-graph verification suite for Theorems 1-6. Run with Python 3.9+."""
+"""Regression checks for distance limits, site scores and certificate arithmetic. Run with Python 3.9+."""
 from collections import Counter
 from fractions import Fraction
 from heapq import heappop, heappush

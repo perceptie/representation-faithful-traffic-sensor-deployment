@@ -5,15 +5,15 @@ import hashlib
 import json
 import math
 from pathlib import Path
-import sys
 
-OUT = Path(__file__).resolve().parent
-ROUND1 = OUT.parent / "probe1_quotient"
-sys.path.insert(0, str(ROUND1))
-from probe_common import (CITIES, RADII, ROOT, SEED, Graph, bounded, clusters, digest,
-                          filehash, leaks, physical, protect_endpoints, road, settings)
+from shared_modules.quotient.probe_common import (
+    CITIES, RADII, ROOT, SEED, Graph, bounded, clusters, digest,
+    filehash, leaks, physical, protect_endpoints, road, settings)
 from pace_opt.abstract_graph import blocked_ports, connected
 from pace_opt.pp_kernel import _remap
+
+OUT = Path(__file__).resolve().parent
+ROUND1 = OUT.parent / "quotient"
 
 
 def save(name, value):

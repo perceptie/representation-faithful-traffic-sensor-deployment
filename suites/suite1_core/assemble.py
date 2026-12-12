@@ -12,6 +12,7 @@ import pulp
 from pace_opt.abstract_graph import Graph,hub_graph
 from production_evidence import digest,replay
 from production_matrix import matrix
+from split_benchmark import kernels
 from production import CAP,evaluate,save
 from statistics_v4 import CITIES,METHODS,stats,summaries
 from combine import combine,combine_enumeration
@@ -130,7 +131,7 @@ def verify(parts):
         historic_unresolved_equal=[k for k,v in hist.items() if v['Phi_P'] is None or v['Phi_Q'] is None],
         gravity_historical_reference='First weighted run; no matching prior weighted optimum.',
         cbc_binary_sha256=hashlib.sha256(Path(pulp.PULP_CBC_CMD().path).read_bytes()).hexdigest(),
-        port_split_binary_sha256=hashlib.sha256(Path('engine/split_benchmark/native.so').read_bytes()).hexdigest())
+        port_split_binary_sha256=hashlib.sha256(Path(kernels.__file__).with_name('native.so').read_bytes()).hexdigest())
 
 def summary(parts,summary,checks,morph,inference):
     flat={s:v['all'] for s,v in summary.items()}

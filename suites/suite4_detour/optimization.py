@@ -7,7 +7,7 @@ import numpy as np
 import pulp
 from inputs import WORK
 from graph import INF
-from fast_master import master as binary_master
+from shared_modules.spatial.fast_master import master as binary_master
 from pace_opt.solvers import _cbc
 
 CAP=180

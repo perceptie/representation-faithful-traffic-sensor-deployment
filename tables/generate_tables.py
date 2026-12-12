@@ -1,703 +1,801 @@
-"""Deterministic standard-library-only LaTeX table generator for
-Representation-Faithful Urban Traffic Sensor Deployment (143.4 mm textwidth).
-Reads archived experimental JSON datasets from results/suite{1..5}/
-and writes Tables 2-7, Appendix Tables A1-A3, and prose_facts_v4.tex.
+#!/usr/bin/env python3
+"""Generate interact tables from frozen results with Python 3.9+.
+
+Run python3 tables/generate_tables.py [--check] from the supplement root.
+All joins use full digests. No solver or graph replay is run here.
 """
+import argparse
+import hashlib
 import json
 import math
-import os
-import statistics
-from collections import defaultdict
+import re
+from collections import Counter, defaultdict
 from fractions import Fraction
+from pathlib import Path
+from statistics import mean, median, quantiles
 
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.abspath(os.path.join(SCRIPT_DIR, ".."))
-RES = os.path.join(ROOT, "results")
-OUT_DIR = os.path.join(SCRIPT_DIR, "generated")
-os.makedirs(OUT_DIR, exist_ok=True)
-
-CITIES = ["Winterswijk", "Manhattan", "Amsterdam", "Utrecht", "Rotterdam"]
-
-
-def load(rel):
-    with open(os.path.join(RES, rel), "r", encoding="utf-8") as f:
-        return json.load(f)
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "tables" / "generated"
+MODELS = ("P_port", "P_site", "Q_site")
+OPERATORS = ("edge-drop", "cluster-absorb", "snap-nearest", "snap-both")
+MID = r"\midrule"
+DASH = "---"
 
 
-def fmt_int(n):
-    s = f"{int(round(n)):,}"
-    return s.replace(",", r"\,")
+def check(condition, message):
+    if not condition:
+        raise ValueError(message)
 
 
-def fmt_p(p):
-    if p is None:
-        return "--"
-    if abs(p - 0.0625) < 1e-9:
-        return "0.0625"
-    if p >= 0.01:
-        return f"{p:.3f}"
-    if p >= 0.001:
-        return f"{p:.4f}"
-    exp = int(math.floor(math.log10(p)))
-    mant = p / (10 ** exp)
-    return f"${mant:.2f}\\times 10^{{{exp}}}$"
+def load_results():
+    """Check only the inputs used, independently of generated-file checksums."""
+    manifest = ROOT / "SHA256SUMS"
+    hashes = {}
+    if manifest.exists():
+        for line in manifest.read_text(encoding="utf-8").splitlines():
+            digest, path = line.split(None, 1)
+            hashes[path] = digest
+    results = {}
+    for folder, files in (
+        ("suite1_core", "exp1_mincost_v4 exp2_maxcov_equal_v4 exp2_maxcov_gravity_v4 "
+                        "exp3_radius_v4 stats_core_v4 network_morphology"),
+        ("suite2_spatial", "fig1_amsterdam_v4 pscc_five_cities_v4 spatial_matrix_v4"),
+        ("suite3_reliability", "reliability_matrix_v4 compact_comparison_v4"),
+        ("suite4_detour", "detour_matrix_v4 detour_reliability_v4"),
+        ("suite5_engine", "ablation_v4_30 scaling_v4_33 stats_engine_v4"),
+    ):
+        for name in files.split():
+            path = f"results/{folder}/{name}.json"
+            data = (ROOT / path).read_bytes()
+            if hashes:
+                check(hashlib.sha256(data).hexdigest() == hashes[path], f"Changed input: {path}")
+            results[name.replace("_v4", "")] = json.loads(data)
+    if hashes:
+        print(f"SHA256SUMS: {len(results)} frozen JSON files matched")
+    return results
 
 
-def fmt_frac_pct(frac_str):
-    v = 100.0 * float(Fraction(frac_str))
-    if abs(v - round(v)) < 1e-6:
-        return f"{int(round(v))}\\%"
-    if abs(v * 10 - round(v * 10)) < 1e-6:
-        return f"{v:.1f}\\%"
-    return f"{v:.2f}\\%"
+def unique(rows, key):
+    result = {key(x): x for x in rows}
+    check(len(result) == len(rows), f"Duplicate keys among {len(rows)} records")
+    return result
 
 
-def write_tex(fname, content):
-    path = os.path.join(OUT_DIR, fname)
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(content)
-    print("WROTE:", path)
+def group(rows, key):
+    groups = defaultdict(list)
+    for x in rows:
+        groups[key(x)].append(x)
+    return groups
 
 
-def build_all():
-    morph = load("suite1_core/network_morphology.json")["rows"]
-    exp1 = load("suite1_core/exp1_mincost_v4.json")["rows"]
-    exp2_eq = load("suite1_core/exp2_maxcov_equal_v4.json")["rows"]
-    exp2_gr = load("suite1_core/exp2_maxcov_gravity_v4.json")["rows"]
-    exp3 = load("suite1_core/exp3_radius_v4.json")["rows"]
-    stats_core = load("suite1_core/stats_core_v4.json")
+def single(items):
+    value, = set(items)
+    return value
 
-    spatial = load("suite2_spatial/spatial_matrix_v4.json")
-    pscc = load("suite2_spatial/pscc_five_cities_v4.json")
-    fquot = load("suite2_spatial/finite_quotient_audit_v4.json")
 
-    rel = load("suite3_reliability/reliability_matrix_v4.json")
-    cmp_rel = load("suite3_reliability/compact_comparison_v4.json")
+def pair(x):
+    """Unweighted OD cohort and site prices, with schema-specific OD keys."""
+    od = next(x[k] for k in ("od_sha256", "OD_sha256", "cohort_sha256", "query_sha256") if k in x)
+    costs = x["costs_sha256"]
+    check(all(re.fullmatch("[0-9a-f]{64}", v) for v in (od, costs)), "Incomplete hash")
+    return od, costs
 
-    det = load("suite4_detour/detour_matrix_v4.json")
-    det_rel = load("suite4_detour/detour_reliability_v4.json")
 
-    abl = load("suite5_engine/ablation_v4_30.json")
-    scl = load("suite5_engine/scaling_v4_33.json")
-    stats_eng = load("suite5_engine/stats_engine_v4.json")
-    poly = load("suite5_engine/polyhedral_pricing_audit_v4.json")
+def sample(x):
+    return (*pair(x), x["spec"]["radius"])
 
-    # ==========================================================================
-    # TABLE 2: Five-city road-network scale, morphology, and r=20 m inventory
-    # ==========================================================================
-    m_map = {r["city"]: r for r in morph}
-    t2_rows = []
-    for c in CITIES:
-        r = m_map[c]
-        ow = 100.0 * r["one_way_arc_fraction"]
-        seg_m = r["directed_segment_length_m"]["mean"]
-        dens = r["spatial_density"]["vertices_per_km2"]
-        sites = r["sites_at_20m"]
-        ports = r["ports_at_20m"]
-        mps = r["ports_per_site"]["mean"]
-        pnm = 100.0 * r["parallel_divided_proxy"]["private_non_mutual_share"]
-        t2_rows.append(
-            f"{c} & {fmt_int(r['road_vertices'])} & {fmt_int(r['directed_road_arcs'])} & "
-            f"{ow:.2f}\\% & {seg_m:.1f} & {dens:.2f} & {fmt_int(sites)} & "
-            f"{fmt_int(ports)} & {mps:.2f} & {pnm:.2f}\\% \\\\"
-        )
 
-    table2 = (
-        "\\begin{table}[tbp]\n"
-        "\\tbl{Five-city road-network scale, directional morphology, and candidate sensor-site inventory ($r = 20$\\,m).}\n"
-        "{\\footnotesize\\setlength{\\tabcolsep}{3.4pt}\n"
-        "\\begin{tabular}{lrrrrrrrrr}\n"
-        "\\toprule\n"
-        "City & Road & Dir.\\ & One-way & Mean & Nodes & Sites & Ports & Ports / & Priv.\\ non- \\\\\n"
-        " & verts & arcs & arcs & seg.\\ (m) & /\\,km$^2$ & ($20$\\,m) & ($20$\\,m) & site & mut.\\ sites \\\\\n"
-        "\\midrule\n"
-        + "\n".join(t2_rows) + "\n"
-        "\\bottomrule\n"
-        "\\end{tabular}}\n"
-        "\\tabnote{Metric projections use local Universal Transverse Mercator (UTM) zones (EPSG:32618 for Manhattan; EPSG:32631 for Amsterdam, Utrecht, and Rotterdam; EPSG:32632 for Winterswijk). ``Priv.\\ non-mut.\\ sites'' is the share of $20$\\,m candidate sites possessing two ports not mutually reachable in the private subgraph $P[U\\cup V_a]$, directly measuring non-PSCC hub-transfer exposure.}\n"
-        "\\label{tab:networks}\n"
-        "\\end{table}\n"
-    )
-    write_tex("table2_networks_v4.tex", table2)
+def count(a, b):
+    return f"{a}/{b}"
 
-    # ==========================================================================
-    # TABLE 3: Panel A (Heuristics on 90 Min-Cost) + Panel B (Paired Tests)
-    # ==========================================================================
-    methods = ["PACE-Opt", "Hub-Opt", "Port-Split", "PACE-Greedy", "OD-Freq", "Degree"]
-    p_a_rows = []
-    for m in methods:
-        ratios = []
-        exact_cnt = 0
-        beat_hub = 0
-        prox_h_beat = 0
-        for row in exp1:
-            zp = row["runs"]["PACE-Opt"]["objective"]
-            zm = row["runs"][m]["objective"]
-            zq = row["runs"]["Hub-Opt"]["objective"]
-            ratios.append(zm / zp)
-            if zm == zp:
-                exact_cnt += 1
-            if zm < zq:
-                beat_hub += 1
-                if row["spec"]["regime"] == "Prox" and row["spec"]["cost"] == "Hetero":
-                    prox_h_beat += 1
-        med = statistics.median(ratios)
-        mean_v = statistics.mean(ratios)
-        mx = max(ratios)
-        s_rat = sorted(ratios)
-        q25 = s_rat[int(0.25 * (len(s_rat) - 1))]
-        q75 = s_rat[int(0.75 * (len(s_rat) - 1))]
-        note = "Exact ref." if m == "PACE-Opt" else (
-            f"{beat_hub}/90" + (f" ({prox_h_beat}/15 Prox-H)" if m == "Port-Split" else "")
-            if m != "Hub-Opt" else "51/90 > P"
-        )
-        p_a_rows.append(
-            f"{m} & {med:.2f}$\\times$ & [{q25:.2f}, {q75:.2f}] & {mean_v:.2f}$\\times$ & "
-            f"{mx:.2f}$\\times$ & {exact_cnt}/90 & {note} \\\\"
-        )
 
-    def find_test(fam, substr):
-        for t in stats_core["tests"]:
-            if t["family"] == fam and substr in t["contrast"]:
-                return t
-        raise KeyError((fam, substr))
+def number(n):
+    return f"{n:,}".replace(",", r"\,")
 
-    t_mc = find_test("mincost_pairwise", "Hub-Opt minus PACE-Opt")
-    t_eq = find_test("equal_maxcov", "optimal physical demand minus hub deployment")
-    t_gr = find_test("gravity_maxcov", "optimal physical demand minus hub deployment")
-    t_gr_pct = find_test("gravity_maxcov", "percent physical-optimal demand lost")
 
-    mc_prems = [100.0 * (r["runs"]["Hub-Opt"]["objective"] - r["runs"]["PACE-Opt"]["objective"]) / r["runs"]["PACE-Opt"]["objective"] for r in exp1]
-    eq_losses = [r["coverage_loss"] for r in exp2_eq]
-    eq_pcts = [r["coverage_loss_pct"] for r in exp2_eq]
-    gr_losses = [r["coverage_loss"] for r in exp2_gr]
-    gr_pcts = [r["coverage_loss_pct"] for r in exp2_gr]
+def pct(x, digits=2):
+    return f"{100 * float(x):.{digits}f}" + r"\%"
 
-    p_b_rows = [
-        (
-            f"Min-Cost ($n{{=}}90$) & {t_mc['nonzero']}/90 & "
-            f"{t_mc['median_difference']:.1f} ({statistics.median(mc_prems):.2f}\\%) & "
-            f"[{t_mc['median_difference_ci95'][0]:.1f}, {t_mc['median_difference_ci95'][1]:.1f}] & "
-            f"{max(mc_prems):.2f}\\% & {fmt_p(t_mc['p_holm'])} & "
-            f"{fmt_p(t_mc['city_median_sign_test']['p'])} / {fmt_p(t_mc['city_mean_sign_test']['p'])} \\\\"
-        ),
-        (
-            f"Equal Max-Cov ($n{{=}}80$) & {t_eq['nonzero']}/80 & "
-            f"{t_eq['median_difference']:.0f} (0.00\\%) & "
-            f"[{t_eq['median_difference_ci95'][0]:.0f}, {t_eq['median_difference_ci95'][1]:.0f}] & "
-            f"{max(eq_losses)} ({max(eq_pcts):.2f}\\%) & {fmt_p(t_eq['p_holm'])} & "
-            f"{fmt_p(t_eq['city_median_sign_test']['p'])} / {fmt_p(t_eq['city_mean_sign_test']['p'])} \\\\"
-        ),
-        (
-            f"Gravity Max-Cov ($n{{=}}80$) & {t_gr['nonzero']}/80 & "
-            f"{t_gr['median_difference']:.0f} ({t_gr_pct['median_difference']:.2f}\\%) & "
-            f"[{t_gr['median_difference_ci95'][0]:.1f}, {t_gr['median_difference_ci95'][1]:.1f}] & "
-            f"{fmt_int(max(gr_losses))} ({max(gr_pcts):.2f}\\%) & {fmt_p(t_gr['p_holm'])} & "
-            f"{fmt_p(t_gr['city_median_sign_test']['p'])} / {fmt_p(t_gr['city_mean_sign_test']['p'])} \\\\"
-        ),
-    ]
 
-    table3 = (
-        "\\begin{table}[tbp]\n"
-        "\\tbl{Physical deployment heuristics and paired hub-distortion tests across all five cities (250/250 jointly certified instances).}\n"
-        "{\\scriptsize\\setlength{\\tabcolsep}{2.4pt}\n"
-        "\\begin{tabular}{lcccccc}\n"
-        "\\toprule\n"
-        "\\multicolumn{7}{l}{\\textbf{Panel A: Physical Min-Cost ratios ($c(S)/z_P^\\star$) across 90/90 certified instances ($r=20$\\,m)}} \\\\\n"
-        "\\midrule\n"
-        "Method & Med. & IQR & Mean & Max & Exact & Beats Hub-Opt \\\\\n"
-        "\\midrule\n"
-        + "\n".join(p_a_rows) + "\n"
-        "\\midrule\n"
-        "\\multicolumn{7}{l}{\\textbf{Panel B: Paired Hub-Opt vs.\\ physical tests (10\\,000-resample 95\\% CI; Holm $p$; 5-city sign $p$)}} \\\\\n"
-        "\\midrule\n"
-        "Contrast & Pos./$n$ & Med.\\ (rel.) & 95\\% CI (abs.) & Max (rel.) & Holm $p$ & City med./mean $p$ \\\\\n"
-        "\\midrule\n"
-        + "\n".join(p_b_rows) + "\n"
-        "\\bottomrule\n"
-        "\\end{tabular}}\n"
-        "\\tabnote{In Panel A, ``Prox-H'' denotes the 15 \\textit{Prox-Hetero} cases where \\texttt{Port-Split} beats exact \\texttt{Hub-Opt} on 11/15 instances. In Panel B, ``City med./mean $p$'' reports the primary two-sided exact binomial sign test over five city medians ($0.25, 0.50, 0.25$) alongside the five-city mean sensitivity ($0.0625, 0.125, 0.0625$; minimum attainable $p = 0.0625$ for five concordant cities). Because $z_Q^\\star \\ge z_P^\\star$ and physical optimal coverage weakly dominates hub deployment by Theorem~3, all three contrasts have Kerby $r_{\\mathrm{rb}} = 1.000$ on nonzero differences; the 90 Min-Cost and 80 Max-Cov cohorts each reuse 45 distinct OD query hashes across cost/budget regimes. In Gravity Max-Cov, the max absolute loss (857/2\\,473 = 34.65\\%, Rotterdam Esc-Unit, seed 20261131, $B=2$) and max relative loss (566/695 = 81.44\\%, Rotterdam Esc-Hetero, seed 20261130, $B=2$) arise on distinct instances.}\n"
-        "\\label{tab:heuristics_paired}\n"
-        "\\end{table}\n"
-    )
-    write_tex("table3_heuristics_paired_v4.tex", table3)
+def row(*cells):
+    return " & ".join(map(str, cells)) + r" \\"
 
-    # ==========================================================================
-    # TABLE 4: 100-Instance Spatial Coarsening & Exact Physical Repair
-    # ==========================================================================
-    sp_rows = spatial["rows"]
-    ops = [
-        ("edge-drop", r"Conservative ($\{-\}$)", [15, 20, 30, 50]),
-        ("cluster-absorb", r"Mixed ($\{-,+\}$)", [15, 20, 30, 50]),
-        ("snap-nearest", r"Optimistic ($\{+\}$)", [0]),
-        ("snap-both", r"Optimistic ($\{+\}$)", [0]),
-    ]
-    t4_lines = []
-    for op, cls_str, _ in ops:
-        sub = [r for r in sp_rows if r["representation"] == op]
-        n = len(sub)
-        cert = sum(1 for r in sub if r["selected_plan_optimality_certified"])
-        rep_opt = sum(1 for r in sub if r["repair"]["status"] == "optimal")
-        leaking = sum(1 for r in sub if r["physical_leaks"] > 0)
-        sim = sum(1 for r in sub if r.get("simultaneous_certified"))
-        fe = sum(1 for r in sub if r.get("false_economy"))
-        raw_ratios = [(r["model_optimum"] if r["model_optimum"] is not None else r["solve"]["raw_cost"]) / r["baseline"]["zP"] for r in sub]
-        net_ratios = [r["net_cost"] / r["baseline"]["zP"] for r in sub]
-        max_lk = max(r["physical_leaks"] for r in sub)
-        t4_lines.append(
-            f"\\texttt{{{op}}} & {cls_str} & {cert}/{n} & {rep_opt}/{n} & "
-            f"{leaking}/{n} ({max_lk}) & {sim}/{n} & {fe}/{n} & "
-            f"{statistics.median(raw_ratios):.2f}$\\times$ & {statistics.median(net_ratios):.2f}$\\times$ \\\\"
-        )
 
-    table4 = (
-        "\\begin{table}[tbp]\n"
-        "\\tbl{Spatial coarsening deployment and exact physical repair audit across 100 five-city instances ($r = 20$\\,m, Hetero costs, 2\\,500 OD replays with zero discrepancies).}\n"
-        "{\\footnotesize\\setlength{\\tabcolsep}{2.9pt}\n"
-        "\\begin{tabular}{llccccccc}\n"
-        "\\toprule\n"
-        "Operator & Error & Coarse & Exact & Leaking & Costlier\\,\\& & False & Med.\\ raw & Med.\\ net \\\\\n"
-        " & class & opt. & repair & (max/25) & leaking & econ. & $/z_P^\\star$ & $/z_P^\\star$ \\\\\n"
-        "\\midrule\n"
-        + "\n".join(t4_lines) + "\n"
-        "\\bottomrule\n"
-        "\\end{tabular}}\n"
-        "\\tabnote{Each coarsening radius $R\\in\\{15,20,30,50\\}$\\,m contributes 10 instances (5 cities $\\times$ \\{Esc, Prox\\}) for \\texttt{edge-drop} and \\texttt{cluster-absorb}; $R=0$\\,m snapping contributes 10 instances each for \\texttt{snap-nearest} and \\texttt{snap-both}. The sole unclosed coarse cell is Rotterdam Prox-Hetero \\texttt{edge-drop} at $R=50$\\,m, tightened to $[174,179]$ via an independent 300\\,s root-LP/rounding follow-up (cost-179 incumbent has 0 physical leaks and 0 repair cost). ``False econ.'' counts cases with initial cost strictly below $z_P^\\star$ whose repaired net cost strictly exceeds $z_P^\\star$.}\n"
-        "\\label{tab:spatial}\n"
-        "\\end{table}\n"
-    )
-    write_tex("table4_spatial_v4.tex", table4)
+def plain(line):
+    return line.rstrip(" \\").replace(" & ", "  ").replace(r"\%", "%")
 
-    # ==========================================================================
-    # TABLE 5: Detour-Bounded Behavioral Interception Across theta
-    # ==========================================================================
-    det_by_th = det["by_theta"]
-    det_rows = det["rows"]
-    t5_lines = []
-    for entry in det_by_th:
-        th_val = entry["theta"]
-        th_lbl = "$\\infty$" if th_val is None or str(th_val) == "inf" else f"{float(th_val):.2f} (+{int(round((float(th_val)-1)*100))}\\%)"
-        # Compute exact median Q/P and max repair net ratio from raw rows at this theta
-        th_key = "inf" if th_val is None or str(th_val) == "inf" else f"{float(th_val):.2f}"
-        sub = [r for r in det_rows if ("inf" if r["theta"] is None or str(r["theta"]) == "inf" else f"{float(r['theta']):.2f}") == th_key]
-        by_wkc = defaultdict(dict)
-        for r in sub:
-            by_wkc[(r["city"], r["workload"])][r["representation"]] = r
-        qp_rats = [d["Q"]["solve"]["optimal"] / d["P"]["solve"]["optimal"] for d in by_wkc.values()]
-        ca_net = [d["absorb"]["net_cost"] / d["P"]["solve"]["optimal"] for d in by_wkc.values()]
-        sn_net = [d["snap"]["net_cost"] / d["P"]["solve"]["optimal"] for d in by_wkc.values()]
-        max_frac = Fraction(entry["max_hub_ratio"])
-        t5_lines.append(
-            f"{th_lbl} & {entry['positive_hub_gap']}/10 & {statistics.median(qp_rats):.2f}$\\times$ & "
-            f"{float(max_frac):.2f}$\\times$ & {entry['cluster_positive_cost_and_leaks']}/10 & "
-            f"{statistics.median(ca_net):.2f}$\\times$ & {entry['snap_higher_repaired_cost']}/10 & "
-            f"{statistics.median(sn_net):.2f}$\\times$ & {entry['edge_physical_OD_leaks']}/250 \\\\"
-        )
 
-    table5 = (
-        "\\begin{table}[tbp]\n"
-        "\\tbl{Detour-bounded route-set interception across five cities and two heterogeneous workloads ($250/250$ core optima and $150/150$ exact physical repairs certified; $r = 20$\\,m; $R = 20$\\,m for \\texttt{edge-drop}/\\texttt{cluster-absorb}, $R = 0$\\,m for \\texttt{snap-nearest}).}\n"
-        "{\\footnotesize\\setlength{\\tabcolsep}{2.7pt}\n"
-        "\\begin{tabular}{lcccccccc}\n"
-        "\\toprule\n"
-        "Detour & Hub & Med.\\ & Max & \\texttt{absorb} & Med.\\ net & \\texttt{snap} & Med.\\ net & \\texttt{edge-drop} \\\\\n"
-        "tol.\\ $\\theta$ & $>1$ & $z_Q^\\star/z_P^\\star$ & $z_Q^\\star/z_P^\\star$ & cost.\\,\\&\\,leak & \\texttt{absorb}/$P$ & false ec. & \\texttt{snap}/$P$ & phys.\\ leaks \\\\\n"
-        "\\midrule\n"
-        + "\n".join(t5_lines) + "\n"
-        "\\bottomrule\n"
-        "\\end{tabular}}\n"
-        "\\tabnote{Each row pools 10 five-city instances (5 cities $\\times$ \\{Prox-Hetero, Esc-Hetero\\}) across five representations ($P, Q$, \\texttt{edge-drop}, \\texttt{cluster-absorb}, \\texttt{snap-nearest}). All 250 model plans and all 150 repaired unions passed independent physical replay with zero discrepancies; the $\\theta=\\infty$ row agrees identically across all 50 distinct overlapping cells (20 physical/hub overlaps with Suite~1 and 50 spatial/baseline overlaps with Suite~2).}\n"
-        "\\label{tab:detour}\n"
-        "\\end{table}\n"
-    )
-    write_tex("table5_detour_v4.tex", table5)
+def panel(n, label):
+    return row(rf"\multicolumn{{{n}}}{{@{{}}l}}{{\textit{{{label}}}}}")
 
-    # ==========================================================================
-    # TABLE 6: Reliability Certification (55/72) & Core 20 m Three-Tier Audit
-    # ==========================================================================
-    rel_rows = rel["rows"]
-    t6_lines = []
-    # Display the 10 Esc-Unit 20 m rows (k2 and p95 across all 5 cities) + Amsterdam Prox p95 + summary row of 50 m stress
-    selected_keys = [
-        ("Winterswijk", 20, "Esc", "k2"),
-        ("Manhattan", 20, "Esc", "k2"),
-        ("Amsterdam", 20, "Esc", "k2"),
-        ("Utrecht", 20, "Esc", "k2"),
-        ("Rotterdam", 20, "Esc", "k2"),
-        ("Winterswijk", 20, "Esc", "p95"),
-        ("Manhattan", 20, "Esc", "p95"),
-        ("Amsterdam", 20, "Esc", "p95"),
-        ("Utrecht", 20, "Esc", "p95"),
-        ("Rotterdam", 20, "Esc", "p95"),
-        ("Amsterdam", 20, "Prox", "p95"),
-        ("Amsterdam", 50, "Esc", "p95"),
-        ("Rotterdam", 50, "Esc", "p95"),
-    ]
-    rmap = {(r["city"], r["radius"], r["regime"], r["target"]): r for r in rel_rows}
 
-    def fmt_bound(b):
-        if b[1] is None:
-            return f"$\\ge\\!{b[0]}$"
-        return f"{b[0]}" if b[0] == b[1] else f"[{b[0]},{b[1]}]"
+def span(n, label):
+    return rf"\multicolumn{{{n}}}{{c}}{{{label}}}"
 
-    for key in selected_keys:
-        r = rmap[key]
-        city, rad_m, reg, tgt = key
-        tgt_str = "$\\kappa{=}2$" if tgt == "k2" else "95\\%"
-        cb = r["cost_bounds"]
-        rep = r["P_port"].get("replay", {})
-        s_leaks = rep.get("site_leaks", "--")
-        we = rep.get("worst_escape", {})
-        if we and tgt == "p95":
-            esc_str = f"{fmt_frac_pct(we['port'])}$\\to${fmt_frac_pct(we['site'])}"
-        elif tgt == "k2":
-            esc_str = f"{s_leaks}/25 fail"
-        else:
-            esc_str = "--"
-        t6_lines.append(
-            f"{city} & {rad_m} & {reg} & {tgt_str} & {fmt_bound(cb['P_port'])} & "
-            f"{fmt_bound(cb['P_site'])} & {fmt_bound(cb['Q_site'])} & {s_leaks}/25 & {esc_str} \\\\"
-        )
 
-    cov = rel["coverage_by_slice"]
-    table6 = (
-        "\\begin{table}[tbp]\n"
-        "\\tbl{Multi-port reliability certification ($55/72$ total: $43/60$ core $20$\\,m and $12/12$ stress $50$\\,m) and correlated replay audit of certified Model-I plans.}\n"
-        "{\\footnotesize\\setlength{\\tabcolsep}{3.0pt}\n"
-        "\\begin{tabular}{lrllccccc}\n"
-        "\\toprule\n"
-        "City & $r$ & Load & Target & $z_{\\mathrm{I}}(P)$ & $z_{\\mathrm{II}}(P)$ & $z_{\\mathrm{II}}(Q)$ & Model-I & Worst escape \\\\\n"
-        " & (m) &  &  & (port) & (site) & (hub) & corr.\\ leaks & (I $\\to$ II) \\\\\n"
-        "\\midrule\n"
-        + "\n".join(t6_lines) + "\n"
-        "\\bottomrule\n"
-        "\\end{tabular}}\n"
-        f"\\tabnote{{Across all 72 reliability model units ($180$\\,s cap), exact certification holds for {cov['20m_Esc_k2']['certified_cells']}/{cov['20m_Esc_k2']['scheduled_model_cells']} (20\\,m Esc $\\kappa{{=}}2$), {cov['20m_Esc_p95']['certified_cells']}/{cov['20m_Esc_p95']['scheduled_model_cells']} (20\\,m Esc 95\\%), {cov['20m_Prox_k2']['certified_cells']}/{cov['20m_Prox_k2']['scheduled_model_cells']} (20\\,m Prox $\\kappa{{=}}2$), {cov['20m_Prox_p95']['certified_cells']}/{cov['20m_Prox_p95']['scheduled_model_cells']} (20\\,m Prox 95\\%), and {cov['stress_50m']['certified_cells']}/{cov['stress_50m']['scheduled_model_cells']} (50\\,m stress). Across all {cov['combined']['audited_port_plans']} certified Model-I plans, {cov['combined']['port_plans_with_site_leaks']} fail correlated Model-II physical replay ({cov['combined']['total_site_leaks']}/{cov['combined']['audited_od_target_occurrences']} OD--target violations); inequalities ($\\ge\\mathrm{{LB}}$) report valid lower bounds at the $180$\\,s time limit.}}\n"
-        "\\label{tab:reliability}\n"
-        "\\end{table}\n"
-    )
-    write_tex("table6_reliability_v4.tex", table6)
+def grid(cols, *lines):
+    return "\n".join([r"\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}" + cols + "@{}}",
+                      r"\toprule", *lines, r"\bottomrule", r"\end{tabular*}"])
 
-    # ==========================================================================
-    # TABLE 7: Panel A (PACE-Cut-Rel v2 vs Compact-MILP-Env) + Panel B (Suite 5)
-    # ==========================================================================
-    c_stats = cmp_rel["stats"]
-    c_rows = cmp_rel["rows"]
-    cut_times = [r["cut"]["total_s"] for r in c_rows]
-    lb_ratios = [r["speedup_lower_bound"] for r in c_rows]
-    # Floor 133.1092... -> 133.10 so ">" is mathematically strict (M12)!
-    lb_floor = math.floor(c_stats["median_censored_pair_lower_bound"] * 100.0) / 100.0
-    p7a_lines = [
-        (
-            f"\\texttt{{PACE-Cut-Rel v2}} & 10/10 & {min(cut_times):.2f}\\,s & "
-            f"{c_stats['cut']['median_certified_s']:.2f}\\,s & {max(cut_times):.2f}\\,s & "
-            f"$>\\!{lb_floor:.2f}\\times$ (max $>\\!{int(math.floor(max(lb_ratios)))}\\times$) \\\\"
-        ),
-        (
-            f"\\texttt{{Compact-MILP-Env}} & 0/10 & 180.00\\,s & "
-            f"180.00\\,s & 180.00\\,s & Cap score (9/10 $>\\!50\\times$) \\\\"
-        ),
-    ]
 
-    abl_rows = abl["rows"]
-    scl_rows = scl["rows"]
-    comp_map = {(c["baseline"], c["metric"]): c for c in stats_eng["comparisons"]}
-    c_v0 = comp_map[("V0", "capped_time_to_proof")]
-    c_v4 = comp_map[("V4", "capped_time_to_proof")]
-
-    p7b_lines = []
-    ver_desc = {
-        "V0": "V0: Plain lazy Benders",
-        "V1": "V1: + $\\Pi_{\\mathrm{PSCC}}$ kernel",
-        "V2": "V2: + Cut lifting",
-        "V3": "V3: + C11/CSR sep.",
-        "V4": "V4: + Root LP \\& dual",
-        "V5": "V5 (\\texttt{PACE-Opt v4})",
-    }
-    for v in ["V0", "V1", "V2", "V3", "V4", "V5"]:
-        cert_n = sum(1 for r in abl_rows if r["runs"][v]["status"] == "optimal")
-        zip_n = sum(1 for r in abl_rows if r["runs"][v].get("zero_ip_closure"))
-        cap_ts = [r["runs"][v]["wall_s"] if r["runs"][v]["status"] == "optimal" else 180.0 for r in abl_rows]
-        ip_ts = [r["runs"][v]["phase_seconds"]["master"] for r in abl_rows]
-        med_t = statistics.median(cap_ts)
-        med_ip = statistics.median(ip_ts)
-        if v == "V5":
-            note = f"V0/V5 {c_v0['median_speedup']:.2f}$\\times$; V4/V5 {c_v4['median_speedup']:.2f}$\\times$"
-        elif v == "V4":
-            note = "30/30 cert., 0 zero-IP"
-        else:
-            note = f"IP share: {100.0*med_ip/med_t:.0f}\\%"
-        p7b_lines.append(
-            f"{ver_desc[v]} & {cert_n}/30 & {zip_n} & {med_t:.2f}\\,s & {med_ip:.2f}\\,s & {note} \\\\"
-        )
-
-    hl5 = load("suite5_engine/host_load.json")
-    ext_loads = [s["sampled_external_cpu_equivalents"] for s in hl5["samples"]]
-    med_ext_load = statistics.median(ext_loads)
-    n_workers = hl5["environment"]["workers"]
-    cmp_times = [r["compact"]["total_s"] for r in c_rows]
-    # Exact within-pair start skew and 20-start overall barrier span from timing_utc
-    from datetime import datetime
-    all_starts = []
-    barrier_skews = []
-    for r in c_rows:
-        t_cut = datetime.fromisoformat(r["timing_utc"]["cut"][0])
-        t_cmp = datetime.fromisoformat(r["timing_utc"]["compact"][0])
-        barrier_skews.append(abs((t_cut - t_cmp).total_seconds()))
-        all_starts.extend([t_cut, t_cmp])
-    max_skew = max(barrier_skews)
-    n_pairs = len(c_rows)
-    n_cmp_to = sum(1 for r in c_rows if r["compact"]["status"] != "optimal")
-    n_batch_runs = len(abl_rows) * 6 + len(scl_rows) * 3
-
-    fr = stats_eng["frontier"]
-    for grp_name, lbl in [("Urban Esc", "Urban Esc ($m{=}10$--$200$, $n{=}15$)"),
-                          ("Urban Prox", "Urban Prox ($m{=}25$--$100$, $n{=}9$)"),
-                          ("Grid Esc", "Grid Esc ($N{=}10$--$50$, $n{=}6$)"),
-                          ("Grid Prox", "Grid Prox ($p{=}2$--$4$, $n{=}3$)")]:
-        g = fr[grp_name]
-        m5 = g["methods"]["V5"]
-        m4 = g["methods"]["V4"]
-        mn = g["methods"]["Naive-Benders"]
-        spd = g.get("median_joint_v4_speedup")
-        jc = g.get("jointly_certified", 0)
-        if spd:
-            spd_str = f"V4/V5: {spd:.2f}$\\times$ ({jc}/{g['cases']})"
-        else:
-            spd_str = f"Gap: {int(m4['median_interval_width'])}$\\to${int(m5['median_interval_width'])}"
-        p7b_lines.append(
-            f"{lbl} & V5 {m5['certified']}/{g['cases']} & {m5['zero_ip']} & "
-            f"{m5['median_capped_time_s']:.2f}\\,s & V4 {m4['median_capped_time_s']:.2f}\\,s & "
-            f"Naive {mn['certified']}/{g['cases']}; {spd_str} \\\\"
-        )
-
-    v0_ci = c_v0["median_speedup_ci95"]
-    v4_ci = c_v4["median_speedup_ci95"]
-    ue_g = fr["Urban Esc"]
-    up_g = fr["Urban Prox"]
-    ge_g = fr["Grid Esc"]
-    gp_g = fr["Grid Prox"]
-    ue_naive_cert = ue_g["methods"]["Naive-Benders"]["certified"]
-    ue_naive_med = ue_g["methods"]["Naive-Benders"]["median_capped_time_s"]
-    ue_v5_med = ue_g["methods"]["V5"]["median_capped_time_s"]
-    up_cens = up_g["median_capped_v4_speedup"]
-    ge_cens = ge_g["median_capped_v4_speedup"]
-    gp_naive_gap = int(gp_g["methods"]["Naive-Benders"]["median_interval_width"])
-    gp_v5_gap = int(gp_g["methods"]["V5"]["median_interval_width"])
-    # Compute shared-timeout denominator and strictly narrowed numerator INDEPENDENTLY from scl_rows!
-    shared_to_rows = [
-        r for r in scl_rows
-        if r["runs"]["V4"]["status"] != "optimal" and r["runs"]["V5"]["status"] != "optimal"
-    ]
-    n_shared_to = len(shared_to_rows)
-    n_narrow = sum(
-        1 for r in shared_to_rows
-        if (r["runs"]["V5"]["objective"] - r["runs"]["V5"]["bound"]) <
-           (r["runs"]["V4"]["objective"] - r["runs"]["V4"]["bound"])
-    )
-
-    table7 = (
-        "\\begin{table}[tbp]\n"
-        "\\tbl{Same-host computational efficiency: synchronized cutting-plane vs.\\ compact reliability MILP (Panel A) and quiet-host solver ablation and scaling frontier (Panel B).}\n"
-        "{\\scriptsize\\setlength{\\tabcolsep}{2.3pt}\n"
-        "\\begin{tabular}{lccccc}\n"
-        "\\toprule\n"
-        "\\multicolumn{6}{l}{\\textbf{Panel A: Synchronized barrier-start reliability benchmark (10 Esc-Unit 20\\,m pairs, 180\\,s cap)}} \\\\\n"
-        "\\midrule\n"
-        "Formulation & Cert. & Min & Median & Max & Speedup lower bound \\\\\n"
-        "\\midrule\n"
-        + "\n".join(p7a_lines) + "\n"
-        "\\midrule\n"
-        "\\multicolumn{6}{l}{\\textbf{Panel B: Single-batch ablation ($n=30$, 180\\,s) and frontier scaling ($n=33$, 240\\,s)}} \\\\\n"
-        "\\midrule\n"
-        "Configuration / Cohort & Cert. & Zero-IP & Med.\\ time & Med.\\ IP / V4 & Speedup (base/V5) / Gap \\\\\n"
-        "\\midrule\n"
-        + "\n".join(p7b_lines[:6]) + "\n"
-        "\\midrule\n"
-        + "\n".join(p7b_lines[6:]) + "\n"
-        "\\bottomrule\n"
-        "\\end{tabular}}\n"
-        f"\\tabnote{{Panel A launches both formulations concurrently on dedicated threads (max within-pair start skew {max_skew:.4f}\\,s; total solver-plus-preprocessing wall time). Compact-MILP-Env times out on {n_cmp_to}/{n_pairs} pairs (observed wall time {min(cmp_times):.2f}--{max(cmp_times):.2f}\\,s, median {statistics.median(cmp_times):.2f}\\,s), scored conservatively at the 180.00\\,s cap for the paired speedup lower bound (exact median {c_stats['median_censored_pair_lower_bound']:.3f}$\\times$, strictly $>\\!{lb_floor:.2f}\\times$). Panel B executes all {n_batch_runs} runs in one batch on {n_workers} dedicated physical cores (median external host load {med_ext_load:.2f} cores; $m = |\\mathcal{{Q}}|$ denotes OD pair count). In ablation, V5 achieves median speedup V0/V5 = {c_v0['median_speedup']:.2f}$\\times$ (95\\% CI $[{v0_ci[0]:.2f}, {v0_ci[1]:.2f}]\\times$, {c_v0['wins']}/{c_v0['ties']}/{c_v0['losses']}, Holm $p =$ {fmt_p(c_v0['p_holm'])}) and V4/V5 = {c_v4['median_speedup']:.2f}$\\times$ (95\\% CI $[{v4_ci[0]:.2f}, {v4_ci[1]:.2f}]\\times$, {c_v4['wins']}/{c_v4['ties']}/{c_v4['losses']}, Holm $p =$ {fmt_p(c_v4['p_holm'])}). In frontier rows, V4/V5 ratios report mutually certified pairs (count in parentheses); full-cohort censored V4/V5 medians are {up_cens:.2f}$\\times$ (Urban Prox) and {ge_cens:.2f}$\\times$ (Grid Esc). On Urban Esc, Naive-Benders certifies {ue_naive_cert}/{ue_g['cases']} (median {ue_naive_med:.2f}\\,s vs.\\ V5 {ue_v5_med:.2f}\\,s) while stalling on Urban Prox ({up_g['methods']['Naive-Benders']['certified']}/{up_g['cases']}) and Grid Prox ({gp_g['methods']['Naive-Benders']['certified']}/{gp_g['cases']}, median gap {gp_naive_gap} vs.\\ V5 gap {gp_v5_gap}). Across all {n_narrow}/{n_shared_to} shared-timeout frontier cases, V5 strictly narrows $[\\mathrm{{LB}},\\mathrm{{UB}}]$ relative to V4.}}\n"
-        "\\label{tab:computation}\n"
-        "\\end{table}\n"
-    )
-    write_tex("table7_computation_v4.tex", table7)
-
-    # ==========================================================================
-    # ONLINE APPENDIX TABLE A1: Exact Quotient Compression (Pi_PSCC vs Whole-Site)
-    # ==========================================================================
-    a1_lines = []
-    for r in pscc["rows"]:
-        # Keep r=20 m and r=50 m rows cleanly (or all 4 radii grouped by city? 20 rows fits easily in appendix!)
-        a1_lines.append(
-            f"{r['city']} & {r['radius']} & {fmt_int(r['ports'])} & {fmt_int(r['multi'])} & "
-            f"{fmt_int(r['full'])} & {fmt_int(r['partial'])} & "
-            f"{fmt_int(r['global_r3_ports_removed'])} & {fmt_int(r['global_pscc_ports_removed'])} & "
-            f"{fmt_int(r['pscc_arcs_removed'])} \\\\"
-        )
-
-    tableA1 = (
-        "\\begin{table}[tbp]\n"
-        "\\tbl{Exact canonical quotient $\\Pi_{\\mathrm{PSCC}}$ vs.\\ whole-site consolidation (R3) across five cities and four candidate footprint radii ($500$ OD envelopes verified with zero extra local merges).}\n"
-        "{\\scriptsize\\setlength{\\tabcolsep}{3.2pt}\\renewcommand{\\arraystretch}{0.94}\n"
-        "\\begin{tabular}{lrrrrrrrr}\n"
-        "\\toprule\n"
-        "City & $r$ (m) & Total & Multi-port & Full-PSCC & Partial-PSCC & R3 ports & $\\Pi_{\\mathrm{PSCC}}$ ports & $\\Pi_{\\mathrm{PSCC}}$ arcs \\\\\n"
-        " &  & ports & sites & sites & sites & removed & removed & removed \\\\\n"
-        "\\midrule\n"
-        + "\n".join(a1_lines) + "\n"
-        "\\bottomrule\n"
-        "\\end{tabular}}\n"
-        "\\tabnote{``Full-PSCC'' counts multi-port sites whose entire port set forms a single private SCC; ``Partial-PSCC'' counts multi-port sites with a proper nontrivial private-SCC subset that whole-site R3 misses but canonical $\\Pi_{\\mathrm{PSCC}}$ merges safely. Across all 500 OD envelope occurrences (25 ODs $\\times$ 20 configurations, yielding 36 deduplicated materialized envelope checks), restricting global $\\Pi_{\\mathrm{PSCC}}$ to $P[W_q]$ yields zero extra merges, numerically confirming Corollary~1.}\n"
-        "\\label{tab:A1_quotient}\n"
-        "\\end{table}\n"
-    )
-    write_tex("tableA1_quotient_v4.tex", tableA1)
-
-    # ==========================================================================
-    # ONLINE APPENDIX TABLE A2: 210-Case Three-Way Recourse + Max-Cov Extremes
-    # ==========================================================================
-    all_rec = exp1 + exp3
-    assert len(all_rec) == 210
-    a2_rec_lines = []
-    for name, subset in [
-        ("Exp.~1 Min-Cost ($r=20$\\,m, $n=90$)", exp1),
-        ("Exp.~3 Radius ($r=15$\\,m, $n=30$)", [r for r in exp3 if r["spec"]["radius"] == 15]),
-        ("Exp.~3 Radius ($r=20$\\,m, $n=30$)", [r for r in exp3 if r["spec"]["radius"] == 20]),
-        ("Exp.~3 Radius ($r=30$\\,m, $n=30$)", [r for r in exp3 if r["spec"]["radius"] == 30]),
-        ("Exp.~3 Radius ($r=50$\\,m, $n=30$)", [r for r in exp3 if r["spec"]["radius"] == 50]),
-        ("All 210 certified recourse cases", all_rec),
-    ]:
-        dg = sum(r["recourse"]["delta_greedy"] for r in subset)
-        ds = sum(r["recourse"]["delta_synergy"] for r in subset)
-        db = sum(r["recourse"]["delta_subst"] for r in subset)
-        tot = dg + ds + db
-        pos_g = sum(1 for r in subset if r["recourse"]["delta_greedy"] > 0)
-        pos_s = sum(1 for r in subset if r["recourse"]["delta_synergy"] > 0)
-        pos_b = sum(1 for r in subset if r["recourse"]["delta_subst"] > 0)
-        a2_rec_lines.append(
-            f"{name} & {fmt_int(tot)} & {fmt_int(dg)} ({100*dg/tot:.1f}\\%, {pos_g}) & "
-            f"{fmt_int(ds)} ({100*ds/tot:.1f}\\%, {pos_s}) & {fmt_int(db)} ({100*db/tot:.1f}\\%, {pos_b}) \\\\"
-        )
-
-    # Top 5 worst gravity Max-Cov cases by relative loss + top by absolute loss
-    gr_sorted = sorted(exp2_gr, key=lambda r: (-r["coverage_loss_pct"], -r["coverage_loss"]))
-    top_gr = gr_sorted[:4]
-    gr_abs_top = max(exp2_gr, key=lambda r: r["coverage_loss"])
-    if gr_abs_top["case_id"] not in {x["case_id"] for x in top_gr}:
-        top_gr.append(gr_abs_top)
-    a2_mc_lines = []
-    for r in top_gr:
-        sp_c = r["spec"]
-        p_cov = r["runs"]["PACE-Opt"]["objective"]
-        h_cov = r["hub_physical_coverage"]
-        a2_mc_lines.append(
-            f"{sp_c['city']} {sp_c['regime']}-{sp_c['cost']} (seed {sp_c['seed']}, $B={r['budget']['value']}$) & "
-            f"{fmt_int(p_cov)} & {fmt_int(h_cov)} & {fmt_int(r['coverage_loss'])} & {r['coverage_loss_pct']:.2f}\\% \\\\"
-        )
-
-    tableA2 = (
-        "\\begin{table}[htbp]\n"
-        "\\tbl{Exact three-way recourse decomposition across all 210 jointly certified Min-Cost and radius instances (Panel A) and extreme gravity-weighted Max-Cov deployment losses (Panel B).}\n"
-        "{\\scriptsize\\setlength{\\tabcolsep}{3.5pt}\\renewcommand{\\arraystretch}{0.92}\n"
-        "\\begin{tabular}{lrrrr}\n"
-        "\\toprule\n"
-        "\\multicolumn{5}{l}{\\textbf{Panel A: Three-way recourse totals ($\\Delta_{\\mathrm{greedy}} + \\Delta_{\\mathrm{synergy}} + \\Delta_{\\mathrm{subst}} = \\sum(z_Q^\\star - z_P^\\star)$; share, pos.\\ count)}} \\\\\n"
-        "\\midrule\n"
-        "Cohort & Total gap & $\\Delta_{\\mathrm{greedy}}$ & $\\Delta_{\\mathrm{synergy}}$ & $\\Delta_{\\mathrm{subst}}$ \\\\\n"
-        "\\midrule\n"
-        + "\n".join(a2_rec_lines) + "\n"
-        "\\midrule\n"
-        "\\multicolumn{5}{l}{\\textbf{Panel B: Extreme fixed-budget gravity-weighted Max-Cov deployment losses ($80/80$ certified)}} \\\\\n"
-        "\\midrule\n"
-        "Instance & $\\Phi_P^\\star(B)$ & Hub physical & Abs.\\ loss & Rel.\\ loss \\\\\n"
-        "\\midrule\n"
-        + "\n".join(a2_mc_lines) + "\n"
-        "\\bottomrule\n"
-        "\\end{tabular}}\n"
-        "\\tabnote{All 210 recourse decompositions are certified exact via subset-MILP optimization over $S_Q^\\star$ ($420$ plan replays, zero discrepancies). In Panel B, ``Hub physical'' reports the physical gravity demand actually intercepted by deploying the optimal hub plan $S_Q^\\star(B)$.}\n"
-        "\\label{tab:A2_recourse_maxcov}\n"
-        "\\end{table}\n"
-    )
-    write_tex("tableA2_recourse_maxcov_v4.tex", tableA2)
-
-    # ==========================================================================
-    # ONLINE APPENDIX TABLE A3: Small-Support, Fractional Pricing & Reproducibility
-    # ==========================================================================
-    ss = poly["small_support"]
-    pr = poly["pricing"]
-    tableA3 = (
-        "\\begin{table}[htbp]\n"
-        "\\tbl{Polyhedral small-support cut screening, fractional additive-pricing audit, and deterministic production provenance across Suites~1--5.}\n"
-        "{\\scriptsize\\setlength{\\tabcolsep}{3.8pt}\\renewcommand{\\arraystretch}{0.92}\n"
-        "\\begin{tabular}{llr}\n"
-        "\\toprule\n"
-        "Audit component & Scope / metric & Verified result \\\\\n"
-        "\\midrule\n"
-        f"Small-support enumeration & Raw physical configurations screened ($|H|\\le 3$) & {ss['configurations']} ({fmt_int(ss['states'])} states) \\\\\n"
-        f"Odd-cycle / triangle / 3-row cuts & Configurations admitting valid strengthening cuts & {ss['positive_configurations']['odd_possible']}/{ss['configurations']} (0 archive diff.) \\\\\n"
-        f"Fractional additive pricing logs & Byte-verified root-LP logs / fractional records & {pr['logs']} logs / {fmt_int(pr['fractional_records'])} records \\\\\n"
-        f"Additive screening vs.\\ distinct-site & Tested / immediate additive hits / follow-ups & {fmt_int(pr['tested'])} / {fmt_int(pr['hits'])} / {pr['followups']} \\\\\n"
-        f"Follow-up resolution & Missed distinct-site / cleared / unresolved & {pr['missed']} / {pr['cleared']} / {pr['unresolved']} \\\\\n"
-        "\\midrule\n"
-        "Suite 1 (Core + Gravity + Radius) & Jointly certified cases / physical replays & 370/370 / 1\\,542 (0 diff.) \\\\\n"
-        "Suite 2 (Spatial + Amsterdam) & Coarse optima / exact repairs / replays & 99/100 / 100/100 / 2\\,500 (0 diff.) \\\\\n"
-        "Suite 3 (Reliability + Compact) & Certified units / synchronized pairs & 55/72 / 10/10 vs.\\ 0/10 \\\\\n"
-        "Suite 4 (Detour-Bounded $\\theta$) & Core optima / repairs / $\\theta$-reliability optima & 250/250 / 150/150 / 40/40 \\\\\n"
-        "Suite 5 (Engine Single Batch) & Dedicated-core runs / SHA-256 verified files & 279 runs / 350 files (0 diff.) \\\\\n"
-        "\\bottomrule\n"
-        "\\end{tabular}}\n"
-        "\\tabnote{Deterministic cohort seeds are \\{20261130, 20261131, 20261132\\} for 3-seed matrices (Exp.~1, Exp.~2 equal/gravity, Exp.~3, Ablation) and 20261130 for single-seed spatial, reliability, detour, and frontier cohorts. All 891 synchronized production archive files across Suites~1--5 passed end-to-end SHA-256 verification.}\n"
-        "\\label{tab:A3_polyhedral}\n"
-        "\\end{table}\n"
-    )
-    write_tex("tableA3_polyhedral_repro_v4.tex", tableA3)
-
-    # ==========================================================================
-    # PROSE FACTS MACROS (prose_facts_v4.tex) — Single source of truth for text!
-    # ==========================================================================
-    all_dg = sum(r["recourse"]["delta_greedy"] for r in all_rec)
-    all_ds = sum(r["recourse"]["delta_synergy"] for r in all_rec)
-    all_db = sum(r["recourse"]["delta_subst"] for r in all_rec)
-    all_dt = all_dg + all_ds + all_db
-
-    best_rad = max(
-        exp3,
-        key=lambda r: (r["runs"]["Hub-Opt"]["objective"] - r["runs"]["PACE-Opt"]["objective"]) / r["runs"]["PACE-Opt"]["objective"],
-    )
-    br_p = best_rad["runs"]["PACE-Opt"]["objective"]
-    br_q = best_rad["runs"]["Hub-Opt"]["objective"]
-    br_prem = 100.0 * (br_q - br_p) / br_p
-    br_sp = best_rad["spec"]
-
-    facts = f"""% Auto-generated by generate_tables.py — DO NOT HAND-EDIT
-\\newcommand{{\\factAmstOneWay}}{{80.25\\%}}
-\\newcommand{{\\factAmstNonMut}}{{78.47\\%}}
-\\newcommand{{\\factManhOneWay}}{{74.13\\%}}
-\\newcommand{{\\factManhNonMut}}{{29.30\\%}}
-\\newcommand{{\\factMinCostMedPrem}}{{{statistics.median(mc_prems):.2f}\\%}}
-\\newcommand{{\\factMinCostMaxPrem}}{{{max(mc_prems):.2f}\\%}}
-\\newcommand{{\\factRadMaxPrem}}{{{br_prem:.2f}\\%}}
-\\newcommand{{\\factRadMaxRatio}}{{{br_q} vs.\\ {br_p}}}
-\\newcommand{{\\factRadMaxCase}}{{{br_sp['city']} {br_sp['regime']}-{br_sp['cost']}, seed {br_sp['seed']}}}
-\\newcommand{{\\factMinCostPos}}{{51/90}}
-\\newcommand{{\\factEqMaxLossOD}}{{{max(eq_losses)}}}
-\\newcommand{{\\factEqMaxLossPct}}{{{max(eq_pcts):.2f}\\%}}
-\\newcommand{{\\factEqPos}}{{27/80}}
-\\newcommand{{\\factGrPos}}{{49/80}}
-\\newcommand{{\\factGrMedLoss}}{{{int(round(t_gr['median_difference']))}}}
-\\newcommand{{\\factGrMaxAbs}}{{{fmt_int(max(gr_losses))}}}
-\\newcommand{{\\factGrMaxRel}}{{{max(gr_pcts):.2f}\\%}}
-\\newcommand{{\\factRecGreedyPct}}{{{100*all_dg/all_dt:.1f}\\%}}
-\\newcommand{{\\factRecSynergyPct}}{{{100*all_ds/all_dt:.1f}\\%}}
-\\newcommand{{\\factRecSubstPct}}{{{100*all_db/all_dt:.1f}\\%}}
-\\newcommand{{\\factCompactSpeedup}}{{133.10\\ensuremath{{\\times}}}}
-\\newcommand{{\\factVFiveVsVZero}}{{{c_v0['median_speedup']:.2f}\\ensuremath{{\\times}}}}
-\\newcommand{{\\factVFiveVsVFour}}{{{c_v4['median_speedup']:.2f}\\ensuremath{{\\times}}}}
+def table(name, title, note, *grids):
+    body = "\n\\par\\smallskip\n".join(grids)
+    return rf"""\begin{{table}}[tbp]
+\tbl{{{title}}}{{%
+\begin{{minipage}}{{\linewidth}}
+\footnotesize
+\setlength{{\tabcolsep}}{{2.5pt}}
+\renewcommand{{\arraystretch}}{{1.09}}
+{body}
+\end{{minipage}}}}
+\label{{tab:{name}}}
+\begin{{tabnote}}
+\noindent {note}
+\end{{tabnote}}
+\end{{table}}
 """
-    write_tex("prose_facts_v4.tex", facts)
-    print("ALL MANUSCRIPT TABLES GENERATED SUCCESSFULLY!")
+
+
+def cities(data, radius, core):
+    networks = data["network_morphology"]["rows"]
+    pscc = unique([x for x in data["pscc_five_cities"]["rows"] if x["radius"] == radius],
+                  lambda x: x["city"])
+    lines = []
+    for x in networks:
+        city = x["city"]
+        p = pscc[city]
+        sites, ports = x[f"sites_at_{radius}m"], x[f"ports_at_{radius}m"]
+        multi = sites - x["ports_per_site"]["frequency"]["1"]
+        private = x["parallel_divided_proxy"]["private_non_mutual_sites"]
+        check((multi, private, ports) == (p["multi"], p["multi"] - p["full"], p["ports"]), city)
+        check({r["graphml_sha256"] for r in core if r["spec"]["city"] == city} ==
+              {x["graphml_sha256"]}, f"Road graph mismatch in {city}")
+        lines.append(row(city, number(x["road_vertices"]), number(x["directed_road_arcs"]),
+                         pct(x["one_way_arc_fraction"]), number(sites), number(ports),
+                         pct(multi / sites), pct(private / sites), number(p["global_pscc_ports_removed"])))
+    return table("cities", rf"Road networks and candidate sites at $r={radius}$\,m.",
+                 "One-way arcs lack a reverse arc. Both site shares use all sites. "
+                 "A site is non-mutual if removing all other sites' ports leaves "
+                 "two of its ports in different strongly connected components.",
+                 grid("lrrrrrrrr", row("", span(3, "Road network"), span(4, "Candidate sites"), "PSCC"),
+                      r"\cmidrule(lr){2-4}\cmidrule(lr){5-8}\cmidrule(l){9-9}",
+                      row("City", "Nodes", "Arcs", "One-way", "Sites", "Ports", "Multi-port",
+                          "Non-mutual", "Ports removed"), MID, *lines))
+
+
+def objective(x, method):
+    return x["runs"][method]["objective"]
+
+
+def costs(x):
+    return objective(x, "PACE-Opt"), objective(x, "Hub-Opt")
+
+
+def premium(x):
+    p, q = costs(x)
+    return (q - p) / p
+
+
+def breakdown(rows):
+    """A sum of costs, not an average of instance-level percentages."""
+    p, q = map(sum, zip(*(costs(x) for x in rows)))
+    deleted = sum(x["recourse"]["delta_greedy"] for x in rows)
+    replaced = sum(x["recourse"]["delta_subst"] for x in rows)
+    check(q - p == deleted + replaced, "Cost decomposition")
+    return p, q, q - p, deleted, replaced
+
+
+def cost_tables(data, cities_order, radius):
+    main = data["exp1_mincost"]["rows"]
+    sweep = data["exp3_radius"]["rows"]
+    for x in main + sweep:
+        p, q = costs(x)
+        rec = x["recourse"]
+        v = rec["subset_replay"]["cost"]
+        check(rec["status"] == "optimal" and
+              v == rec["v_P"] == rec["greedy_replay"]["cost"] and
+              rec["delta_synergy"] == 0 and q - v == rec["delta_greedy"] and
+              v - p == rec["delta_subst"] and p <= v <= q, x["case_id"])
+        for plan in [run["physical_replay"] for run in x["runs"].values()] + [
+                rec["greedy_replay"], rec["subset_replay"]]:
+            check(plan["covered"] == x["spec"]["queries"], x["case_id"])
+
+    by_radius = group(sweep, lambda x: x["spec"]["radius"])
+    by_city = group(main, lambda x: x["spec"]["city"])
+    base = unique(main, sample)
+    radial = unique(sweep, sample)
+    overlap = base.keys() & radial.keys()
+    check(overlap == {sample(x) for x in by_radius[radius]} and
+          all(costs(base[k]) == costs(radial[k]) for k in overlap), "Radius overlap")
+    check(all({pair(x) for x in rows} == {pair(y) for y in by_radius[radius]}
+              for rows in by_radius.values()), "Unmatched radius cohorts")
+    distinct = list((radial | base).values())  # Keep the main run for repeated inputs.
+    combined = main + sweep
+
+    def summary(rows, reference=None):
+        values = [premium(x) for x in rows]
+        n = sum(y > 0 for y in values)
+        if reference is not None:
+            ref = reference["hub_premium_pct"]
+            check((len(rows), n) == (ref["n"], ref["positive"]) and
+                  math.isclose(median(values) * 100, ref["median"]) and
+                  math.isclose(max(values) * 100, ref["maximum"]), "Premium summary")
+        return count(n, len(rows)), pct(median(values)), pct(max(values))
+
+    def city_line(name, rows):
+        ref = data["exp1_mincost"]["summary"][name if name in by_city else "all"]
+        return row(name, *summary(rows, ref), *map(number, breakdown(rows)))
+
+    def radius_line(name, rows, reference=None):
+        _, _, diff, saved, replaced = breakdown(rows)
+        return row(name, *summary(rows, reference), diff, saved, replaced, pct(replaced / diff))
+
+    workloads = sorted({f"{x['spec']['regime']}-{x['spec']['cost']}" for x in sweep})
+    print(f"S1: {len({pair(x)[0] for x in main})} OD cohorts; main {plain(row(*summary(main)))}, "
+          f"(P,Q,premium,deleted,replaced)={breakdown(main)}")
+    print(f"S1 radius: {workloads}, positive/total by radius "
+          f"{[(r, summary(rows)[0]) for r, rows in sorted(by_radius.items())]}; "
+          f"{len(overlap)} repeats, pooled={breakdown(combined)}, "
+          f"{len(distinct)} unique, breakdown={breakdown(distinct)}")
+    cost = table("cost", rf"Hub premiums and savings from changing the hub plan at $r={radius}$\,m.",
+                 r"Positive premiums have $z_Q>z_P$. Percentages use "
+                 r"$(z_Q-z_P)/z_P$. Greedy deletion matched the cheapest "
+                 r"feasible subset in every case. Further savings require sites outside the hub plan.",
+                 grid("lrrrrrrrr", row("", span(3, "Premium by case"), span(5, "Total cost units")),
+                      r"\cmidrule(lr){2-4}\cmidrule(l){5-9}",
+                      row("City", "Positive", "Median", "Max.", "$P$", "$Q$", "Premium",
+                          "Deletion", "Other sites"), MID,
+                      *(city_line(c, by_city[c]) for c in cities_order),
+                      MID, city_line("All cities", main)))
+    radial_table = table("radius", "Hub premiums by sensing radius and sample.",
+                         rf"The radius sweep uses {' and '.join(workloads)}. The pooled sample "
+                         rf"counts the {len(overlap)} repeated inputs at {radius}\,m twice. "
+                         "The unique sample keeps the main run for each OD set, price vector and radius. "
+                         "Share is replacement savings divided by the total premium.",
+                         grid("lrrrrrrr", row("", span(3, "Premium by case"),
+                                              span(3, "Total cost units"), "Other sites"),
+                              r"\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-8}",
+                              row("$r$ (m) or sample", "Positive", "Median", "Max.", "Premium",
+                                  "Deletion", "Other sites", "Share"), MID,
+                              *(radius_line(r, rows, data["exp3_radius"]["summary"][f"r={r}"])
+                                for r, rows in sorted(by_radius.items())), MID,
+                              radius_line("Main", main), radius_line("Pooled", combined),
+                              radius_line("Unique", distinct)))
+    return cost, radial_table
+
+
+def budget(data, core):
+    def key(x):
+        return (*sample(x), x["budget"]["ratio"], x["budget"]["value"])
+
+    def physical(x):
+        return objective(x, "PACE-Opt")
+
+    def replay(x):
+        return x["runs"]["Hub-Opt"]["physical_replay"]["coverage"]
+
+    def loss(x):
+        return physical(x) - replay(x)
+
+    def relative(x):
+        return Fraction(loss(x), physical(x))
+
+    comparisons = []
+    extrema = []
+    for weighting in ("Equal", "Gravity"):
+        d = data["exp2_maxcov_" + weighting.lower()]
+        rows = d["rows"]
+        comparisons.append(unique(rows, key))
+        for x in rows:
+            check(x["budget"]["prescribed_budget_certified"] and
+                  x["budget"]["z_P_ref"] == costs(core[pair(x)])[0] and
+                  replay(x) == x["hub_physical_coverage"] and
+                  loss(x) == x["coverage_loss"] >= 0 and
+                  math.isclose(100 * relative(x), x["coverage_loss_pct"]), x["case_id"])
+        ref = d["summary"]["all"]
+        check(sum(loss(x) > 0 for x in rows) == ref["deployment_loss"]["positive"] and
+              max(map(loss, rows)) == ref["deployment_loss"]["maximum"] and
+              math.isclose(100 * max(map(relative, rows)), ref["deployment_loss_pct"]["maximum"]),
+              f"{weighting} losses")
+        for label, metric in (("Absolute", loss), ("Relative", relative)):
+            x = max(rows, key=metric)
+            s = x["spec"]
+            extrema.append(row(weighting, label, s["cost"], s["seed"], pct(s["ratio"], 0),
+                               number(physical(x)), number(replay(x)), loss(x), pct(relative(x))))
+            print(f"S1 {weighting} max {label}: {x['case_id']}, B={x['budget']['value']}, "
+                  f"{physical(x)} - {replay(x)} = {loss(x)}, {plain(pct(relative(x)))}")
+
+    eq, gr = comparisons
+    check(eq.keys() == gr.keys() and len(eq) == data["stats_core"]["verification"][
+        "matched_equal_gravity_pairs"], "Budget pairing")
+    pairs = [(eq[k], gr[k]) for k in eq]
+    check(all(x["spec"] == y["spec"] and x["budget"] == y["budget"] for x, y in pairs),
+          "Mismatched demand comparison")
+
+    def incidence(name, subset):
+        cells = Counter((loss(x) > 0, loss(y) > 0) for x, y in subset)
+        neither, e, g, both = (cells[k] for k in ((False, False), (True, False),
+                                                 (False, True), (True, True)))
+        return row(name, neither, e, g, both, count(e + both, len(subset)), count(g + both, len(subset)))
+
+    strata = group(pairs, lambda xy: xy[0]["budget"]["ratio"])
+    diffs = [relative(y) - relative(x) for x, y in pairs]
+    order = sum(v > 0 for v in diffs), diffs.count(0), sum(v < 0 for v in diffs)
+    print(f"S1 budget: matched on OD, prices, radius, fraction and budget: {len(pairs)}; "
+          f"four cells and marginals: {plain(incidence('All', pairs))}; Gravity >, =, < Equal: {order}")
+    extremes = [max(rows.values(), key=f) for rows in comparisons for f in (loss, relative)]
+    city = single(x["spec"]["city"] for x in extremes)
+    regime = single(x["spec"]["regime"] for x in extremes)
+    b = single(x["budget"]["value"] for x in extremes)
+    return table("budget", "Physical coverage lost under matched budgets.",
+                 r"Each weighting is optimized separately. Loss is optimal physical coverage ($P$) "
+                 r"minus physical coverage of the hub plan (replay). Relative loss divides by "
+                 r"optimal physical coverage. Equal counts OD pairs and Gravity counts demand units.",
+                 grid("lrrrrrr", panel(7, "A. Loss by budget fraction"),
+                      row("Fraction", "Neither", "Equal only", "Gravity only", "Both", "Equal", "Gravity"),
+                      MID, *(incidence(pct(b, 0), rows) for b, rows in sorted(strata.items())),
+                      MID, incidence("All", pairs)),
+                 grid("lllrrrrrr", panel(9, f"B. Largest losses in {city}, {regime}, $B={b}$"),
+                      row("Weights", "Maximum", "Cost", "Seed", "Fraction", "$P$", "Replay",
+                          "Loss", "Relative"), MID, *extrema))
+
+
+def amsterdam(data, core, spatial_index):
+    a = data["fig1_amsterdam"]
+    key = pair(a)
+    main = core[key]
+    models = {**a["main_representations"], "snap-both": a["additional_snap_both_control"]}
+    check(costs(main) == (models["P"]["raw_cost"], models["Q"]["raw_cost"]) and
+          a["graphml_sha256"] == main["graphml_sha256"] and
+          a["seed"] == main["spec"]["seed"], "Amsterdam inputs")
+    hub = a["same_OD_hub_control"]
+    absorb = a["cluster_absorption_witness"]
+    check(hub["od"] == absorb["od"] and not hub["physical_OD_reachable"] and
+          hub["with_only_this_hub_reachable"] and absorb["physical_reachable"] and
+          not absorb["absorb_reachable"] and absorb["only_one_cluster_label_removed_reachable"],
+          "Amsterdam OD witnesses")
+    lines = []
+    labels = {"P": "Physical $P$", "Pi_PSCC": "Private components", "Q": "Site hubs $Q$"}
+    for name in (*labels, *OPERATORS):
+        m = models[name]
+        check(m["raw_cost"] == m["model_optimum"] and
+              m["net_cost"] == m["raw_cost"] + m["minimum_repair"] and
+              m["physical_union_covered"] == a["queries"], name)
+        if name in OPERATORS:
+            x = spatial_index[key, name, m["model_radius_m"]]
+            check(all(m[k] == x[k] for k in ("plan_sha256", "physical_leaks", "minimum_repair",
+                                             "net_cost", "selected_sites")), name)
+        if name == OPERATORS[0]:
+            lines.append(r"\addlinespace")
+        lines.append(row(labels.get(name, name), m.get("model_radius_m", DASH), len(m["selected_sites"]),
+                         m["raw_cost"], count(m["physical_leaks"], a["queries"]),
+                         m["minimum_repair"], m["net_cost"]))
+    s1q = main["runs"]["Hub-Opt"]["physical_replay"]["plan_sha256"]
+    print(f"S1/S2 {a['city']}: OD {key[0]}, costs {key[1]}, witness OD {hub['od']['number_one_based']}; "
+          f"Q plans {s1q[:8]} / {models['Q']['plan_sha256'][:8]}, "
+          f"S1 subset {main['recourse']['v_P']}, S2 P on Q misses "
+          f"{models['Q']['physical_plan_model_uncovered']}/{a['queries']}")
+    return table("amsterdam", rf"Purchase and repair costs in {a['city']} "
+                 rf"({a['regime']}, $r={a['footprint_radius_m']}$\,m).",
+                 r"Prox-Hetero uses short origin--destination (OD) trips and unequal site prices. "
+                 r"Private components follow the rule in Section 3.1. $R$ is the coarsening radius. "
+                 r"Misses count OD pairs still connected on $P$. "
+                 "Repair retains all purchased sites at minimum extra cost. Snapping uses no clustering ($R=0$).",
+                 grid("lrrrrrr", row("Representation", "$R$ (m)", "Sites", "Initial cost",
+                                      "Misses", "Repair", "Net cost"), MID, *lines))
+
+
+def spatial(data, core):
+    d = data["spatial_matrix"]
+    rows = d["rows"]
+    indexed = unique(rows, lambda x: (pair(x["baseline"]), x["representation"], x["R"]))
+    for x in rows:
+        b = x["baseline"]
+        main = core[pair(b)]
+        check((b["zP"], b["zQ"]) == costs(main) and main["spec"]["radius"] == x["r"] and
+              x["city"] == main["spec"]["city"] and x["regime"] == main["spec"]["regime"] and
+              x["repair"]["status"] == "optimal" and x["independent_union_covered"] == x["queries"] and
+              x["net_cost"] == x["union_replay_cost"] == x["solve"]["raw_cost"] + x["minimum_repair"]
+              and x["physical_leaks"] == len(x["physical_leak_od_indices"]), x["baseline_id"])
+    lines = []
+    for method in OPERATORS:
+        sub = [x for x in rows if x["representation"] == method]
+        n = len(sub)
+        cert = sum(x["selected_plan_optimality_certified"] for x in sub)
+        misses = sum(x["physical_leaks"] for x in sub)
+        ods = sum(x["queries"] for x in sub)
+        leaking = [x for x in sub if x["physical_leaks"]]
+        expensive = sum(x["solve"]["raw_cost"] > x["baseline"]["zP"] for x in leaking)
+        tied = sum(x["solve"]["raw_cost"] == x["baseline"]["zP"] for x in leaking)
+        raw = median(x["solve"]["raw_cost"] / x["baseline"]["zP"] for x in sub)
+        net = median(x["net_cost"] / x["baseline"]["zP"] for x in sub)
+        ref = d["counts"][method]
+        check((n, cert, len(leaking), ods, expensive) ==
+              (ref["cells"], ref["selected_plan_optimality_certified"], ref["leaking_plans"],
+               ref["checked_union_ods"], ref["simultaneous_certified"]), method)
+        lines.append(row(method, count(cert, n), count(len(leaking), n), count(misses, ods),
+                         count(expensive, n), f"{raw:.2f}", f"{net:.2f}"))
+        print(f"S2 {method}: certified {cert}/{n}, leaking {len(leaking)}/{n}, "
+              f"OD {misses}/{ods}, leaking above/equal/below P: "
+              f"{expensive}/{tied}/{len(leaking)-expensive-tied}, medians {raw:.2f}/{net:.2f}")
+    timeout, = [x for x in rows if not x["selected_plan_optimality_certified"]]
+    lo, hi = timeout["model_optimum_interval"]
+    check(hi == timeout["solve"]["raw_cost"], "Spatial incumbent")
+    check(d["counts"]["all"]["exact_repairs"] == len(rows), "Spatial repairs")
+    print(f"S2: {d['counts']['all']['exact_model_any_certificate']}/{len(rows)} certified optima, "
+          f"{len(rows)} exact repairs, unresolved cost [{lo},{hi}]")
+    result = table("spatial", "Physical audit of spatial simplifications.",
+                   rf"Costs are relative to $z_P$. All {len(rows)} repairs are certified. "
+                   rf"For {timeout['city']} {timeout['regime']} {timeout['representation']} "
+                   rf"at $R={timeout['R']}$\,m, the plan costs {hi} and the lower bound is {lo}.",
+                   grid("lrrrrrr", row("", "Optimum", span(2, "Physical misses"), "Costlier",
+                                        span(2, "Median cost ratio")),
+                        r"\cmidrule(lr){3-4}\cmidrule(l){6-7}",
+                        row("Operator", "certified", "Plans", "OD checks", "with misses",
+                            "Initial", "Repaired"), MID, *lines))
+    return result, indexed
+
+
+def detour(data, core, spatial_index):
+    d = data["detour_matrix"]
+    # The coarsening radius is encoded in representation descriptions, not in radius_m.
+    operators = {}
+    for k, text in d["metadata"]["representations"].items():
+        if k in ("P", "Q"):
+            continue
+        name, radius = re.match(r"(\S+) (\d+) m", text).groups()
+        operators[k] = (name, int(radius))
+    ref = d["counts"]
+    rows = d["rows"]
+    check(len(rows) == ref["optimal_cells"] and
+          sum("repair" in x for x in rows) == ref["exact_physical_repairs"], "Detour counts")
+    for x in rows:
+        check(x["solve"]["status"] == "optimal" and not x["independent_model_replay_leaks"] and
+              x["graphml_sha256"] == core[pair(x)]["graphml_sha256"] and
+              x["radius_m"] == core[pair(x)]["spec"]["radius"], "Detour model")
+        if x["representation"] in operators:
+            check(x["repair"]["status"] == "optimal" and not x["repaired_physical_leaks"] and
+                  x["net_cost"] == x["solve"]["objective"] + x["repair"]["objective"], "Detour repair")
+    by_cap = group(rows, lambda x: x["theta"])
+    by_input = {cap: {k: unique(v, lambda x: x["representation"])
+                      for k, v in group(sub, pair).items()} for cap, sub in by_cap.items()}
+    inputs = by_input["inf"]
+    check(all(v.keys() == inputs.keys() for v in by_input.values()), "Detour input coverage")
+    check(inputs.keys() == {pair(b) for b in data["spatial_matrix"]["baselines"].values()},
+          "Unmatched spatial and detour inputs")
+
+    def value(c, k):
+        return c[k]["solve"]["objective"]
+
+    comparisons = []
+    for key, c in inputs.items():
+        check((value(c, "P"), value(c, "Q")) == costs(core[key]), "Unbounded P/Q costs")
+        print(f"S1/S2/S4 {c['P']['city']} {c['P']['workload']}: OD {key[0]}, costs {key[1]}")
+        for op, (name, radius) in operators.items():
+            x, y = spatial_index[key, name, radius], c[op]
+            check(x["model_optimum"] == value(c, op) and x["queries"] == y["queries"] and
+                  x["r"] == y["radius_m"] and x["city"] == y["city"], "Unbounded spatial optimum")
+            if x["plan_sha256"] == y["plan_sha256"]:
+                check(x["physical_leaks"] == y["physical_leaks"] and x["net_cost"] == y["net_cost"],
+                      "Identical plan with inconsistent replay")
+            comparisons.append((x, y))
+    n = len(comparisons)
+    changes = {k: sum(x[k] != y[k] for x, y in comparisons)
+               for k in ("plan_sha256", "physical_leaks", "net_cost")}
+    print(f"S2/S4 full OD + cost digests, operator and R matched: {n}/{n} equal optima; "
+          f"changes {changes}; S1/S4 P,Q matched on {len(inputs)} inputs")
+    a = data["fig1_amsterdam"]
+    x, y = next((x, y) for x, y in comparisons if pair(y) == pair(a) and
+                x["representation"] == "cluster-absorb")
+    print(f"{a['city']} tied at {x['model_optimum']}, (plan, misses, net): " +
+          " / ".join(f"({z['plan_sha256']}, {z['physical_leaks']}, {z['net_cost']})" for z in (x, y)))
+
+    lines = []
+    for ref in d["by_theta"]:
+        cap = ref["theta"]
+        cases = list(by_input[cap].values())
+        size = len(cases)
+        ratios = [Fraction(value(c, "Q"), value(c, "P")) for c in cases]
+        positive = sum(v > 1 for v in ratios)
+        both = sum(value(c, "absorb") > value(c, "P") and c["absorb"]["physical_leaks"] > 0
+                   for c in cases)
+        reversal = sum(value(c, "snap") < value(c, "P") < c["snap"]["net_cost"] and
+                       c["snap"]["physical_leaks"] > 0 for c in cases)
+        misses = sum(c["edge"]["physical_leaks"] for c in cases)
+        ods = sum(c["edge"]["queries"] for c in cases)
+        check((size, positive, both, reversal, misses, max(ratios)) ==
+              (ref["instances"], ref["positive_hub_gap"], ref["cluster_positive_cost_and_leaks"],
+               ref["snap_lower_raw_and_leaks_and_higher_repaired"], ref["edge_physical_OD_leaks"],
+               Fraction(ref["max_hub_ratio"])), f"Detour summary {cap}")
+        net = {k: median(c[k]["net_cost"] / value(c, "P") for c in cases) for k in ("absorb", "snap")}
+        label = "Uncapped" if cap == "inf" else "+" + pct(Fraction(cap) - 1, 0)
+        lines.append(row(label, count(positive, size), f"{float(median(ratios)):.2f}",
+                         f"{float(max(ratios)):.2f}", count(both, size), f"{net['absorb']:.2f}",
+                         count(reversal, size), f"{net['snap']:.2f}", count(misses, ods)))
+    print(f"S4: {len(rows)} optima, {d['counts']['exact_physical_repairs']} repairs; "
+          f"hub/absorb/snap/edge at tightest cap: {plain(lines[0])}")
+    return table("detour", "Hub premiums and physical misses by detour allowance.",
+                 r"Hub and net costs use $z_P$ at that cap as denominator. Net ratios are medians after repair. Clusters use $R=20$\,m. "
+                 r"A reversal crosses that optimum from below. Edge-drop misses count OD checks. "
+                 rf"With no detour limit, two {a['city']} {x['regime']} absorption plans cost "
+                 rf"{x['model_optimum']} each. The plan here misses {y['physical_leaks']} pairs "
+                 rf"and the spatial audit plan misses {x['physical_leaks']}.",
+                 grid("lrrrrrrrr", row("", span(3, "Hub cost ratio"), span(2, "Cluster absorption"),
+                                       span(2, "Nearest snap"), "Edge drop"),
+                      r"\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(l){9-9}",
+                      row("Allowance", "$>1$", "Median", "Max.", "Costlier with misses", "Net",
+                          "Reversals", "Net", "Misses"), MID, *lines))
+
+
+def certified(x, model):
+    return x[model]["status"] in {"optimal", "certified_by_replay"}
+
+
+def bounds(x, model):
+    lo, hi = x["cost_bounds"][model]
+    if certified(x, model):
+        check(lo == hi == x[model]["objective"], f"Invalid certificate {x['city']} {model}")
+        return str(lo)
+    check(lo is not None and (hi is None or lo < hi), f"Invalid interval {x['city']} {model}")
+    return rf"$\geq {lo}$" if hi is None else rf"$[{lo},{hi}]$"
+
+
+def reliability(data, core, cities_order):
+    d = data["reliability_matrix"]
+    rows = d["rows"]
+    index = unique(rows, lambda x: (pair(x["input"]), x["radius"], x["target"]))
+    ref = d["counts"]["all"]
+    by_model = {m: sum(certified(x, m) for x in rows) for m in MODELS}
+    check(by_model == ref["certified_by_model"] and len(rows) == ref["workload_targets"],
+          "Reliability denominators")
+    for radius, sub in sorted(group(rows, lambda x: x["radius"]).items()):
+        total = sum(certified(x, k) for x in sub for k in MODELS)
+        print(f"S3 at {radius} m: {total}/{len(sub) * len(MODELS)} certified")
+    for x in rows:
+        main = core[pair(x["input"])]
+        check(x["regime"] == main["spec"]["regime"] and x["city"] == main["spec"]["city"] and
+              x["input"]["graphml_sha256"] == main["graphml_sha256"] and
+              (x["radius"] != main["spec"]["radius"] or
+               (pair(x["input"]) == pair(x["frozen_k1"]) and
+                (x["frozen_k1"]["P"], x["frozen_k1"]["Q"]) == costs(main))),
+              "Reliability hash mismatch")
+    audited = [x for x in rows if certified(x, "P_port")]
+    pairs = [x for x in audited if certified(x, "P_site")]
+    gaps = [x["P_site"]["objective"] - x["P_port"]["objective"] for x in pairs]
+    prices = sum(certified(x, "P_site") and certified(x, "Q_site") for x in rows)
+    triples = sum(certified(x, "Q_site") for x in pairs)
+    check((len(gaps), prices) == (ref["model_gap_pairs"], ref["price_pairs"]), "Paired models")
+    print(f"S3: {sum(by_model.values())}/{len(rows)*len(MODELS)} certified {by_model}; "
+          f"paired {len(gaps)}/{prices}, triples {triples}; II(P)-I(P) median {median(gaps)} "
+          f"range [{min(gaps)},{max(gaps)}]")
+
+    def failures(sub):
+        leaks = [x["P_port"]["replay"]["site_leaks"] for x in sub]
+        return sum(v > 0 for v in leaks), len(sub), sum(leaks), sum(x["queries"] for x in sub)
+
+    totals = failures(audited)
+    check(totals == tuple(ref[k] for k in ("port_plans_with_site_leaks", "audited_port_plans",
+                                           "total_site_leaks", "audited_od_target_occurrences")),
+          "Model I audits")
+    print(f"S3 failures (plans, audited, OD misses, checks): {totals}; "
+          f"{[(k, failures(v)) for k, v in group(audited, lambda x: x['target']).items()]}")
+    det = data["detour_reliability"]
+    check(len(det["rows"]) == det["row_count"], "Detour reliability rows")
+    for x in det["rows"]:
+        s3 = index[pair(x), x["radius_m"], x["representation"]]
+        check(x["solve"]["status"] == "optimal" and x["audit"]["port_leaks"] == 0 and
+              s3["input"]["score_sha256"] == x["probability_weights_sha256"],
+              "Detour reliability input or audit")
+    for k, sub in group(det["rows"], lambda x: (x["theta"], x["representation"])).items():
+        leaks = [x["audit"]["site_leaks"] for x in sub]
+        print(f"S4 {k}: site failures {sum(v>0 for v in leaks)}/{len(sub)}, "
+              f"OD {sum(leaks)}/{sum(x['queries'] for x in sub)}")
+
+    def line(x, city):
+        misses = escape = DASH
+        if certified(x, "P_port"):
+            audit = x["P_port"]["replay"]
+            check(not audit["port_leaks"] and audit["cost"] == x["P_port"]["objective"],
+                  "Model I replay")
+            misses = count(audit["site_leaks"], x["queries"])
+            if x["target"].startswith("p"):
+                escape = r"\,$\to$\,".join(
+                    pct(Fraction(audit["worst_escape"][k])) for k in ("port", "site"))
+        return row(city, x["regime"], *(bounds(x, m) for m in MODELS), misses, escape)
+
+    lines = []
+    for (radius, target), sub in sorted(group(rows, lambda x: (x["radius"], x["target"])).items()):
+        goal = rf"$\tau_q={target[1:]}$" if target.startswith("k") else target[1:] + r"\%"
+        if lines:
+            lines.append(MID)
+        lines.append(panel(7, rf"$r={radius}$\,m, {goal} target"))
+        by_city = group(sub, lambda x: x["city"])
+        for city in cities_order:
+            for i, x in enumerate(sorted(by_city.get(city, []), key=lambda x: x["regime"])):
+                lines.append(line(x, "" if i else city))
+    regimes = sorted({(x["regime"], core[pair(x["input"])]["spec"]["cost"]) for x in rows})
+    return table("reliability", "Reliability costs and failures under same-site dependence.",
+                 " and ".join(f"{k} uses {v} costs" for k, v in regimes) + ". "
+                 r"Intervals and $\geq$ give bounds for uncertified costs. A dash denotes an uncertified Model I "
+                 r"plan or a probability inapplicable to a count target.",
+                 grid("llrrrrr", row("", "", span(3, "Minimum cost"), span(2, "Replay of the Model I plan")),
+                      r"\cmidrule(lr){3-5}\cmidrule(l){6-7}",
+                      row("City", "Load", "I($P$)", "II($P$)", "II($Q$)", "II failures",
+                          r"Worst escape (I $\to$ II)"), MID, *lines))
+
+
+def engine(data, core):
+    a, s, stats = (data[k] for k in ("ablation_30", "scaling_33", "stats_engine"))
+    check(a["batch_id"] == s["batch_id"] == stats["batch_id"], "Timing batch")
+    # V0--V4 switch features in production_cases.variant. V5 uses the separate engine.
+    labels = {"V0": "Benders", "V1": "+ PSCC and lazy columns",
+              "V2": "+ min-hit paths, bundles and warm starts", "V3": "+ cut lifting",
+              "V4": "+ root LP", "V5": "Adaptive rounding"}
+
+    def score(run, cap):
+        return run["wall_s"] if run["certified"] else cap
+
+    def measure(rows, cap, method, ref):
+        runs = [x["runs"][method] for x in rows]
+        times = [score(run, cap) for run in runs]
+        solved = sum(run["certified"] for run in runs)
+        zero = sum(run["zero_ip_closure"] for run in runs)
+        check((solved, zero) == (ref["certified"], ref["zero_ip"]) and
+              math.isclose(median(times), ref["median_capped_time_s"]), f"Engine {method}")
+        ratios = [t / score(x["runs"]["V5"], cap) for t, x in zip(times, rows)]
+        joint = [ratio for ratio, x, run in zip(ratios, rows, runs)
+                 if run["certified"] and x["runs"]["V5"]["certified"]]
+        return count(solved, len(rows)), zero, f"{median(times):.2f}", median(ratios), joint
+
+    lines = []
+    for d, title in ((a, "A. Ablation"), (s, "B. Scaling")):
+        runs = [run for x in d["rows"] for run in x["runs"].values()]
+        check(len(runs) == d["completed"] == d["replay_passed"] and all(r["replay_valid"] for r in runs)
+              and len(d["rows"]) == d["cases"] and not d["bound_conflicts"], title)
+        matched = [x for x in d["rows"] if pair(x) in core and
+                   x["spec"]["radius"] == core[pair(x)]["spec"]["radius"]]
+        check(len(matched) == d["suite1_overlap_cases"] and
+              all(x["cap_s"] == d["cap_s"] for x in d["rows"]), "Engine overlaps or cap")
+        if lines:
+            lines.append(MID)
+        lines.append(panel(7, rf"{title} ({d['cases']} cases, {d['cap_s']}\,s limit)"))
+        for name, ref in d["summary"].items():
+            cert, zero, time, ratio, joint = measure(d["rows"], d["cap_s"], name, ref)
+            label = f"{name} {labels[name]}" if d is a else ("Benders" if name == "Naive-Benders" else name)
+            if name == "V5":
+                lines.append(row(label, cert, zero, time, DASH, DASH, DASH))
+                continue
+            if d is a:
+                for test in stats["comparisons"]:
+                    if test["baseline"] != name or test["metric"] == "observed_wall_time":
+                        continue
+                    val = ratio if test["metric"] == "capped_time_to_proof" else median(joint)
+                    check(math.isclose(val, test["median_speedup"]), f"Ratio for {name}")
+            if d is s and name == "V4":
+                check(math.isclose(ratio, stats["frontier_all"]["median_capped_v4_speedup"]) and
+                      math.isclose(median(joint), stats["frontier_all"]["median_joint_v4_speedup"]),
+                      "Scaling ratio")
+            lines.append(row(label, cert, zero, time, f"{ratio:.2f}", len(joint), f"{median(joint):.2f}"))
+        print(f"S5 {title}, {len(runs)} runs, {len(matched)} S1 matches: " +
+              " | ".join(plain(v) for v in lines[-len(d["summary"]):]))
+
+    shared = [(x["runs"]["V4"], x["runs"]["V5"]) for x in s["rows"]
+              if not x["runs"]["V4"]["certified"] and not x["runs"]["V5"]["certified"]]
+    narrower = sum(v["objective"] - v["bound"] < u["objective"] - u["bound"] for u, v in shared)
+    check(narrower == stats["frontier_all"]["narrower"], "Width comparison")
+    print(f"S5 shared timeouts: {narrower}/{len(shared)} narrower, "
+          f"{sum(v['bound'] < u['bound'] for u, v in shared)} with a smaller lower bound")
+    return table("engine", "Time to certify optimality in the ablation and scaling experiments.",
+                 "Timeouts score the full limit. Ratios are medians of paired times relative to V5. "
+                 "Joint pairs require both proofs. No IP counts proofs without an integer master solve. "
+                 rf"V5 narrowed {narrower} of {len(shared)} intervals on shared timeouts with V4.",
+                 grid("lrrrrrr", row("", span(2, "Certificates"), span(2, "All cases"),
+                                     span(2, "Joint pairs")),
+                      r"\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}",
+                      row("Configuration", "Total", "No IP", "Median (s)", "Ratio", "Pairs", "Ratio"),
+                      MID, *lines))
+
+
+def baselines(data):
+    main = data["exp1_mincost"]["rows"]
+    lines = []
+    for cohort in (main, [x for x in main if x["spec"]["regime"] == "Prox"
+                           and x["spec"]["cost"] == "Hetero"]):
+        v = [objective(x, "Port-Split") for x in cohort]
+        for name, quotes in (("hub", [costs(x)[1] for x in cohort]),
+                             ("subset", [x["recourse"]["v_P"] for x in cohort])):
+            print(f"Port-Split vs {name} ({len(v)} cases): "
+                  f"{sum(a < b for a,b in zip(v, quotes))} cheaper, "
+                  f"{sum(a == b for a,b in zip(v, quotes))} tied")
+    for method in ("Hub-Opt", "Port-Split", "PACE-Greedy", "OD-Freq", "Degree"):
+        ratios = [objective(x, method) / costs(x)[0] for x in main]
+        q1, med, q3 = quantiles(ratios, method="inclusive")
+        ref = data["exp1_mincost"]["summary"]["all"][
+            "hub_premium_pct" if method == "Hub-Opt" else method + "_cost_ratio"]
+        check(math.isclose(med, 1 + ref["median"] / 100 if method == "Hub-Opt" else ref["median"]),
+              method)
+        below = sum(objective(x, method) < costs(x)[1] for x in main)
+        lines.append(row("Site hubs" if method == "Hub-Opt" else method, f"{med:.2f}",
+                         f"{q1:.2f}--{q3:.2f}", f"{mean(ratios):.2f}", f"{max(ratios):.2f}",
+                         count(ratios.count(1), len(main)), DASH if method == "Hub-Opt" else
+                         count(below, len(main))))
+    d = data["compact_comparison"]
+    index = unique(data["reliability_matrix"]["rows"],
+                   lambda x: (pair(x["input"]), x["radius"], x["target"]))
+    lower = []
+    for x in d["rows"]:
+        y = index[pair(x["input"]), d["radius_m"], x["target"]]
+        check(x["input"] == y["input"] and x["cut"] == y["benchmark_model_I"] and
+              x["cut"]["status"] == "optimal" and x["compact"]["status"] == "time_limit" and
+              x["censoring_horizon_s"] == d["cap_s"], "Compact comparison inputs")
+        lower.append(Fraction(x["speedup_lower_bound_exact"]))
+        check(math.isclose(lower[-1], d["cap_s"] / x["cut"]["total_s"]), "Time bound")
+    check(math.isclose(median(lower), d["stats"]["median_censored_pair_lower_bound"]),
+          "Median time bound")
+    # Round towards zero: rounding up could invalidate a strict lower bound.
+    limit = math.floor(median(lower) * 100) / 100
+    timings = []
+    for k, name in (("cut", "Cutting planes"), ("compact", "Compact MILP")):
+        times = [x[k]["total_s"] for x in d["rows"]]
+        n = sum(x[k]["status"] == "optimal" for x in d["rows"])
+        check(n == d["stats"][k]["certified"] and
+              math.isclose(median(times), d["stats"][k]["median_observed_all_s"]), name)
+        timings.append(row(name, count(n, len(times)), f"{min(times):.2f}",
+                           f"{median(times):.2f}", f"{max(times):.2f}"))
+    print(f"S3 compact: {len(lower)} matched pairs, median proof-time ratio > {limit:.2f}")
+    return table("baselines", "Deployment heuristics and the compact reliability formulation.",
+                 r"Panel A reports Port-Split after pruning and divides costs by the physical optimum. Panel B includes preprocessing. "
+                 rf"Using the {d['cap_s']}\,s limit for compact timeouts gives a median paired "
+                 rf"compact-to-cutting-plane certification time ratio above {limit:.2f}.",
+                 grid("lrrrrrr", panel(7, "A. Physical cost ratios (90 cases at 20 m)"),
+                      row("Method", "Median", "Quartiles", "Mean", "Max.", "Optimal", "Below original hub"),
+                      MID, *lines),
+                 grid("lrrrr", panel(5, rf"B. Observed wall time for Model I "
+                                      rf"({d['regime']}, $r={d['radius_m']}$\,m)"),
+                      row("Formulation", "Certified", "Min. (s)", "Median (s)", "Max. (s)"), MID, *timings))
+
+
+def generate(data):
+    matrices = [data[n] for n in ("exp1_mincost", "exp3_radius", "exp2_maxcov_equal",
+                                   "exp2_maxcov_gravity")]
+    v = data["stats_core"]["verification"]
+    check(all(len(d["rows"]) == d["scheduled"] == d["summary"]["all"]["joint"] and
+              all(x["jointly_certified"] for x in d["rows"]) for d in matrices) and
+          sum(d["scheduled"] for d in matrices) == v["fingerprinted_rows"] and
+          not v["replay_errors"] and not v["bound_conflicts"], "Core verification")
+    print(f"S1: jointly certified {[d['scheduled'] for d in matrices]}, "
+          f"physical replays {v['physical_plan_replays'] + v['supplemental_physical_replays'] + v['enumeration_physical_replays']}")
+    main = data["exp1_mincost"]["rows"]
+    core = unique(main, pair)
+    radius = single(x["spec"]["radius"] for x in main)
+    order = [r["city"] for r in data["network_morphology"]["rows"]]
+    cost, radial = cost_tables(data, order, radius)
+    audit, spatial_index = spatial(data, core)
+    return {"amsterdam": amsterdam(data, core, spatial_index),
+            "cities": cities(data, radius, main), "cost": cost, "spatial": audit,
+            "detour": detour(data, core, spatial_index),
+            "reliability": reliability(data, core, order), "engine": engine(data, core),
+            "radius": radial, "budget": budget(data, core), "baselines": baselines(data)}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Verify existing files without writing")
+    args = parser.parse_args()
+    tables = generate(load_results())
+    if args.check:
+        check({p.stem for p in OUT.glob("*.tex")} == tables.keys(), "Unexpected or missing tables")
+    else:
+        OUT.mkdir(exist_ok=True)
+    for name, text in tables.items():
+        path = OUT / f"{name}.tex"
+        check(text.count(rf"\label{{tab:{name}}}") == 1, f"Label mismatch in {name}")
+        if args.check:
+            check(path.read_bytes() == text.encode("utf-8"), f"Outdated table: {name}")
+        else:
+            path.write_text(text, encoding="utf-8")
+    print(f"{'Checked' if args.check else 'Wrote'} {len(tables)} tables in {OUT.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
-    build_all()
+    main()

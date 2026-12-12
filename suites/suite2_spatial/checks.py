@@ -9,7 +9,6 @@ import time
 import run_matrix as suite
 import networkx as nx
 from pace_opt.abstract_graph import hub_graph
-import witness_checks as wc
 
 D = suite.HERE / "results"
 
@@ -52,6 +51,7 @@ def structure():
 
 
 def finite():
+    from shared_modules.spatial import witness_checks as wc
     binary=suite.HERE/"tmp/finite_audit"
     subprocess.run(["g++","-std=c++17","-O3",str(suite.R2/"finite.cpp"),"-o",str(binary)],check=True)
     fresh=json.loads(subprocess.check_output([str(binary)]))

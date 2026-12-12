@@ -13,14 +13,14 @@ import sys
 import time
 
 HERE = Path(__file__).resolve().parent
-ROOT = Path(os.environ["PYTHONPATH"]).resolve()
+ROOT = Path(os.environ.get("PACE_BASE") or HERE.parents[1]).resolve()
 EXP = ROOT / "shared_modules"
 R1 = EXP / "quotient"
 R2 = EXP / "spatial"
-sys.path[:0] = [str(R2), str(R1)]
-import spectrum as sp
-import probe_common as pc
-from fast_master import runner as dominated
+sys.path.insert(0, str(ROOT))
+from shared_modules.spatial import spectrum as sp
+from shared_modules.quotient import probe_common as pc
+from shared_modules.spatial.fast_master import runner as dominated
 from pilot_full_cities import _run_method
 from pace_opt.solvers import solve_pace_cut
 from pace_opt import native_traversal
@@ -128,6 +128,12 @@ def cell(spec):
         coarse, geometry = pc.coarse(net,sites,mapping,kind)
     else:
         coarse,mapping,geometry = sp.mapped_graph(city,kind,radius)
+    return solve_cell(spec, physical, qs, costs, base, coarse, mapping, geometry)
+
+
+def solve_cell(spec, physical, qs, costs, base, coarse, mapping, geometry):
+    """Solve and repair one case after the caller verifies its input records."""
+    city, workload, kind, radius = spec
     mapped = [(mapping[s],mapping[t],w) for s,t,w in qs]
     if kind == "absorb":
         model,queries = sp.bypass(coarse,mapped)

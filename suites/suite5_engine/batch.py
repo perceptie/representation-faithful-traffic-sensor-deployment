@@ -116,7 +116,7 @@ def main():
     for cpu in cores: core_queue.put(cpu)
     paths=[*HERE.glob('*.py'),*HERE.glob('*.c'),HERE/'launch.sh',HERE/'inputs.json',HERE/'_fast_dijkstra.so',
            *FROZEN.glob('*.py'),*FROZEN.glob('pace_opt/*'),*FROZEN.glob('data/cities/*')]
-    versions={str(p.relative_to(OUT.parent)):sha(p) for p in paths if p.is_file()}
+    versions={str(p.relative_to(FROZEN)):sha(p) for p in paths if p.is_file()}
     threads={n:os.environ[n] for n in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','VECLIB_MAXIMUM_THREADS')}
     assert all(x=='1' for x in threads.values())
     env=dict(batch_id=batch,python=sys.version,executable=sys.executable,platform=platform.platform(),hostname=platform.node(),

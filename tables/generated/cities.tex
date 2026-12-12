@@ -1,0 +1,25 @@
+\begin{table}[tbp]
+\tbl{Road networks and candidate sites at $r=20$\,m.}{%
+\begin{minipage}{\linewidth}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Road network} & \multicolumn{4}{c}{Candidate sites} & PSCC \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-8}\cmidrule(l){9-9}
+City & Nodes & Arcs & One-way & Sites & Ports & Multi-port & Non-mutual & Ports removed \\
+\midrule
+Winterswijk & 1\,926 & 4\,624 & 6.49\% & 2\,443 & 3\,474 & 28.45\% & 18.42\% & 323 \\
+Manhattan & 2\,533 & 5\,164 & 74.13\% & 4\,499 & 6\,783 & 29.54\% & 29.30\% & 16 \\
+Amsterdam & 3\,241 & 5\,372 & 80.25\% & 4\,960 & 12\,613 & 78.49\% & 78.47\% & 1 \\
+Utrecht & 4\,557 & 10\,113 & 28.90\% & 6\,517 & 10\,793 & 38.79\% & 33.88\% & 479 \\
+Rotterdam & 7\,108 & 14\,991 & 38.78\% & 10\,425 & 18\,935 & 46.24\% & 43.54\% & 440 \\
+\bottomrule
+\end{tabular*}
+\end{minipage}}
+\label{tab:cities}
+\begin{tabnote}
+\noindent One-way arcs lack a reverse arc. Both site shares use all sites. A site is non-mutual if removing all other sites' ports leaves two of its ports in different strongly connected components.
+\end{tabnote}
+\end{table}

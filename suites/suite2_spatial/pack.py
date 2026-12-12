@@ -6,13 +6,13 @@ import run_matrix as m
 D=m.HERE/'results'
 NAMES={'edge':'edge-drop','absorb':'cluster-absorb','nearest':'snap-nearest','both':'snap-both'}
 def sig(r): return tuple(r[k] for k in ('city','regime','kind','R'))
-def verify_plan(r):
+def verify_plan(r, *, settings=None):
     sol=r['solve'];repair=r['repair']
     assert r['queries']==25 and sol['cap_s'] in (180,300) and repair['cap_s']==180
     assert sol['seconds']<=sol['cap_s']+.5 and repair['seconds']<=180.5
     plan,extra=r['selected_sites'],r['additional_sites']
     g,_=m.pc.physical(r['city'],20)
-    qs,c,b=m.pc.settings(r['city'],r['regime'],'Hetero')
+    qs,c,b=settings if settings is not None else m.pc.settings(r['city'],r['regime'],'Hetero')
     union=sorted(set(plan)|set(extra))
     assert not set(plan)&set(extra)
     assert m.pc.digest(sorted(plan))==r['plan_sha256'] and m.pc.digest(sorted(extra))==r['repair_sha256']

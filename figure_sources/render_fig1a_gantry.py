@@ -1,5 +1,5 @@
 """Blender 5.2 LTS architectural isometric render of a single ALPR gantry spanning
-a divided two-carriageway urban arterial (Zuiderzeeweg / S115 physical setup).
+a divided two-carriageway urban arterial (illustration only, not a surveyed installation).
 Outputs high-res transparent/white-background PNG for Fig. 1(a).
 """
 import math
@@ -17,10 +17,10 @@ scene = bpy.context.scene
 # Render engine: Cycles CPU with fast clean denoising
 scene.render.engine = "CYCLES"
 scene.cycles.device = "CPU"
-scene.cycles.samples = 48
+scene.cycles.samples = 30
 scene.cycles.use_denoising = True
-scene.render.resolution_x = 2400
-scene.render.resolution_y = 680
+scene.render.resolution_x = 1800
+scene.render.resolution_y = 1200
 scene.render.resolution_percentage = 100
 scene.render.film_transparent = True
 scene.render.image_settings.file_format = "PNG"
@@ -77,24 +77,24 @@ def add_cyl(name, loc, radius, depth, mat, rot=(0, 0, 0), verts=24):
 
 # Unified paper semantic materials (tuned for crisp sRGB contrast on white print)
 mat_base_slab = make_mat("BaseSlab", (0.76, 0.79, 0.82, 1.0), roughness=0.88)
-mat_asphalt = make_mat("Asphalt", (0.20, 0.24, 0.28, 1.0), roughness=0.84)
-mat_median_grass = make_mat("MedianVerge", (0.48, 0.56, 0.50, 1.0), roughness=0.92)
+mat_asphalt = make_mat("Asphalt", (0.11, 0.16, 0.21, 1.0), roughness=0.84)
+mat_median_grass = make_mat("MedianVerge", (0.23, 0.40, 0.35, 1.0), roughness=0.92)
 mat_concrete = make_mat("Concrete", (0.58, 0.61, 0.64, 1.0), roughness=0.72)
 mat_barrier_top = make_mat("BarrierCap", (0.68, 0.71, 0.74, 1.0), roughness=0.68)
 mat_steel = make_mat("Steel", (0.52, 0.56, 0.61, 1.0), roughness=0.32, metallic=0.62)
 mat_dark_steel = make_mat("DarkSteel", (0.16, 0.20, 0.24, 1.0), roughness=0.38, metallic=0.55)
 mat_white_line = make_mat("WhiteLine", (0.94, 0.96, 0.98, 1.0), roughness=0.45, emission=0.10)
 mat_navy = make_mat("NavyPort", (0.045, 0.175, 0.295, 1.0), roughness=0.32, emission=0.06)  # deep #1B4F72
-mat_navy_beam = make_mat("NavyBeam", (0.075, 0.240, 0.390, 1.0), roughness=0.4, alpha=0.22, emission=0.12)
-mat_navy_zone = make_mat("NavyZone", (0.060, 0.215, 0.355, 1.0), roughness=0.45, alpha=0.48, emission=0.14)
+mat_navy_beam = make_mat("NavyBeam", (0.010, 0.490, 0.580, 1.0), roughness=0.4, alpha=0.22, emission=0.12)
+mat_navy_zone = make_mat("NavyZone", (0.012, 0.440, 0.550, 1.0), roughness=0.45, alpha=0.48, emission=0.14)
 mat_car1 = make_mat("CarBody1", (0.82, 0.85, 0.88, 1.0), roughness=0.32, metallic=0.12)
-mat_car2 = make_mat("CarBody2", (0.36, 0.42, 0.48, 1.0), roughness=0.32, metallic=0.18)
+mat_car2 = make_mat("CarBody2", (0.86, 0.32, 0.09, 1.0), roughness=0.32, metallic=0.18)
 mat_glass = make_mat("CarGlass", (0.10, 0.14, 0.18, 1.0), roughness=0.12, metallic=0.2)
 mat_tire = make_mat("Tire", (0.06, 0.07, 0.08, 1.0), roughness=0.85)
 mat_cabinet = make_mat("Cabinet", (0.045, 0.175, 0.295, 1.0), roughness=0.40, metallic=0.22)
 
 # Coordinate system (in meters, matching real Zuiderzeeweg / S115 9.869 m port separation!):
-L = 46.0
+L = 30.0
 # Architectural roadbed plinth
 add_box("Plinth", (0, 0, -0.35), (L, 21.0, 0.70), mat_base_slab, bevel=0.06)
 
@@ -114,7 +114,7 @@ for y_edge in [1.80, 8.07, -1.80, -8.07]:
     add_box(f"Edge_{y_edge:.2f}", (0, y_edge, 0.055), (L - 0.6, 0.14, 0.015), mat_white_line)
 
 for y_mid in [4.935, -4.935]:
-    for x in range(-18, 19, 4):
+    for x in range(-12, 13, 4):
         add_box(f"Dash_{y_mid:.1f}_{x}", (x, y_mid, 0.055), (1.9, 0.13, 0.015), mat_white_line)
 
 # Road-surface directional arrows (opposing 180 deg flows!)
@@ -169,7 +169,7 @@ add_box("ControllerCabinet", (gx + 1.35, -py_pos + 0.1, 1.05), (0.78, 0.65, 1.45
 add_box("CabinetCap", (gx + 1.35, -py_pos + 0.1, 1.80), (0.84, 0.71, 0.08), mat_steel)
 
 # Dual ALPR/ANPR camera pods + detection zones on BOTH carriageways (the 2 ports!)
-for idx, (yc, aim_dir) in enumerate([(4.935, 1), (-4.935, -1)]):
+for idx, (yc, aim_dir) in enumerate([(4.935, -1), (-4.935, 1)]):
     # Mounting bracket & sleek navy sensor housing
     add_box(f"CamMount_{idx}", (gx - aim_dir * 0.35, yc, g_height - 0.38), (0.55, 0.35, 0.50), mat_dark_steel)
     add_box(f"CamPod_{idx}", (gx - aim_dir * 0.62, yc, g_height - 0.58), (0.85, 1.20, 0.42), mat_navy, bevel=0.04)
@@ -245,13 +245,13 @@ fill_obj.rotation_euler = direction_vec.to_track_quat("-Z", "Y").to_euler()
 # Orthographic Architectural Isometric Camera (wide panoramic framing, generous white margins!)
 cam_data = bpy.data.cameras.new("IsoCam")
 cam_data.type = "ORTHO"
-cam_data.ortho_scale = 56.5
+cam_data.ortho_scale = 39.0
 cam_obj = bpy.data.objects.new("IsoCam", cam_data)
 bpy.context.collection.objects.link(cam_obj)
 scene.camera = cam_obj
 
-cam_obj.location = Vector((-13.0, -34.0, 21.5))
-target = Vector((0.0, 0.3, 3.15))
+cam_obj.location = Vector((12.0, -42.0, 39.0))
+target = Vector((0.0, 0.0, 0.55))
 cam_obj.rotation_euler = (target - cam_obj.location).to_track_quat("-Z", "Y").to_euler()
 
 scene.render.filepath = OUT_PATH

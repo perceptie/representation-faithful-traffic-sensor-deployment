@@ -8,7 +8,7 @@ from inputs import WORK,write,digest
 from run import inputs,model,queries,baseline,audit,key
 from pilot_full_cities import bounded
 from pace_opt.abstract_graph import Graph
-from spectrum import bypass,protect_endpoints
+from shared_modules.spatial.spectrum import bypass,protect_endpoints
 
 def verify(job):
     city,work,rep=job

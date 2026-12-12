@@ -5,6 +5,7 @@ import geometry as z, cluster as cl, checks
 import run_matrix as m
 
 def make():
+    from shared_modules.spatial import witness_checks as wc
     d=z.load()
     g,cohort,net,qs,costs,pplan,ar,blocked,h,hblocked,ports,osm,attr=d
     cands=z.candidates(d)
@@ -133,7 +134,7 @@ def make():
             single_cluster_relief_per_physical_leak=[dict(od_index=r['od'],cluster=r['cluster'],selected_sites=sorted({ports[v]['site'] for v in r['absorbed_selected_ports']})) for r in records],
             endpoint_convention='Exempt the two coarse OD endpoints on both replays.'))
     schemes=checks.synthetic()
-    schemes['four_road_minimality_fixture']=dict(road_vertex_xy=[[0,0],[10,0],[10,1],[20,0]],directed_roads=[[0,1],[0,2],[1,3],[1,2]],sites={'A':'midpoint of road 0','B':'midpoint of road 3'},od=[0,3],cluster_radius=1,plan_table=checks.wc.fixture())
+    schemes['four_road_minimality_fixture']=dict(road_vertex_xy=[[0,0],[10,0],[10,1],[20,0]],directed_roads=[[0,1],[0,2],[1,3],[1,2]],sites={'A':'midpoint of road 0','B':'midpoint of road 3'},od=[0,3],cluster_radius=1,plan_table=wc.fixture())
     return dict(city='Amsterdam',regime='Prox-Hetero',seed=m.pc.SEED,queries=25,footprint_radius_m=20,coarsening_radius_m=20,
         graphml_sha256=prior['graphml_sha256'],query_sha256=ar['baseline']['cohort_sha256'],costs_sha256=ar['baseline']['costs_sha256'],
         main_representations=main,additional_snap_both_control=by['snap-both'],real_aggregate_checks=agg,schematic_examples=schemes,

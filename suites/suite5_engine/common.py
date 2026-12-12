@@ -3,10 +3,10 @@ import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-SUITE = HERE.parent
+SUITE = HERE
 OUT = SUITE
-CASES = SUITE / 'cases'
-FROZEN = SUITE.parent / 'base'
+CASES = OUT / 'cases'
+FROZEN = HERE.parents[1]
 PROBE = FROZEN / 'shared_modules/polyhedral'
 
 

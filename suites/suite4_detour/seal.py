@@ -3,11 +3,11 @@ from pathlib import Path
 import hashlib
 import os
 
-ROOT=Path(__file__).resolve().parent.parent
+ROOT=Path(__file__).resolve().parent
 def eligible(p):
     if not p.is_file():return False
     name=p.relative_to(ROOT)
-    if name.parts[0]=="src":return p.suffix in (".py",".c",".sh")
+    if len(name.parts)==1 and p.suffix in (".py",".c",".sh"):return True
     if name.parts[0] in {"cache","cells","certified"}:return p.suffix==".json"
     return len(name.parts)==1 and (p.suffix==".json" or p.name=="summary_suite4_detour.md")
 def main():

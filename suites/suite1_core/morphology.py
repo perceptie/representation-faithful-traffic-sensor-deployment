@@ -10,7 +10,7 @@ from pace_opt.port_graph import read_graphml,generate_sites
 from pace_opt.pp_kernel import tarjan,private_checks
 from pilot_five_cities import _aggregate_topology
 from pilot_full_cities import ROOT
-from probe_common import clusters
+from shared_modules.quotient.probe_common import clusters
 from production import save
 
 def hull_area(xy):

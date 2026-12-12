@@ -8,15 +8,47 @@ import pickle
 import sys
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
+from functools import lru_cache
 
 HERE = Path(__file__).resolve().parent
-WORK = HERE.parent
-BASE = Path(os.environ.get("PACE_BASE", WORK.parent / "base")).resolve()
-sys.path[:0] = [str(BASE), str(BASE/"shared_modules/quotient"), str(BASE/"shared_modules/spatial")]
-from probe_common import physical, road, clusters, coarse, digest, CITIES, SEED
-from spectrum import nearest, construct
+WORK = HERE
+BASE = Path(os.environ.get("PACE_BASE") or HERE.parents[1]).resolve()
+sys.path.insert(0, str(BASE))
+from shared_modules.quotient.probe_common import physical, road, clusters, coarse, digest, CITIES, SEED
+from shared_modules.spatial.spectrum import nearest, construct
 from pace_opt.abstract_graph import hub_graph
 from pace_opt.workloads import costs_for, sample_grid
+
+SPATIAL_MATRIX = BASE / "results/suite2_spatial/spatial_matrix_v4.json"
+# Suite 4 representation -> Suite 2 operator, consolidation radius, endpoint rule.
+SPATIAL_CASES = {
+    "edge": ("edge", 20, "inclusive"),
+    "absorb": ("absorb", 20, "exempt"),
+    "snap": ("nearest", 0, "inclusive"),
+}
+
+@lru_cache(maxsize=1)
+def _spatial_matrix():
+    raw = SPATIAL_MATRIX.read_bytes()
+    matrix = json.loads(raw)
+    assert (matrix["seed"], matrix["costs"], matrix["footprint_radius_m"],
+            matrix["od_per_workload"]) == (SEED, "Hetero", 20, 25)
+    return matrix, hashlib.sha256(raw).hexdigest()
+
+def spatial_row(city, work, representation):
+    """Locate a unique published case, retaining each operator's actual plan."""
+    matrix, source_hash = _spatial_matrix()
+    kind, radius, endpoint = SPATIAL_CASES[representation]
+    row, = (r for r in matrix["rows"]
+            if (r["city"], r["regime"], r["kind"], r["R"]) == (city, work, kind, radius))
+    assert (row["r"], row["cost"], row["queries"], row["endpoint"]) == (20, "Hetero", 25, endpoint)
+    assert row["baseline_id"] == f"{city}_{work}"
+    base = matrix["baselines"][row["baseline_id"]]
+    assert all(base[k] == v for k, v in row["baseline"].items())
+    selected = row["selected_sites"]
+    assert selected == sorted(set(selected)) and all(0 <= a < base["sites"] for a in selected)
+    assert digest(selected) == row["plan_sha256"]
+    return row, source_hash
 
 def write(p, obj):
     tmp = p.with_suffix(".part")
@@ -80,7 +112,7 @@ def materialize(city):
     for work in ("Prox","Esc"):
         qs=sample_grid(g,work,25,SEED)
         costs=costs_for(g,"Hetero",SEED)
-        ref=json.loads((BASE/f"shared_modules/quotient/json/spatial_{city}_20_edge_{work}.json").read_text())["baseline"]
+        ref=spatial_row(city,work,"edge")[0]["baseline"]
         assert digest(qs)==ref["cohort_sha256"] and digest(costs)==ref["costs_sha256"]
         inputs[work]={"qs":qs,"costs":costs,"OD_sha256":digest(qs),"costs_sha256":digest(costs),"legacy":ref}
     rel=next(r for r in refs if (r["city"],r["radius"],r["regime"])==(city,20,"Esc"))

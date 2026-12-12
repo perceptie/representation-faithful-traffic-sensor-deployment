@@ -1,0 +1,26 @@
+\begin{table}[tbp]
+\tbl{Purchase and repair costs in Amsterdam (Prox-Hetero, $r=20$\,m).}{%
+\begin{minipage}{\linewidth}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Representation & $R$ (m) & Sites & Initial cost & Misses & Repair & Net cost \\
+\midrule
+Physical $P$ & --- & 28 & 37 & 0/25 & 0 & 37 \\
+Private components & --- & 28 & 37 & 0/25 & 0 & 37 \\
+Site hubs $Q$ & --- & 44 & 65 & 0/25 & 0 & 65 \\
+\addlinespace
+edge-drop & 20 & 39 & 61 & 0/25 & 0 & 61 \\
+cluster-absorb & 20 & 38 & 54 & 5/25 & 5 & 59 \\
+snap-nearest & 0 & 24 & 27 & 13/25 & 18 & 45 \\
+snap-both & 0 & 23 & 26 & 15/25 & 22 & 48 \\
+\bottomrule
+\end{tabular*}
+\end{minipage}}
+\label{tab:amsterdam}
+\begin{tabnote}
+\noindent Prox-Hetero uses short origin--destination (OD) trips and unequal site prices. Private components follow the rule in Section 3.1. $R$ is the coarsening radius. Misses count OD pairs still connected on $P$. Repair retains all purchased sites at minimum extra cost. Snapping uses no clustering ($R=0$).
+\end{tabnote}
+\end{table}

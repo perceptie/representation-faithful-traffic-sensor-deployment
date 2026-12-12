@@ -1,84 +1,72 @@
-# Representation-Faithful Urban Traffic Sensor Deployment
+# When can a traffic sensor site be represented by a single road vertex?
 
-Code, public road-network datasets, exact benchmark outputs (**Suites 1--5**), standalone finite-graph verification routines, deterministic LaTeX table generators, and editable figure sources accompanying the paper:
+A single purchase can activate several observation points. To test whether the map also gives drivers a new turn, we keep the price and trip list fixed and replay each plan on the original directed roads.
 
-> **Zixi Wang and Weimin Wu**, *Representation-Faithful Urban Traffic Sensor Deployment: Exact Port-Level Quotients, Detour-Bounded Route Interception, and Correlated Reliability*, State Key Laboratory of Industrial Control Technology, Institute of Cyber-Systems and Control, Zhejiang University.
+This repository accompanies the research manuscript and contains the five street networks, benchmark records, solver code, finite checks and editable graphics. Start with the published results to reproduce the exhibits. See [Running the benchmark](RUNNING.md) for individual solvers, dependencies and limits of the original Linux batch workflows.
 
-## Overview
+## Reproduce the central example
 
-In urban divided-carriageway street networks, a single roadside Automatic License Plate Recognition (ALPR) gantry can monitor two physically separated opposing carriageways under one installation purchase, while vehicles on one carriageway cannot cross through the installation onto the other. Collapsing multi-port sites into traversable bidirectional site-hubs or consolidating nearby intersections introduces systematic two-sided distortions across Boolean route interception, detour-bounded behavioral route sets, and probabilistic detection reliability.
+The Amsterdam Prox case uses 25 trips, seed 20261130, heterogeneous prices and a 20 m sensor radius. A physical plan costs 37. On the hub map it leaves 18 trips uncovered. Optimizing on the hub map costs 65. An intersection-cluster plan at 20 m costs 54, misses five trips on the original graph and costs 59 after repair. Another optimal cluster plan at the same initial price costs 62 after repair.
 
-This repository archives all code, data, and reproducible computational studies supporting the manuscript:
+- [Local geometry and plans](results/suite2_spatial/fig1_amsterdam_v4.json) give two separate controls on trip 12. The example on the S115 is trip 20. Stored OD indices start at zero.
+- [Replay or solve a spatial case](RUNNING.md#what-can-be-rerun) with the original roads, trip list, site prices and purchased sites.
+- The 100 spatial records include the sites and additions. Some cost and distance records retain only their hashes, counts and objective values. For Amsterdam we recovered the second list and additions by repeating the original S4 sequence. The hashes of both lists match the saved record. Other runs may select different tied optima.
+- [Matched comparisons](tables/generate_tables.py) cross-check shared benchmark inputs and distinguish the optimal price from the sites returned among ties.
 
-1. **Suite 1 — Five-city morphology, Min-Cost, Max-Cov, footprint radius, and recourse (`results/suite1_core/`)**: 370/370 jointly certified instances and 210 three-way recourse decompositions across Winterswijk, Manhattan, Amsterdam (regional arterial network), Utrecht, and Rotterdam (1,542 raw physical replays, zero discrepancies).
-2. **Suite 2 — Spatial coarsening distortion, exact quotient compression, and Amsterdam witnesses (`results/suite2_spatial/`)**: 99/100 certified coarse optima, 100/100 certified exact physical repairs across `edge-drop`, `cluster-absorb`, `snap-nearest`, and `snap-both` (2,500 OD replays, zero discrepancies), exact $\Pi_{\mathrm{PSCC}}$ five-city compression across four footprint radii, and exhaustive 4- and 5-vertex directed-graph quotient audits.
-3. **Suite 3 — Correlated reliability failure and cutting-plane vs. compact MILP comparison (`results/suite3_reliability/`)**: 72 unrestricted reliability benchmarks (55/72 certified within 180 s, 16/19 certified Model-I plans failing Model-II correlated replay) and 10/10 synchronized barrier-start comparisons of `PACE-Cut-Rel v2` against the compact vertex-potential MILP (`10/10` vs. `0/10`, $>133.10\times$ conservative median speedup lower bound).
-4. **Suite 4 — Detour-bounded interception and detour-reliability audit (`results/suite4_detour/`)**: 250/250 certified detour-bounded core optima across $\theta \in \{1.15, 1.30, 1.50, 2.00, \infty\}$, 150/150 certified exact physical repairs, and 40/40 certified detour-bounded Model-I reliability optima replayed under correlated Model-II semantics.
-5. **Suite 5 — `PACE-Opt v4` ablation, scaling frontier, and polyhedral screening (`results/suite5_engine/`)**: 279 dedicated-core solver runs (30-instance six-level ablation $V_0 \dots V_5$ plus 33-instance metropolitan and synthetic grid scaling frontier up to $|\mathcal{Q}|=200$ and $50\times 50$ grids, 279 raw physical replays with zero discrepancies), small-support polyhedral screening across 51 physical configurations, and root-LP fractional additive-pricing logs.
+## Check the release
 
-## Repository Structure
+Run from the root of a clean, writable copy. Verify the manifest before regenerating files. Python 3.9 or later suffices for the following checks. Use Python 3.12 for solver and figure workflows.
 
-```text
-.
-├── data/cities/             # 5 public OSM GraphML street networks + checksum manifest.json
-├── pace_opt/                # Core port-aware graph representation & C11 traversal kernel (traverse.c)
-├── split_benchmark/         # Sequential Port-Split kernel (native.c, kernels.py)
-├── shared_modules/          # Shared quotient and spatial-coarsening helpers
-├── suites/                  # Production solver implementations & C11 kernels for Suites 1-5
-│   ├── suite1_core/         # Min-Cost, Max-Cov, radius sensitivity, recourse, paired statistics
-│   ├── suite2_spatial/      # Spatial coarsening operators, bilateral repair, C11 structural audits
-│   ├── suite3_reliability/  # PACE-Cut-Rel v2 (rel_dijkstra.c), Compact-MILP-Env, barrier benchmarks
-│   ├── suite4_detour/       # Detour-bounded optimization & length-resource separator (lengths.c)
-│   └── suite5_engine/       # PACE-Opt v4 engine (fast_dijkstra.c, port_flow.c), ablation & scaling
-├── results/                 # Archived experimental JSON datasets across Suites 1-5
-├── verification/            # Standalone finite-graph theorem checks & live C11 solver smoke verifier
-├── tables/                  # Pure-stdlib deterministic LaTeX table generator & generated tables
-├── figure_sources/          # Deterministic Matplotlib, Blender 3D, python-pptx scripts & .pptx sources
-├── figures/                 # Published 143.4 mm (406.49 bp) vector PDF figures (fig01-fig08)
-├── requirements.txt         # Pinned Python dependencies (pulp==3.3.2)
-├── SHA256SUMS               # End-to-end SHA-256 integrity manifest
-├── LICENSE                  # MIT License (+ OpenStreetMap ODbL / CoarseningFIP attribution)
-└── README.md
-```
-
-## Quickstart Verification
-
-Run all commands from the repository root (`representation-faithful-traffic-sensor-deployment/`):
-
-### 1. Verify archive integrity (SHA-256)
-```bash
+```sh
 shasum -a 256 -c SHA256SUMS
-```
-
-### 2. Run exhaustive finite-graph theorem verification (Python 3.9+ standard library only)
-```bash
+python3 verification/check_quotients.py
+python3 verification/check_single_merge.py
 python3 verification/check_theorem6.py
+python3 -W error tables/generate_tables.py --check
 ```
 
-### 3. Regenerate all manuscript tables and quantitative macros (Python 3.9+ standard library only)
-```bash
-python3 -W error tables/generate_tables.py
-```
+The three verification programs check owner-set contractions, single-merge counterexamples and reductions, and distance, reliability and certificate regressions. These are finite checks of the mathematical constructions. They do not run the city experiments. The last script verifies ten generated LaTeX tables and reports the matched comparisons. Omit `--check` to regenerate those tables. The remaining [contraction rules](tables/rules.tex) summarize the analytical results.
 
-### 4. Compile all five C11 kernels, verify 5-suite imports, and run live `PACE-Opt v4` verification
-Requires a C11 compiler (`cc`/`gcc`/`clang`) and `requirements.txt` (`pulp==3.3.2`); install the system `proj` CLI to also execute the live OpenStreetMap Winterswijk UTM projection check:
-```bash
+## Build and test the solver
+
+Install the dependencies in an isolated environment. The smoke test needs a C11 compiler and CBC through PuLP. Install the PROJ command-line utilities for the urban case. The test compiles five libraries, imports all five suites in separate processes and solves Grid Esc with side length 10. With `proj` available it also solves the Winterswijk case. Both are compared with their stored optima and checked by physical replay.
+
+```sh
+python3 -m pip install -r requirements.txt
 python3 verification/smoke_production_solver.py
-# or via uv:
-uv run --with 'numpy>=1.26' --with 'networkx>=3.2' --with 'pulp==3.3.2' --with 'scipy>=1.11' --with 'psutil>=5.9' python verification/smoke_production_solver.py
 ```
 
-> **Note on Suite 5 full-batch execution:** Single-instance `PACE-Opt v4` solves (`suites/suite5_engine/engine.py::optimize`) and all five suite imports run cross-platform on macOS and Linux. Full 16-core pinned batch execution via `suites/suite5_engine/batch.py` targets Linux (`os.sched_setaffinity`) and expects a working directory containing `cases/`, `scratch/`, and `verification.json` (copy `results/suite5_engine/verification.json` to the batch output directory before running `batch.py`).
+## Replay the two Amsterdam orders
 
-### 5. Regenerate data figures and verify figure geometry and fonts
-```bash
+With the Python dependencies and PROJ installed, run `python3 -B verification/check_amsterdam_tie.py`. The script verifies the two network representations, trip and price data, the four site-list hashes and the published bounds, and independently checks coverage by graph search. Both 38-site plans cost 54. One needs three further sites costing 5 and the other needs six costing 8. A separate search branches on the sites along each surviving route and rules out repairs at budgets 4 and 7. The two initial optimum certificates come from the published records.
+
+## Check distance rounding
+
+With the Python dependencies and PROJ installed, run `python3 -B verification/check_snap_rounding.py` from this directory. The finite nearest-endpoint cases round each road once. The alternative sums rounded pieces. The check holds the original cap fixed. It reports direct replays separately from deductions relying on archived feasibility at the same or a larger cap. A path straddling the cap may still be blocked, and exhausting the search allowance is inconclusive. Neither result establishes a changed optimum.
+
+## Rebuild the figures
+
+Figure 1 combines original road geometry and a schematic Blender render. The PNG is included. To rerender it, run `blender --background --python figure_sources/render_fig1a_gantry.py` with Blender 5.2. The [editable PowerPoint diagrams](figure_sources/pptx_sources) for Figures 2 and 3 contain native text, nodes and connectors. Export from the included source with LibreOffice (`soffice` on PATH). The chart scripts prefer Arial, with a fallback on systems without it. Font metrics and PDF metadata can vary by system.
+
+```sh
 python3 figure_sources/build_fig01_amsterdam.py
+python3 figure_sources/build_pptx_diagrams.py
 python3 figure_sources/build_data_figures.py
 python3 figure_sources/audit_pdf_figures.py
 ```
 
-## Data Sources and License
+## Evidence by experiment
 
-- Source code, verification scripts, and figure/table generators are released under the **MIT License** (see `LICENSE`).
-- The five OpenStreetMap street-network snapshots under `data/cities/` originate from OpenStreetMap (© OpenStreetMap contributors, **ODbL 1.0**) via the public `CoarseningFIP` benchmark of van Droffelaar et al. (2025).
-- Public repository: https://github.com/perceptie/representation-faithful-traffic-sensor-deployment
+| Records | Question | Comparisons |
+|---|---|---|
+| [S1](results/suite1_core) | What does the hub assumption cost? | 90 primary cases, 120 radius cases with 30 repeats, 80 budgets under each of two weightings |
+| [S2](results/suite2_spatial) | What will it cost to retain the selected sites? | 100 spatial plans, 99 certified initial optima and 100 certified minimum additions |
+| [S3](results/suite3_reliability) | How often do repeated readings matter? | 55 of 72 model costs certified, 19 certified independent designs replayed under shared failure |
+| [S4](results/suite4_detour) | Does a short distance allowance protect the decision? | 250 model costs, 150 repairs, 40 independent designs with shared-site checks |
+| [S5](results/suite5_engine) | How much can be proved within a fixed time? | 180 ablation runs and 99 scaling runs |
+
+Trips, costs, cutoffs and reading probabilities are benchmark inputs. No vehicle traces or field performance data are used. The recorded solver timings are observations on the original host. Repeating a solve may return a different optimum or a different completion time.
+
+## Attribution
+
+The [five GraphML extracts](data/cities) are © OpenStreetMap contributors, under the [Open Database License](https://www.openstreetmap.org/copyright), via the CoarseningFIP benchmark of [van Droffelaar and colleagues](https://doi.org/10.1007/s41109-024-00689-1). See [LICENSE](LICENSE) for the MIT terms for code and the data attribution.
