@@ -82,6 +82,23 @@ Inspect `cells/` for timeouts before assembly. For unresolved unrestricted cases
 
 Run `python3 assemble.py` after all required certificates are present. It checks 250 core cases, 150 conditional repairs and 40 reliability cases, compares 50 unrestricted costs with Suite 2 and 20 with Suite 1, and writes local reports under `suites/suite4_detour/`. Fresh references hash the public matrices actually read. The archived references hash individual historical case files. Equal-cost plans may differ in leakage and repair cost.
 
+### Recover the finite snap orders
+
+For the distance sensitivity check alone, run `python3 -B verification/check_snap_rounding.py` at the repository root. It first verifies the inputs and all common-path certificates and then checks the resulting ledger against the release. Append `--json` to emit a freshly computed ledger instead. The [data and proof guide](results/suite4_detour/rounding/README.md) describes the fields. This verification needs no solver run or compiled library.
+
+To repeat the optimization used to recover the lists, start in a **separate, fresh Linux copy** with the environment above. Only the Suite 4 library is needed. Run from the root.
+
+```sh
+( cd suites/suite4_detour &&
+  gcc -std=c11 -O3 -Wall -Wextra -Werror -fPIC -shared lengths.c -o lengths.so &&
+  python3 -B inputs.py )
+python3 -B verification/recover_snap_plans.py --workers 10
+```
+
+This replays the original warm starts in order of increasing allowance for each city and workload, using the whole-road convention. It also solves the physical repairs. The driver compares the site and addition hashes, costs, physical misses and inputs with the unchanged matrix. The 40 recovered orders and their additions are included in the certificates. A different optimal list on a later run fails the identity check even if its price is correct. Keep only cache files generated in that copy. The driver refuses existing cells or cached solver states.
+
+The recovery used x86-64 Linux, CPython 3.12.3, NumPy 1.26.4, PROJ 9.4.0, GCC 13.3.0, PuLP 3.3.2 and single-threaded CBC (SHA-256 `2e17077752aa52b06385ad248c9e90bb4f1ce34038c34c94e1012ca6adea5cc7`). The limit was 180 seconds per solve, including a separate allowance for repair. The alternate price proof in the checker is independent of these solver settings.
+
 **5. Engine, `suites/suite5_engine/`.** `inputs.json` is included next to `batch.py` and `assemble_v4.py`. Its 30 ablation and 33 scaling specifications define 279 timed runs. The following check builds all 63 inputs with PROJ, or just the nine grids if PROJ is absent. It does not solve them.
 
 ```sh

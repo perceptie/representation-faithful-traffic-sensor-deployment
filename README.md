@@ -42,7 +42,9 @@ With the Python dependencies and PROJ installed, run `python3 -B verification/ch
 
 ## Check distance rounding
 
-With the Python dependencies and PROJ installed, run `python3 -B verification/check_snap_rounding.py` from this directory. The finite nearest-endpoint cases round each road once. The alternative sums rounded pieces. The check holds the original cap fixed. It reports direct replays separately from deductions relying on archived feasibility at the same or a larger cap. A path straddling the cap may still be blocked, and exhausting the search allowance is inconclusive. Neither result establishes a changed optimum.
+With the core dependencies and offline PROJ installed, run `python3 -B verification/check_snap_rounding.py`. It rebuilds the five networks, checks every trip against the [published ledger](results/suite4_detour/rounding/replay.json) and verifies both the plans and the lower bounds without invoking a solver.
+
+We held the physical trip limits fixed and changed how the snapped map measures distance. In all 40 finite cases, the archived order is optimal both when rounding each road once and when summing its rounded pieces. Coverage agrees on all 1,000 checks, including the 263 previously undecided. Of 439 finite residual distances, 394 change by up to 14 mm. The smallest remaining margin under piecewise rounding is 3,139 mm. Returning the same sensors to their physical ports exposes 601 misses before repair. The [certificate guide](results/suite4_detour/rounding/README.md) explains the bounds and [optional recovery run](RUNNING.md#recover-the-finite-snap-orders).
 
 ## Rebuild the figures
 
