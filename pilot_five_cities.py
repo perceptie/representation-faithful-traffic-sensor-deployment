@@ -100,8 +100,8 @@ def _city(args):
     g = _aggregate_topology(network, cohort)
     assert not any(v in neighbors for v, neighbors in enumerate(g.adj))
     reference = None
-    if radius == 20 and city in manifest["frozen_cohorts"]:
-        archive = manifest["frozen_cohorts"][city]
+    if radius == 20 and city in manifest["cohorts"]:
+        archive = manifest["cohorts"][city]
         rows = [
             {"host_road": s.host, "ports": [{"road": r, "s_m": o} for r, o in s.ports]}
             for s in cohort.geometric_sites

@@ -23,12 +23,12 @@ Degree & 2.50 & 1.80--3.42 & 3.34 & 14.75 & 0/90 & 2/90 \\
 Formulation & Certified & Min. (s) & Median (s) & Max. (s) \\
 \midrule
 Cutting planes & 10/10 & 0.31 & 1.35 & 13.12 \\
-Compact MILP & 0/10 & 180.12 & 180.17 & 180.18 \\
+Compact formulation & 0/10 & 180.12 & 180.17 & 180.18 \\
 \bottomrule
 \end{tabular*}
 \end{minipage}}
 \label{tab:baselines}
 \begin{tabnote}
-\noindent Panel A reports Port-Split after pruning and divides costs by the physical optimum. Panel B includes preprocessing. Using the 180\,s limit for compact timeouts gives a median paired compact-to-cutting-plane certification time ratio above 133.10.
+\noindent Panel A divides costs by the physical optimum. All four heuristics use the final deletion pass in Appendix~\ref{app:ports}. PACE-Greedy ranks sites on surviving routes and OD-Freq on fixed routes, both by trip weight per unit cost. Panel B includes preprocessing. Using the 180\,s limit for compact timeouts gives a median paired compact-to-cutting-plane certification time ratio above 133.10.
 \end{tabnote}
 \end{table}

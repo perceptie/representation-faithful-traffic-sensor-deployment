@@ -1,0 +1,59 @@
+{
+  "case": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_50_3",
+  "mode": "diagnose",
+  "kind": "screen",
+  "cap_s": 2.5,
+  "solve_start": 3001548.446694006,
+  "state": "hard_limit",
+  "result": {
+    "mwu": {
+      "dual_lb": 4.0,
+      "rounds": 10,
+      "seed_rows": 33,
+      "median_round_ms": 7.570870919153094,
+      "init_ms": 62.20274372026324,
+      "wall_s": 0.13584032328799367
+    },
+    "init_primal_s": 1.1025313078425825,
+    "root": [
+      {
+        "build_s": 0.26567238802090287,
+        "write_mps_s": 0.22404424007982016,
+        "read_solution_s": 0.012990779709070921,
+        "launch_s": 0.0017638038843870163,
+        "wait_s": 0.12906374596059322,
+        "wall_s": 0.6723141209222376,
+        "nodes": null,
+        "simplex_iterations": 411.0,
+        "cbc_wall_s": null,
+        "cbc_cpu_s": 0.11,
+        "integer": false,
+        "cols": 3154,
+        "optimal": true
+      }
+    ],
+    "master": [],
+    "cut_passes": [],
+    "misses": {
+      "fractional_queries": 25,
+      "positive_occurrence_discounts": 0,
+      "oracle_violated": 0,
+      "oracle_clear": 0,
+      "oracle_unknown": 0,
+      "additive_hit": 25,
+      "v2_pricing_miss_witness": 0,
+      "unperturbed_miss_witness": 0
+    },
+    "raw_exact": null,
+    "raw_lower": 14.990219447331114,
+    "strengthened_lower": null,
+    "exact_root_rational": null,
+    "upper": 60,
+    "lower": 14.990219447331114,
+    "status": "time_limit",
+    "wall_s": 2.2701736628077924,
+    "path_rows": 545,
+    "extra_by_family": {}
+  },
+  "observed_s": 2.5080191865563393
+}

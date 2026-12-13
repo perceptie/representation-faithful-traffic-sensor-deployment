@@ -1,10 +1,49 @@
 # Running the public benchmark
 
-The JSON files in `results/suite*/` contain the published measurements. Table and data-figure generators read those files directly. They do not run the solvers. The five production directories also contain research scripts for building inputs, solving cases and checking previous runs. Some of those scripts depend on historical files outside this release.
+The JSON files in `results/suite*/` contain the recorded measurements. Table and data-figure generators read these files and the explicitly separate follow-up evidence in `verification/`. They do not run the solvers. The five production directories also contain research scripts for building inputs, solving cases and checking previous runs. Some of those scripts depend on historical files outside this release.
+
+Three kinds of digest serve different purposes. Check this distribution against `SHA256SUMS`. The source digests inside the historical logs identify files used at run time. For example, S3 records `443e23818a50` for `production.py` and S4 records `d8fc41a6de61` for `optimization.py` (prefixes). The distributed scripts include release adaptations and have different digests. Input and site-list digests match individual cases and detect changes of plan, even at the same price. The S4 `rounding/` files are subsequent evidence alongside the original matrix.
+
+The public S5 host log omits background process names. It retains all CPU values, their order and all 247 samples. Fresh S1, S3 and S5 runs can record local paths, host details or other process information. Review generated logs for identifying fields before sharing them.
+
+## Independent checks
+
+The [release guide](README.md) gives commands for reconstructing the article tables and figures and exercising the mathematical claims. From the repository root after installing the Python dependencies and offline PROJ, `python3 -B verification/replay_spatial.py` checks all 100 selected plans on the released maps. It reconstructs coverage and checks costs using the original lists and additions. It does not run optimisation or require the full production environment.
+
+Run `python3 -B verification/check_pricing.py` to check the stored solver input digests and the pricing analysis without a native build. The checker verifies 35 raw files against the hashes in [the S5 audit](results/suite5_engine/polyhedral_pricing_audit_v4.json). These are 33 timing and pricing records, one small-support record and one finite-check record. It then enumerates reachable pairs of vertices and supports of size at most three on the 51 configurations (37 on urban networks and 14 on synthetic grids), using a queue independently of the original traversal order. The nine unresolved follow-up checks concern fractional pricing. Integer verification and the finite-distance replay use separate procedures.
+
+## Amsterdam site lists and prices
+
+Run `python3 -B verification/check_amsterdam_tie.py` from the root. The [list file](verification/amsterdam_orders.json) supplies the S1 parent and two subsets, plus a different optimum obtained during verification. A new solve can return a different site list at the same cost. The first new solve here reproduced the value 65 with 42 sites, while the [S1 row](results/suite1_core/exp1_mincost_v4.json) specified 44. The S2 and S4 hub solutions also differ from S1.
+
+We recovered the historical 44-site selection by searching cost-65 solutions of the path constraints. Linear programming reduced the candidate pool, additional surviving routes restricted the search, and the stored SHA-256 of the sorted site identifiers selected the matching list. This was a search for one archived witness. It did not enumerate all ties. The verifier only needs the published list. It checks the graph, trip, price and site digests, and replays both physical and hub coverage. On the physical graph a site whose individual removal restores a route is required in every feasible subset. Testing extensions of these sites through the claimed price proves the two subset optima. The two S1 subsets have the same cost but different recorded digests. The script also repeats greedy deletion. The additional 42-site solution is a separate observation and never enters the S1 aggregate statistics.
+
+The [price certificates](verification/amsterdam_prices.json) use triples of a zero-based trip index, a positive integer numerator and a vertex sequence. Each map has a common denominator. The verifier checks every directed arc and charges each site at most once per route. On the absorption map it exempts both trip endpoints. Total path weights of 37, 643/10 and 54 imply integer lower bounds of 37 on the physical graph, 65 on the hub graph and 54 after absorption. The corresponding feasible plans attain all three. For the two absorption optima the verifier also branches on physical routes to rule out repairs below five and eight units.
+
+To regenerate path weights after building the native libraries, install `highspy==1.16.1` and run `python3 -B verification/generate_amsterdam_bounds.py amsterdam-rebuilt.json` with a new output name. Compare with `verification/amsterdam_prices.json`. A different LP basis can produce different weights. The supplied certificate needs no optimisation software for verification.
+
+## Additional cost bounds
+
+The later optimisations have no bearing on the original solver timings or counts. No recorded cost, coverage result or timing in `results/` has been replaced. All indices in the route files start at zero. Run the following checks from the repository root.
+
+```sh
+python3 -B verification/check_spatial_bound.py
+python3 -B verification/check_reliability.py
+python3 -B verification/independent_tree.py
+python3 -B verification/reliability_comparison.py
+```
+
+For Rotterdam Prox at a grouping distance of 50 m, the edge-drop run in S2 ended with a cost between 174 and 179. Its plan still appears in the original 100-plan replay. The separate [certificate](verification/rotterdam_edge.json) supplies a 91-site design at 176, feasible on both the grouped and physical graphs. Nonnegative weights on 327 routes sum to 351/2. No site carries more weight than its price. This rules out every integer price below 176, and no addition is needed. The article uses this plan in the completed spatial comparison. To regenerate the certificate after the native build described below, install `highspy==1.16.1` and run `python3 -B verification/generate_spatial_bound.py rotterdam-rebuilt.json` with a new output name. Use `python3 -B verification/check_spatial_bound.py --candidate rotterdam-rebuilt.json` to verify the new file.
+
+The [reliability guide](verification/reliability/README.md) describes the 17 plans and their complete lower-bound evidence. Both checkers use the graph generator, with separate code for the bounds and replay. No native build, branch-and-bound run or LP solver is needed for either check. To inspect the Amsterdam shared-outcome hub price alone, use `python3 -B verification/check_reliability.py --case 10` and `python3 -B verification/independent_tree.py 10`. The second command returns a JSON line with the lowest rational bound and four sets of replay checks.
 
 ## Environment and import check
 
 Start in the repository root of a writable working copy. Use CPython 3.12, a C11 compiler and the solver dependencies in `requirements.txt` (including PuLP 3.3.2 with an executable CBC). Keep Python assertions enabled. Urban cases additionally require the offline PROJ command `proj` on `PATH` for UTM coordinates. Synthetic grids do not use PROJ. Use Linux for the production drivers. Some depend on `fork`, process groups, CPU affinity or Linux host counters.
+
+Use the per-command warning settings in the [README](README.md). A global `-W error` can turn PuLP 3.3.2 migration notices into solver exceptions. With CPython 3.12.14 and PyMuPDF 2.2 on macOS it also caused a native import failure before any PDF was read. The figure audit still enforces font, geometry, source and resolution checks.
+
+The full-city pilot and the S1 and S5 process wrappers let a solver child exit once it has reported a result or an exception. Sending a further signal at this point could mask the child's response on macOS. Pending solves remain subject to the original deadlines. The published timings come from the archived runs.
 
 ```sh
 export PACE_BASE="$(pwd -P)"
@@ -23,7 +62,7 @@ This builds missing shared libraries beside their sources and imports the five e
 
 `PACE_BASE` points to the directory containing `data/`, `pace_opt/`, `shared_modules/` and `suites/`. Suites 2 and 4 default to this directory relative to their source files. The other suites use the root on `PYTHONPATH`. Run each suite in a fresh interpreter from its own directory. Names such as `production`, `engine` and `finite` occur in multiple suites. Keep the archived results read-only.
 
-The root-level `pilot_full_cities.py` provides graph builders used by the suites. Running its old pilot workflow directly requires the separate `full_city_report.py`, which is absent. Neither that pilot nor its report is needed for the input check below.
+The older `pilot_five_cities.py` pilot checks the multiport cohorts in `data/cities/manifest.json` at 20 m. These are separate from the full-road cohorts used for the article. The main workflow imports its topology builder. The root-level `pilot_full_cities.py` provides graph builders used by the suites. Running it directly launches a separate historical pilot. The [public report writer](full_city_report.py) validates its completed JSON and writes an English summary alongside it without changing the recorded data. Neither pilot is needed for the article checks. Work in a fresh copy and inspect local host information in generated logs before sharing them.
 
 ## What can be rerun
 
@@ -95,7 +134,7 @@ To repeat the optimization used to recover the lists, start in a **separate, fre
 python3 -B verification/recover_snap_plans.py --workers 10
 ```
 
-This replays the original warm starts in order of increasing allowance for each city and workload, using the whole-road convention. It also solves the physical repairs. The driver compares the site and addition hashes, costs, physical misses and inputs with the unchanged matrix. The 40 recovered orders and their additions are included in the certificates. A different optimal list on a later run fails the identity check even if its price is correct. Keep only cache files generated in that copy. The driver refuses existing cells or cached solver states.
+This replays the original warm starts in order of increasing allowance for each city and workload, using the whole-road convention. It also solves the physical repairs. The driver compares the site and addition hashes, costs, physical misses and inputs with the unchanged matrix. The 40 recovered plans and their additions are included in the certificates. A different optimal list on a later run fails the identity check even if its price is correct. Keep only cache files generated in that copy. The driver refuses existing cells or cached solver states.
 
 The recovery used x86-64 Linux, CPython 3.12.3, NumPy 1.26.4, PROJ 9.4.0, GCC 13.3.0, PuLP 3.3.2 and single-threaded CBC (SHA-256 `2e17077752aa52b06385ad248c9e90bb4f1ce34038c34c94e1012ca6adea5cc7`). The limit was 180 seconds per solve, including a separate allowance for repair. The alternate price proof in the checker is independent of these solver settings.
 
@@ -126,4 +165,4 @@ PY
 
 The 54 urban inputs need PROJ. A fresh `batch.py` run requires Linux, GCC, readable CPU topology under `/sys`, and at least 18 distinct physical cores available to the process. It skips two cores, pins 16 workers and checks background load. Prepare empty `cases/` and writable `scratch/` **inside the suite directory**. Stage the released `results/suite5_engine/verification.json` there as `verification.json` for the preflight check. This is archived evidence. The standalone `verify.py` writes a shorter file under the same name without the required `discrepancies` field. Run it separately. Direct engine calls need `PACE_CBC_TMPDIR` set to an existing writable directory.
 
-`assemble_v4.py` reads the fresh host log and all 279 case files. The separate `audit_v4.py` has its 51 input specifications in `audit_inputs.json`, but the original `shared_modules/polyhedral/` source and log bundle is absent. Archive sealing and raw-log checks require the original delivery layout. The published aggregates alone cannot reproduce them. Timing and the returned plan among tied optima can vary across runs.
+The historical `assemble_v4.py` reads the fresh host log and all 279 case files. The separate historical `audit_v4.py` expects the original source tree and sealing manifest. For this release use [the self-contained checker](verification/check_pricing.py), the 51 input specifications in `audit_inputs.json` and the [35 archived records](verification/pricing_records). The counts can be verified without repeating the timed fractional searches or the original archive sealing step. Timing and the returned plan among tied optima can vary across runs.

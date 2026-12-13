@@ -1,0 +1,21 @@
+\begin{table}[tbp]
+\tbl{How the comparison maps represent travel and detection.}{%
+\footnotesize\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllc@{}}
+\toprule
+Map & Travel between road points & Location of readings & $f_M$ vs.\ $f_P$\\
+\midrule
+Physical & Directed road segments & Observation ports & $=$\\
+Site hubs & Add free transfers at a site & Retain all ports & $\le$\\
+Edge drop & Merge junctions within groups & Omit internal ports & $\le$\\
+Absorption & As for edge drop & Mark groups instead & Either\\
+Nearest endpoint & Keep road directions & One end per port & $\ge$\\
+Both endpoints & Keep road directions & Both ends per port & $\ge$\\
+\bottomrule
+\end{tabular*}}
+\label{tab:maps}
+\begin{tabnote}
+\noindent For a fixed trip, plan and length limit, $f_M$ and $f_P$ indicate full interception on the comparison and physical maps, respectively. Snapping retains road lengths and counts terminal labels. Absorption exempts both terminal groups and moves only the labels on internal roads.
+\end{tabnote}
+\end{table}

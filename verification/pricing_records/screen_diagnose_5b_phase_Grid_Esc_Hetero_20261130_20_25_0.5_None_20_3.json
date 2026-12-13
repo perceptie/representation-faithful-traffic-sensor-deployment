@@ -1,0 +1,43 @@
+{
+  "case": "5b_phase_Grid_Esc_Hetero_20261130_20_25_0.5_None_20_3",
+  "mode": "diagnose",
+  "kind": "screen",
+  "cap_s": 3.5,
+  "solve_start": 3001512.764540363,
+  "state": "hard_limit",
+  "result": {
+    "mwu": {
+      "dual_lb": 6.0,
+      "rounds": 10,
+      "seed_rows": 26,
+      "median_round_ms": 0.9057524148374796,
+      "init_ms": 8.732481859624386,
+      "wall_s": 0.01769333239644766
+    },
+    "init_primal_s": 0.07112310733646154,
+    "root": [],
+    "master": [],
+    "cut_passes": [],
+    "misses": {
+      "fractional_queries": 0,
+      "positive_occurrence_discounts": 0,
+      "oracle_violated": 0,
+      "oracle_clear": 0,
+      "oracle_unknown": 0,
+      "additive_hit": 0,
+      "v2_pricing_miss_witness": 0,
+      "unperturbed_miss_witness": 0
+    },
+    "raw_exact": null,
+    "raw_lower": 6.0,
+    "strengthened_lower": null,
+    "exact_root_rational": null,
+    "upper": 51,
+    "lower": 6.0,
+    "status": "time_limit",
+    "wall_s": 0.09247557679191232,
+    "path_rows": 183,
+    "extra_by_family": {}
+  },
+  "observed_s": 3.501996047794819
+}

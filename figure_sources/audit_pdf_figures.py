@@ -1,26 +1,51 @@
-"""Check the nine print figures at their final, unscaled width."""
+"""Check final-size PDF plates, embedded fonts and editable PowerPoint sources."""
 from pathlib import Path
-import sys
-import pymupdf
+from xml.etree import ElementTree as ET
+from zipfile import ZipFile
+import pymupdf as pdf
 
-folder = Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parents[1]/"figures"
-files=sorted(folder.glob("fig*.pdf"))
-if [f.name[:5] for f in files] != [f"fig{i:02d}" for i in range(1,10)]:
-    raise SystemExit("Expected exactly one file for each figure, 01 to 09")
-issues=[]
-for file in files:
-    with pymupdf.open(file) as doc:
+DIR=Path(__file__).resolve().parent
+EXPECTED=143.4/25.4*72
+files=sorted((DIR.parent/"figures").glob("*.pdf"))
+if not __debug__:
+    raise SystemExit("Run with assertions enabled")
+assert len(files)==11
+for i,path in enumerate(files,1):
+    assert path.name.startswith(f"fig{i:02}_")
+    with pdf.open(path) as doc:
+        assert len(doc)==1
         page=doc[0]
-        spans=[s for b in page.get_text("dict")["blocks"] for line in b.get("lines",[])
-               for s in line["spans"] if s["text"].strip()]
-        small=[s["text"] for s in spans if s["size"]<8]
-        outside=[s["text"] for s in spans if not page.rect.contains(pymupdf.Rect(s["bbox"]))]
-        missing=[f[3] for f in page.get_fonts() if not doc.extract_font(f[0])[3]]
-        w=page.rect.width
-        font=min((s["size"] for s in spans),default=0)
-        print(f"{file.name}  width={w:.3f} bp  minimum={font:.3f} pt  "
-              f"unembedded={missing}  sub8={small}  outside={outside}")
-        if len(doc)!=1 or abs(w-143.4*72/25.4)>.04 or not spans or small or outside or missing:
-            issues.append(file.name)
-if issues:
-    raise SystemExit("Inspect "+", ".join(issues))
+        box=page.rect
+        assert abs(box.width-EXPECTED)<.04
+        fonts=page.get_fonts()
+        for ref,ext,kind,name,*rest in fonts:
+            assert kind!="Type3" and doc.extract_font(ref)[3], (path,name)
+        spans=[s for b in page.get_text("dict",flags=pdf.TEXTFLAGS_TEXT,clip=pdf.INFINITE_RECT())["blocks"]
+               for line in b["lines"] for s in line["spans"] if s["text"].strip()]
+        low=min(s["size"] for s in spans)*EXPECTED/box.width
+        assert low>=8.0
+        for s in spans:
+            assert box.contains(pdf.Rect(s["bbox"])),(path,s["text"],s["bbox"])
+        assert len(page.get_drawings())>10
+        rasters=page.get_image_info()
+        assert len(rasters)==int(i==1)
+        if rasters:
+            r=rasters[0]
+            rbox=pdf.Rect(r["bbox"])
+            assert min(r["width"]/rbox.width,r["height"]/rbox.height)*72>=300
+        print(path.stem,f"{box.width:.2f} x {box.height:.2f} bp, min {low:.2f} pt,"
+              f" {len(rasters)} raster, {len(spans)} text spans inside page")
+    pptx=DIR/"pptx_sources"/(path.stem+".pptx")
+    assert pptx.exists()==(i in (1,3,4))
+    if pptx.exists():
+        with ZipFile(pptx) as f:
+            assert f.testzip() is None
+            for member in f.namelist():
+                if member.endswith((".xml",".rels")):
+                    ET.fromstring(f.read(member))
+            slide=ET.fromstring(f.read("ppt/slides/slide1.xml"))
+            assert len(slide.findall(".//{*}sp"))>=25
+            assert len(slide.findall(".//{*}grpSp"))>=2
+            assert len(slide.findall(".//{*}t"))>=8
+            if i==1:
+                assert f.read("ppt/media/img0.png")==(DIR/"gantry.png").read_bytes()

@@ -1,17 +1,18 @@
 \begin{table}[tbp]
-\tbl{Contractions that preserve a specified quantity on every pair of vertices.}
-{\footnotesize\renewcommand{\arraystretch}{1.15}
+\tbl{Tests for preserving all original endpoint pairs under every deployment.}{%
+\footnotesize\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
 \toprule
-Quantity & No length cap & Every absolute cap\\
+Criterion & Literal identification & Explicit hub transfer $p\to h_a\to r$\\
 \midrule
-Escape after deletion & Private SCCs & Zero-length private SCCs\\
-Minimum site score (II) & Private SCCs & Zero-length private SCCs\\
-Minimum encounter score (I) & Unowned SCCs only & Zero-length unowned SCCs only\\
+Perfect detection & Private SCC for $B$ & Connector using only $O(p)\cup O(r)$\\
+Shared outcome (II) & Private SCC for $B$ & Connector using only $O(p)\cup O(r)$\\
+Independent trials (I) & Unowned SCC only & Internal counts $\le\eta e_a$\\
 \bottomrule
 \end{tabular*}}
 \label{tab:rules}
 \begin{tabnote}
-\noindent Entries give the coarsest admissible partition. Keep owned vertices separate in the last row. Scores count endpoints. The tests include each vertex paired with itself.
+\noindent Literal identification requires the same owner set $B$. An explicit hub retains both ports. Its charge in I is zero ($\eta=0$) or one encounter ($\eta=1$). Scores range over all nonnegative weights. To preserve every absolute length limit, use only zero-length arcs in each test.
 \end{tabnote}
 \end{table}

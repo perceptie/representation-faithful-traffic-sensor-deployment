@@ -1,0 +1,9 @@
+{
+  "case": "5a_Amsterdam_Esc_Unit_20261130_20_25_0.5_None_None_None",
+  "mode": "cuts",
+  "kind": "screen",
+  "cap_s": 4.0,
+  "solve_start": 3001734.914863289,
+  "state": "hard_limit",
+  "observed_s": 5.29636496398598
+}

@@ -9,6 +9,8 @@ import hashlib
 import json
 import math
 import re
+import sys
+import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from fractions import Fraction
 from pathlib import Path
@@ -16,6 +18,10 @@ from statistics import mean, median, quantiles
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "tables" / "generated"
+sys.path.insert(0, str(ROOT / "verification"))
+from check_spatial_bound import certificate, for_display
+from reliability_comparison import join, signature, summarise
+
 MODELS = ("P_port", "P_site", "Q_site")
 OPERATORS = ("edge-drop", "cluster-absorb", "snap-nearest", "snap-both")
 MID = r"\midrule"
@@ -90,7 +96,7 @@ def count(a, b):
 
 
 def number(n):
-    return f"{n:,}".replace(",", r"\,")
+    return f"{n:,}"
 
 
 def pct(x, digits=2):
@@ -120,7 +126,8 @@ def grid(cols, *lines):
 
 def table(name, title, note, *grids):
     body = "\n\\par\\smallskip\n".join(grids)
-    return rf"""\begin{{table}}[tbp]
+    placement = "!b" if name == "engine" else "tbp"
+    return rf"""\begin{{table}}[{placement}]
 \tbl{{{title}}}{{%
 \begin{{minipage}}{{\linewidth}}
 \footnotesize
@@ -144,6 +151,17 @@ def cities(data, radius, core):
     for x in networks:
         city = x["city"]
         p = pscc[city]
+        raw = (ROOT / "data/cities" / f"{city}.graph.graphml").read_bytes()
+        check(hashlib.sha256(raw).hexdigest() == x["graphml_sha256"], city)
+        graph = ET.fromstring(raw).find("{*}graph")
+        arcs = Counter((e.get("source"), e.get("target")) for e in graph.findall("{*}edge"))
+        total = sum(arcs.values())
+        unpaired = sum(n for (u, v), n in arcs.items() if (v, u) not in arcs)
+        check(graph.get("edgedefault") == "directed" and
+              len(graph.findall("{*}node")) == x["road_vertices"] and
+              total == x["directed_road_arcs"] and unpaired / total == x["one_way_arc_fraction"],
+              f"Reverse arcs or network size in {city}")
+        print(f"{city}, directed arcs with no reverse arc: {unpaired}/{total}")
         sites, ports = x[f"sites_at_{radius}m"], x[f"ports_at_{radius}m"]
         multi = sites - x["ports_per_site"]["frequency"]["1"]
         private = x["parallel_divided_proxy"]["private_non_mutual_sites"]
@@ -154,13 +172,13 @@ def cities(data, radius, core):
                          pct(x["one_way_arc_fraction"]), number(sites), number(ports),
                          pct(multi / sites), pct(private / sites), number(p["global_pscc_ports_removed"])))
     return table("cities", rf"Road networks and candidate sites at $r={radius}$\,m.",
-                 "One-way arcs lack a reverse arc. Both site shares use all sites. "
+                  "Unpaired is the percentage of directed arcs with no reverse arc between the same two vertices. Multi-port and non-mutual use all candidate sites. The last column counts ports removed by merging private strongly connected components. "
                  "A site is non-mutual if removing all other sites' ports leaves "
                  "two of its ports in different strongly connected components.",
-                 grid("lrrrrrrrr", row("", span(3, "Road network"), span(4, "Candidate sites"), "PSCC"),
+                 grid("lrrrrrrrr", row("", span(3, "Road network"), span(4, "Candidate sites"), "Merging"),
                       r"\cmidrule(lr){2-4}\cmidrule(lr){5-8}\cmidrule(l){9-9}",
-                      row("City", "Nodes", "Arcs", "One-way", "Sites", "Ports", "Multi-port",
-                          "Non-mutual", "Ports removed"), MID, *lines))
+                      row("City", "Nodes", "Arcs", "Unpaired", "Sites", "Ports", "Multi-port",
+                          "Non-mutual", "Removed"), MID, *lines))
 
 
 def objective(x, method):
@@ -231,6 +249,9 @@ def cost_tables(data, cities_order, radius):
         return row(name, *summary(rows, reference), diff, saved, replaced, pct(replaced / diff))
 
     workloads = sorted({f"{x['spec']['regime']}-{x['spec']['cost']}" for x in sweep})
+    for kind, rows in sorted(group(main, lambda x: x["spec"]["cost"]).items()):
+        _, _, total, _, left = breakdown(rows)
+        print(f"{kind} prices, part requiring new sites: {left}/{total}")
     print(f"S1: {len({pair(x)[0] for x in main})} OD cohorts; main {plain(row(*summary(main)))}, "
           f"(P,Q,premium,deleted,replaced)={breakdown(main)}")
     print(f"S1 radius: {workloads}, positive/total by radius "
@@ -327,15 +348,26 @@ def budget(data, core):
     city = single(x["spec"]["city"] for x in extremes)
     regime = single(x["spec"]["regime"] for x in extremes)
     b = single(x["budget"]["value"] for x in extremes)
-    return table("budget", "Physical coverage lost under matched budgets.",
-                 r"Each weighting is optimized separately. Loss is optimal physical coverage ($P$) "
+    half = strata[0.5]
+    classes = group(half,lambda xy: costs(core[pair(xy[0])])[0] == costs(core[pair(xy[0])])[1])
+    def comparison(name, items):
+        result = [sum(loss(x[i])>0 for x in items) for i in (0,1)]
+        either = sum(any(loss(z)>0 for z in x) for x in items)
+        print(f"Half budget: {name}, {len(items)} inputs, {result}, union {either}")
+        return row(name,len(items),*result,either)
+    return table("budget", "Coverage losses under a fixed budget.",
+                 r"Each weighting is optimised separately. Fractions are rounded to integer budgets. "
+                 r"Loss is optimal physical coverage ($P$) "
                  r"minus physical coverage of the hub plan (replay). Relative loss divides by "
                  r"optimal physical coverage. Equal counts OD pairs and Gravity counts demand units.",
-                 grid("lrrrrrr", panel(7, "A. Loss by budget fraction"),
+                 grid("lrrrrrr", panel(7, "A. Loss by nominal budget fraction"),
                       row("Fraction", "Neither", "Equal only", "Gravity only", "Both", "Equal", "Gravity"),
                       MID, *(incidence(pct(b, 0), rows) for b, rows in sorted(strata.items())),
                       MID, incidence("All", pairs)),
-                 grid("lllrrrrrr", panel(9, f"B. Largest losses in {city}, {regime}, $B={b}$"),
+                 grid("lrrrr", panel(5, r"B. Nominal 50\% budget by minimum cost of full coverage"),
+                      row("Full coverage","Inputs","Equal","Gravity","Either"),MID,
+                      comparison("$z_Q=z_P$",classes[True]),comparison("$z_Q>z_P$",classes[False])),
+                 grid("lllrrrrrr", panel(9, f"C. Largest losses in {city}, {regime}, $B={b}$"),
                       row("Weights", "Maximum", "Cost", "Seed", "Fraction", "$P$", "Replay",
                           "Loss", "Relative"), MID, *extrema))
 
@@ -367,22 +399,39 @@ def amsterdam(data, core, spatial_index):
                                              "net_cost", "selected_sites")), name)
         if name == OPERATORS[0]:
             lines.append(r"\addlinespace")
-        lines.append(row(labels.get(name, name), m.get("model_radius_m", DASH), len(m["selected_sites"]),
+        lines.append(row(labels.get(name, {"edge-drop": "Drop", "cluster-absorb": "Absorb (spatial study)", "snap-nearest": "Nearest endpoint", "snap-both": "Both endpoints"}.get(name)), m.get("model_radius_m", DASH), len(m["selected_sites"]),
                          m["raw_cost"], count(m["physical_leaks"], a["queries"]),
                          m["minimum_repair"], m["net_cost"]))
-    s1q = main["runs"]["Hub-Opt"]["physical_replay"]["plan_sha256"]
+    parent = main["runs"]["Hub-Opt"]["physical_replay"]
+    s1q = parent["plan_sha256"]
+    check(parent["cost"] == costs(main)[1] == models["Q"]["raw_cost"] and
+          parent["covered"] == parent["queries"] == a["queries"], "Parent of the optimal subset")
+    lines[2] = row("Site hubs $Q$", DASH, parent["n_selected"], parent["cost"],
+                   count(a["queries"] - parent["covered"], a["queries"]), 0, parent["cost"])
     print(f"S1/S2 {a['city']}: OD {key[0]}, costs {key[1]}, witness OD {hub['od']['number_one_based']}; "
           f"Q plans {s1q[:8]} / {models['Q']['plan_sha256'][:8]}, "
           f"S1 subset {main['recourse']['v_P']}, S2 P on Q misses "
           f"{models['Q']['physical_plan_model_uncovered']}/{a['queries']}")
-    return table("amsterdam", rf"Purchase and repair costs in {a['city']} "
+    subset = main["recourse"]["subset_replay"]
+    later, = (r for r in data["detour_matrix"]["rows"] if pair(r)==key
+              and r["theta"]=="inf" and r["representation"]=="absorb")
+    check(later["solve"]["objective"] == models["cluster-absorb"]["raw_cost"]
+          and later["plan_sha256"] != models["cluster-absorb"]["plan_sha256"]
+          and later["plan_size"] == len(models["cluster-absorb"]["selected_sites"])
+          and subset["cost"] == main["recourse"]["v_P"], "Amsterdam equal prices")
+    lines.insert(3, row("Best subset of $Q$ plan", DASH, subset["n_selected"], subset["cost"],
+                        count(a["queries"]-subset["covered"],a["queries"]), 0, subset["cost"]))
+    lines.insert(7, row("Absorb (detour study)",models["cluster-absorb"]["model_radius_m"],
+                        later["plan_size"],later["solve"]["objective"],
+                        count(later["physical_leaks"],later["queries"]),
+                        later["repair"]["objective"],later["net_cost"]))
+    return table("amsterdam", rf"Site selection and minimum additions in {a['city']} "
                  rf"({a['regime']}, $r={a['footprint_radius_m']}$\,m).",
-                 r"Prox-Hetero uses short origin--destination (OD) trips and unequal site prices. "
-                 r"Private components follow the rule in Section 3.1. $R$ is the coarsening radius. "
-                 r"Misses count OD pairs still connected on $P$. "
-                 "Repair retains all purchased sites at minimum extra cost. Snapping uses no clustering ($R=0$).",
-                 grid("lrrrrrr", row("Representation", "$R$ (m)", "Sites", "Initial cost",
-                                      "Misses", "Repair", "Net cost"), MID, *lines))
+                 r"All rows use the same 25 short trips (Prox, 300--2,000 m), prices from one to ten and no length limit. The hub plan and subset come "
+                 r"from the cost study. The two absorption plans are tied on the same map. "
+                 r"Misses count pairs with an uncovered route on $P$. Additions retain every selected site.",
+                 grid("lrrrrrr", row("Plan", "$R$ (m)", "Sites", "Cost",
+                                      "Misses", "Addition", "Total"), MID, *lines))
 
 
 def spatial(data, core):
@@ -397,6 +446,7 @@ def spatial(data, core):
               x["repair"]["status"] == "optimal" and x["independent_union_covered"] == x["queries"] and
               x["net_cost"] == x["union_replay_cost"] == x["solve"]["raw_cost"] + x["minimum_repair"]
               and x["physical_leaks"] == len(x["physical_leak_od_indices"]), x["baseline_id"])
+    followup = certificate()
     lines = []
     for method in OPERATORS:
         sub = [x for x in rows if x["representation"] == method]
@@ -407,13 +457,16 @@ def spatial(data, core):
         leaking = [x for x in sub if x["physical_leaks"]]
         expensive = sum(x["solve"]["raw_cost"] > x["baseline"]["zP"] for x in leaking)
         tied = sum(x["solve"]["raw_cost"] == x["baseline"]["zP"] for x in leaking)
-        raw = median(x["solve"]["raw_cost"] / x["baseline"]["zP"] for x in sub)
-        net = median(x["net_cost"] / x["baseline"]["zP"] for x in sub)
+        revised = [for_display(x, followup) for x in sub]
+        check(all(k[1] == x["physical_leaks"] for k, x in zip(revised, sub)), "Follow-up replay")
+        raw = median(k[0] / x["baseline"]["zP"] for k, x in zip(revised, sub))
+        net = median(k[2] / x["baseline"]["zP"] for k, x in zip(revised, sub))
         ref = d["counts"][method]
         check((n, cert, len(leaking), ods, expensive) ==
               (ref["cells"], ref["selected_plan_optimality_certified"], ref["leaking_plans"],
                ref["checked_union_ods"], ref["simultaneous_certified"]), method)
-        lines.append(row(method, count(cert, n), count(len(leaking), n), count(misses, ods),
+        names = ("Edge drop", "Absorption", "Nearest endpoint", "Both endpoints")
+        lines.append(row(names[OPERATORS.index(method)], n, count(len(leaking), n), count(misses, ods),
                          count(expensive, n), f"{raw:.2f}", f"{net:.2f}"))
         print(f"S2 {method}: certified {cert}/{n}, leaking {len(leaking)}/{n}, "
               f"OD {misses}/{ods}, leaking above/equal/below P: "
@@ -423,15 +476,16 @@ def spatial(data, core):
     check(hi == timeout["solve"]["raw_cost"], "Spatial incumbent")
     check(d["counts"]["all"]["exact_repairs"] == len(rows), "Spatial repairs")
     print(f"S2: {d['counts']['all']['exact_model_any_certificate']}/{len(rows)} certified optima, "
-          f"{len(rows)} exact repairs, unresolved cost [{lo},{hi}]")
-    result = table("spatial", "Physical audit of spatial simplifications.",
-                   rf"Costs are relative to $z_P$. All {len(rows)} repairs are certified. "
-                   rf"For {timeout['city']} {timeout['regime']} {timeout['representation']} "
-                   rf"at $R={timeout['R']}$\,m, the plan costs {hi} and the lower bound is {lo}.",
-                   grid("lrrrrrr", row("", "Optimum", span(2, "Physical misses"), "Costlier",
+          f"{len(rows)} exact repairs, original cost interval [{lo},{hi}], "
+          f"follow-up cost {followup['cost']} with no additional sites")
+    result = table("spatial", "Coverage on the original roads and the cost of restoring it.",
+                   rf"All {len(rows)} initial costs and minimum additions are certified, including "
+                   rf"the follow-up for {timeout['city']} {timeout['regime']} at $R={timeout['R']}$\,m. "
+                   r"Costs are relative to $z_P$. Costlier means the initial cost exceeds $z_P$.",
+                   grid("lrrrrrr", row("", "", span(2, "Physical misses"), "Costlier",
                                         span(2, "Median cost ratio")),
                         r"\cmidrule(lr){3-4}\cmidrule(l){6-7}",
-                        row("Operator", "certified", "Plans", "OD checks", "with misses",
+                        row("Operation", "Cases", "Plans", "OD checks", "with misses",
                             "Initial", "Repaired"), MID, *lines))
     return result, indexed
 
@@ -511,20 +565,20 @@ def detour(data, core, spatial_index):
         label = "Uncapped" if cap == "inf" else "+" + pct(Fraction(cap) - 1, 0)
         lines.append(row(label, count(positive, size), f"{float(median(ratios)):.2f}",
                          f"{float(max(ratios)):.2f}", count(both, size), f"{net['absorb']:.2f}",
-                         count(reversal, size), f"{net['snap']:.2f}", count(misses, ods)))
+                         count(reversal, size), f"{net['snap']:.2f}", count(sum(c["snap"]["physical_leaks"] for c in cases), ods)))
     print(f"S4: {len(rows)} optima, {d['counts']['exact_physical_repairs']} repairs; "
-          f"hub/absorb/snap/edge at tightest cap: {plain(lines[0])}")
+          f"hub/absorb/snap at tightest cap: {plain(lines[0])}")
     return table("detour", "Hub premiums and physical misses by detour allowance.",
                  r"Hub and net costs use $z_P$ at that cap as denominator. Net ratios are medians after repair. Clusters use $R=20$\,m. "
-                 r"A reversal crosses that optimum from below. Edge-drop misses count OD checks. "
+                 r"Reversals cross that optimum from below after repair. Dropping internal roads gave no misses. "
                  rf"With no detour limit, two {a['city']} {x['regime']} absorption plans cost "
                  rf"{x['model_optimum']} each. The plan here misses {y['physical_leaks']} pairs "
                  rf"and the spatial audit plan misses {x['physical_leaks']}.",
                  grid("lrrrrrrrr", row("", span(3, "Hub cost ratio"), span(2, "Cluster absorption"),
-                                       span(2, "Nearest snap"), "Edge drop"),
-                      r"\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(l){9-9}",
-                      row("Allowance", "$>1$", "Median", "Max.", "Costlier with misses", "Net",
-                          "Reversals", "Net", "Misses"), MID, *lines))
+                                       span(3, "Nearest endpoint")),
+                      r"\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-9}",
+                      row("Allowance", "$>1$", "Median", "Max.", "Higher with misses", "Net",
+                          "Reversals", "Net", "Missed pairs"), MID, *lines))
 
 
 def certified(x, model):
@@ -532,12 +586,11 @@ def certified(x, model):
 
 
 def bounds(x, model):
-    lo, hi = x["cost_bounds"][model]
-    if certified(x, model):
-        check(lo == hi == x[model]["objective"], f"Invalid certificate {x['city']} {model}")
+    lo, hi = x[model]
+    if model not in x["extension"]:
+        check(lo == hi, f"Untimed interval {x['case']} {model}")
         return str(lo)
-    check(lo is not None and (hi is None or lo < hi), f"Invalid interval {x['city']} {model}")
-    return rf"$\geq {lo}$" if hi is None else rf"$[{lo},{hi}]$"
+    return f"${lo}^{{*}}$" if lo == hi else f"$[{lo},{hi}]$"
 
 
 def reliability(data, core, cities_order):
@@ -591,46 +644,51 @@ def reliability(data, core, cities_order):
         print(f"S4 {k}: site failures {sum(v>0 for v in leaks)}/{len(sub)}, "
               f"OD {sum(leaks)}/{sum(x['queries'] for x in sub)}")
 
+    updated = join()
+    print("S3 after follow-up:", summarise(updated))
+
     def line(x, city):
-        misses = escape = DASH
-        if certified(x, "P_port"):
-            audit = x["P_port"]["replay"]
-            check(not audit["port_leaks"] and audit["cost"] == x["P_port"]["objective"],
-                  "Model I replay")
-            misses = count(audit["site_leaks"], x["queries"])
-            if x["target"].startswith("p"):
-                escape = r"\,$\to$\,".join(
-                    pct(Fraction(audit["worst_escape"][k])) for k in ("port", "site"))
-        return row(city, x["regime"], *(bounds(x, m) for m in MODELS), misses, escape)
+        rec = updated[signature(x)]
+        for m in MODELS:
+            if certified(x, m):
+                check(rec[m] == x["cost_bounds"][m] == [x[m]["objective"]] * 2, "Original price changed")
+            else:
+                check(m in rec["extension"], "No proof for time-limited cell")
+        escape = DASH if rec["miss"] is None else r"\,$\to$\,".join(
+            pct(Fraction(rec["miss"][k])) for k in ("port", "site"))
+        return row(city, x["regime"], *(bounds(rec, m) for m in MODELS),
+                   count(rec["reading"], x["queries"]), escape, count(rec["movement"], x["queries"]))
 
     lines = []
     for (radius, target), sub in sorted(group(rows, lambda x: (x["radius"], x["target"])).items()):
         goal = rf"$\tau_q={target[1:]}$" if target.startswith("k") else target[1:] + r"\%"
         if lines:
             lines.append(MID)
-        lines.append(panel(7, rf"$r={radius}$\,m, {goal} target"))
+        lines.append(panel(8, rf"$r={radius}$\,m, {goal} target"))
         by_city = group(sub, lambda x: x["city"])
         for city in cities_order:
             for i, x in enumerate(sorted(by_city.get(city, []), key=lambda x: x["regime"])):
                 lines.append(line(x, "" if i else city))
     regimes = sorted({(x["regime"], core[pair(x["input"])]["spec"]["cost"]) for x in rows})
-    return table("reliability", "Reliability costs and failures under same-site dependence.",
+    return table("reliability", "Minimum cost and violations after changing the reading rule or the map.",
                  " and ".join(f"{k} uses {v} costs" for k, v in regimes) + ". "
-                 r"Intervals and $\geq$ give bounds for uncertified costs. A dash denotes an uncertified Model I "
-                 r"plan or a probability inapplicable to a count target.",
-                 grid("llrrrrr", row("", "", span(3, "Minimum cost"), span(2, "Replay of the Model I plan")),
-                      r"\cmidrule(lr){3-5}\cmidrule(l){6-7}",
-                      row("City", "Load", "I($P$)", "II($P$)", "II($Q$)", "II failures",
-                          r"Worst escape (I $\to$ II)"), MID, *lines))
+                 r"Stars mark optima established after the 180\,s study. Brackets give subsequent bounds. "
+                 r"Replay uses the sites at the upper end of any interval. Pairs count violations. "
+                 r"Worst miss is the largest route miss probability before and after changing the reading rule.",
+                 grid("llrrrrrr", row("", "", span(3, "Minimum cost"), span(2, r"I($P$) $\to$ II($P$)"),
+                                       r"II($P$) $\to$ II($Q$)"),
+                      r"\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(l){8-8}",
+                      row("City", "Trips", "I($P$)", "II($P$)", "II($Q$)", "Pairs",
+                          "Worst miss", "Pairs"), MID, *lines))
 
 
 def engine(data, core):
     a, s, stats = (data[k] for k in ("ablation_30", "scaling_33", "stats_engine"))
     check(a["batch_id"] == s["batch_id"] == stats["batch_id"], "Timing batch")
     # V0--V4 switch features in production_cases.variant. V5 uses the separate engine.
-    labels = {"V0": "Benders", "V1": "+ PSCC and lazy columns",
-              "V2": "+ min-hit paths, bundles and warm starts", "V3": "+ cut lifting",
-              "V4": "+ root LP", "V5": "Adaptive rounding"}
+    labels = {"V0": "Benders", "V1": "+ preprocessing and lazy columns",
+              "V2": "+ path bundles and starts", "V3": "+ cut lifting",
+              "V4": "+ root LP", "V5": "Adaptive solver"}
 
     def score(run, cap):
         return run["wall_s"] if run["certified"] else cap
@@ -658,12 +716,14 @@ def engine(data, core):
               all(x["cap_s"] == d["cap_s"] for x in d["rows"]), "Engine overlaps or cap")
         if lines:
             lines.append(MID)
-        lines.append(panel(7, rf"{title} ({d['cases']} cases, {d['cap_s']}\,s limit)"))
+        lines.append(panel(8, rf"{title} ({d['cases']} cases, {d['cap_s']}\,s limit)"))
         for name, ref in d["summary"].items():
             cert, zero, time, ratio, joint = measure(d["rows"], d["cap_s"], name, ref)
             label = f"{name} {labels[name]}" if d is a else ("Benders" if name == "Naive-Benders" else name)
+            master = median(x["runs"][name]["phase_seconds"]["master"] for x in d["rows"])
+            master_cell = f"{master:.2f}"
             if name == "V5":
-                lines.append(row(label, cert, zero, time, DASH, DASH, DASH))
+                lines.append(row(label, cert, zero, time, master_cell, DASH, DASH, DASH))
                 continue
             if d is a:
                 for test in stats["comparisons"]:
@@ -675,7 +735,7 @@ def engine(data, core):
                 check(math.isclose(ratio, stats["frontier_all"]["median_capped_v4_speedup"]) and
                       math.isclose(median(joint), stats["frontier_all"]["median_joint_v4_speedup"]),
                       "Scaling ratio")
-            lines.append(row(label, cert, zero, time, f"{ratio:.2f}", len(joint), f"{median(joint):.2f}"))
+            lines.append(row(label, cert, zero, time, master_cell, f"{ratio:.2f}", len(joint), f"{median(joint):.2f}"))
         print(f"S5 {title}, {len(runs)} runs, {len(matched)} S1 matches: " +
               " | ".join(plain(v) for v in lines[-len(d["summary"]):]))
 
@@ -686,13 +746,12 @@ def engine(data, core):
     print(f"S5 shared timeouts: {narrower}/{len(shared)} narrower, "
           f"{sum(v['bound'] < u['bound'] for u, v in shared)} with a smaller lower bound")
     return table("engine", "Time to certify optimality in the ablation and scaling experiments.",
-                 "Timeouts score the full limit. Ratios are medians of paired times relative to V5. "
-                 "Joint pairs require both proofs. No IP counts proofs without an integer master solve. "
-                 rf"V5 narrowed {narrower} of {len(shared)} intervals on shared timeouts with V4.",
-                 grid("lrrrrrr", row("", span(2, "Certificates"), span(2, "All cases"),
-                                     span(2, "Joint pairs")),
-                      r"\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}",
-                      row("Configuration", "Total", "No IP", "Median (s)", "Ratio", "Pairs", "Ratio"),
+                 "Total and Master are median total and integer master times. Unfinished runs count at the limit "
+                 "for Total. Ratios are median paired total times relative to V5. Joint pairs require "
+                 "both proofs. No IP counts certificates obtained without solving an integer programme (IP).",
+                 grid("lrrrrrrr", row("", span(2, "Certificates"), span(3, "All cases"),span(2, "Joint pairs")),
+                      r"\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(l){7-8}",
+                      row("Configuration", "Proofs", "No IP", "Total (s)", "Master (s)", "Ratio", "Pairs", "Ratio"),
                       MID, *lines))
 
 
@@ -735,7 +794,7 @@ def baselines(data):
     # Round towards zero: rounding up could invalidate a strict lower bound.
     limit = math.floor(median(lower) * 100) / 100
     timings = []
-    for k, name in (("cut", "Cutting planes"), ("compact", "Compact MILP")):
+    for k, name in (("cut", "Cutting planes"), ("compact", "Compact formulation")):
         times = [x[k]["total_s"] for x in d["rows"]]
         n = sum(x[k]["status"] == "optimal" for x in d["rows"])
         check(n == d["stats"][k]["certified"] and
@@ -744,7 +803,7 @@ def baselines(data):
                            f"{median(times):.2f}", f"{max(times):.2f}"))
     print(f"S3 compact: {len(lower)} matched pairs, median proof-time ratio > {limit:.2f}")
     return table("baselines", "Deployment heuristics and the compact reliability formulation.",
-                 r"Panel A reports Port-Split after pruning and divides costs by the physical optimum. Panel B includes preprocessing. "
+                 r"Panel A divides costs by the physical optimum. All four heuristics use the final deletion pass in Appendix~\ref{app:ports}. PACE-Greedy ranks sites on surviving routes and OD-Freq on fixed routes, both by trip weight per unit cost. Panel B includes preprocessing. "
                  rf"Using the {d['cap_s']}\,s limit for compact timeouts gives a median paired "
                  rf"compact-to-cutting-plane certification time ratio above {limit:.2f}.",
                  grid("lrrrrrr", panel(7, "A. Physical cost ratios (90 cases at 20 m)"),

@@ -46,6 +46,10 @@ def budget_root(price, rows, stats, keys, deadline, bounded):
                 done = True
                 break
             if message[0] == 'error':
+                # The child exits immediately after this message. Reap it like
+                # a completed process and preserve its traceback. A group kill
+                # could race with exit and mask the error as a timeout.
+                done = True
                 raise RuntimeError(message[1])
             _, state, new_rows, values = message
             stats.update(state)

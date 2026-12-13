@@ -6,20 +6,20 @@
 \renewcommand{\arraystretch}{1.09}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
 \toprule
- & \multicolumn{3}{c}{Hub cost ratio} & \multicolumn{2}{c}{Cluster absorption} & \multicolumn{2}{c}{Nearest snap} & Edge drop \\
-\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(l){9-9}
-Allowance & $>1$ & Median & Max. & Costlier with misses & Net & Reversals & Net & Misses \\
+ & \multicolumn{3}{c}{Hub cost ratio} & \multicolumn{2}{c}{Cluster absorption} & \multicolumn{3}{c}{Nearest endpoint} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-9}
+Allowance & $>1$ & Median & Max. & Higher with misses & Net & Reversals & Net & Missed pairs \\
 \midrule
-+15\% & 9/10 & 1.29 & 1.68 & 6/10 & 1.24 & 10/10 & 1.24 & 0/250 \\
-+30\% & 8/10 & 1.26 & 1.76 & 5/10 & 1.21 & 10/10 & 1.27 & 0/250 \\
-+50\% & 9/10 & 1.30 & 1.67 & 5/10 & 1.15 & 10/10 & 1.25 & 0/250 \\
-+100\% & 9/10 & 1.23 & 1.67 & 5/10 & 1.23 & 10/10 & 1.25 & 0/250 \\
-Uncapped & 9/10 & 1.23 & 1.76 & 5/10 & 1.22 & 10/10 & 1.27 & 0/250 \\
++15\% & 9/10 & 1.29 & 1.68 & 6/10 & 1.24 & 10/10 & 1.24 & 112/250 \\
++30\% & 8/10 & 1.26 & 1.76 & 5/10 & 1.21 & 10/10 & 1.27 & 145/250 \\
++50\% & 9/10 & 1.30 & 1.67 & 5/10 & 1.15 & 10/10 & 1.25 & 167/250 \\
++100\% & 9/10 & 1.23 & 1.67 & 5/10 & 1.23 & 10/10 & 1.25 & 177/250 \\
+Uncapped & 9/10 & 1.23 & 1.76 & 5/10 & 1.22 & 10/10 & 1.27 & 197/250 \\
 \bottomrule
 \end{tabular*}
 \end{minipage}}
 \label{tab:detour}
 \begin{tabnote}
-\noindent Hub and net costs use $z_P$ at that cap as denominator. Net ratios are medians after repair. Clusters use $R=20$\,m. A reversal crosses that optimum from below. Edge-drop misses count OD checks. With no detour limit, two Amsterdam Prox absorption plans cost 54 each. The plan here misses 8 pairs and the spatial audit plan misses 5.
+\noindent Hub and net costs use $z_P$ at that cap as denominator. Net ratios are medians after repair. Clusters use $R=20$\,m. Reversals cross that optimum from below after repair. Dropping internal roads gave no misses. With no detour limit, two Amsterdam Prox absorption plans cost 54 each. The plan here misses 8 pairs and the spatial audit plan misses 5.
 \end{tabnote}
 \end{table}

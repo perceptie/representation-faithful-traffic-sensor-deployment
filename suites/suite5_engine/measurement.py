@@ -127,7 +127,7 @@ def measure(method, graph, queries, costs, cap):
     totals=dict.fromkeys(PHASES,0.)
     state=dict(status='time_limit',bound=0,objective=sum(costs),selected_plan=list(range(len(costs))),
                root=[],integer_calls=0,certificate=None)
-    done=False
+    done=reported=False
     try:
         assert rx.poll(15) and (ready:=rx.recv())[0]=='ready'
         start=last=ready[1]
@@ -135,6 +135,7 @@ def measure(method, graph, queries, costs, cap):
         phase='other'
         while monotonic()<deadline and rx.poll(max(0.,deadline-monotonic())):
             msg=rx.recv()
+            if msg[0] in ('done','error'): reported=True
             if msg[0]=='phase':
                 if msg[1]>deadline: break
                 totals[phase]+=msg[1]-last
@@ -153,11 +154,13 @@ def measure(method, graph, queries, costs, cap):
             state['certificate']=None
         totals[phase]+=stop-last
     finally:
-        if not done:
-            try: os.killpg(pid,signal.SIGKILL)
-            except ProcessLookupError: pass
-        _,code=os.waitpid(pid,0)
-        rx.close()
+        try:
+            if not reported:
+                try: os.killpg(pid,signal.SIGKILL)
+                except ProcessLookupError: pass
+        finally:
+            _,code=os.waitpid(pid,0)
+            rx.close()
     assert not done or os.waitstatus_to_exitcode(code)==0
     wall=stop-start
     assert abs(sum(totals.values())-wall)<1e-5 and min(totals.values())>=0

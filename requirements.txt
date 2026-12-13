@@ -8,5 +8,6 @@ psutil>=5.9
 # Optional figure regeneration and PDF audit dependencies
 matplotlib>=3.8
 Pillow>=10.0
-python-pptx>=1.0
+pyproj>=3.6
+shapely>=2.0
 pymupdf>=1.24

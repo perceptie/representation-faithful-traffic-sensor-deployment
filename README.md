@@ -1,74 +1,102 @@
-# When can a traffic sensor site be represented by a single road vertex?
+# How road network simplification affects the cost and coverage of traffic sensor deployments
 
-A single purchase can activate several observation points. To test whether the map also gives drivers a new turn, we keep the price and trip list fixed and replay each plan on the original directed roads.
+This repository accompanies the research manuscript by Zixi Wang and Weimin Wu. It contains the five directed road networks, experimental records, solvers, verification programs and editable figures. [Running the benchmark](RUNNING.md) describes the environment, individual solvers and the limits of the historical Linux workflows.
 
-This repository accompanies the research manuscript and contains the five street networks, benchmark records, solver code, finite checks and editable graphics. Start with the published results to reproduce the exhibits. See [Running the benchmark](RUNNING.md) for individual solvers, dependencies and limits of the original Linux batch workflows.
+A sensor site may cover several roads. The models use the same sites, prices and trips while changing where vehicles can travel or where a sensor is credited with observing them. Replay evaluates the selected sites on the original directed roads. Repair retains those sites and minimises the cost of additional installations.
 
-## Reproduce the central example
+## The Amsterdam comparison
 
-The Amsterdam Prox case uses 25 trips, seed 20261130, heterogeneous prices and a 20 m sensor radius. A physical plan costs 37. On the hub map it leaves 18 trips uncovered. Optimizing on the hub map costs 65. An intersection-cluster plan at 20 m costs 54, misses five trips on the original graph and costs 59 after repair. Another optimal cluster plan at the same initial price costs 62 after repair.
+For the 25 Prox pairs in Amsterdam, use seed 20261130, heterogeneous prices and a 20 m footprint. The physical optimum costs 37. Connecting each site's ports through a hub raises the minimum to 65. [Figure 2](figures/fig02_amsterdam.pdf) traces OD pair 12 through two different changes to the map. The [geometry record](results/suite2_spatial/fig1_amsterdam_v4.json) contains the arc sequences, local origins, ports and observations. Indices in the records start at zero.
 
-- [Local geometry and plans](results/suite2_spatial/fig1_amsterdam_v4.json) give two separate controls on trip 12. The example on the S115 is trip 20. Stored OD indices start at zero.
-- [Replay or solve a spatial case](RUNNING.md#what-can-be-rerun) with the original roads, trip list, site prices and purchased sites.
-- The 100 spatial records include the sites and additions. Some cost and distance records retain only their hashes, counts and objective values. For Amsterdam we recovered the second list and additions by repeating the original S4 sequence. The hashes of both lists match the saved record. Other runs may select different tied optima.
-- [Matched comparisons](tables/generate_tables.py) cross-check shared benchmark inputs and distinguish the optimal price from the sites returned among ties.
+The 14.87 km route in panel (a) isolates one transfer. With all hub transfers available, a different route for the same pair avoids the same 37-unit plan in 1,029.212 m. It uses the hubs of sites 4627, 4628, 137, 2019 and 2018. Even the shortest physical route before monitoring is longer at 1,049.702 m. The [route check](verification/check_amsterdam_tie.py) verifies every arc, the selected sites and both shortest distances. This comparison holds the plan fixed. The detour experiment reoptimises at each limit.
 
-## Check the release
+| Plan retained at cost 54 | Missed OD pairs | Minimum additional cost | Final cost |
+|---|---:|---:|---:|
+| Cheapest feasible subset of a hub optimum in S1 | 0 | 0 | 54 |
+| Absorption optimum in S2 | 5 | 5 | 59 |
+| Tied absorption optimum in uncapped S4 | 8 | 8 | 62 |
 
-Run from the root of a clean, writable copy. Verify the manifest before regenerating files. Python 3.9 or later suffices for the following checks. Use Python 3.12 for solver and figure workflows.
+The two absorption plans use the same junction grouping at 20 m. Each buys 38 sites. Their additions contain three and six sites, respectively.
+
+The subset in the table comes from the 44 sites selected in S1. Of these sites, 35 are indispensable and cost 53. Retaining one more site, either 1160 or 1162, completes coverage. A separate solve returned a 42-site hub optimum, also at 65, whose cheapest feasible subset costs 53. The [site lists](verification/amsterdam_orders.json) distinguish the archived selections from this additional example. [Path weights](verification/amsterdam_prices.json) prove the three starting prices of 37, 65 and 54. See the [recovery notes](RUNNING.md#amsterdam-site-lists-and-prices) for the scope of these checks.
+
+## Reproduce the manuscript comparisons
+
+Start in a clean, writable copy of the repository. Verify the manifest before rebuilding any files. Use CPython 3.12 with assertions enabled. The first group of checks uses only the standard library.
 
 ```sh
 shasum -a 256 -c SHA256SUMS
-python3 verification/check_quotients.py
-python3 verification/check_single_merge.py
-python3 verification/check_theorem6.py
-python3 -W error tables/generate_tables.py --check
+python3 -B verification/check_quotients.py
+python3 -B verification/check_single_merge.py
+python3 -B verification/check_scores.py
+python3 -B verification/check_transfers.py
+python3 -B verification/matched_replays.py
+python3 -B -W error tables/generate_tables.py --check
 ```
 
-The three verification programs check owner-set contractions, single-merge counterexamples and reductions, and distance, reliability and certificate regressions. These are finite checks of the mathematical constructions. They do not run the city experiments. The last script verifies ten generated LaTeX tables and reports the matched comparisons. Omit `--check` to regenerate those tables. The remaining [contraction rules](tables/rules.tex) summarize the analytical results.
+- The four finite checks cover label-preserving contractions, one specified merge, distance and score examples, cost bounds, support families and explicit hubs.
+- [Matched replays](verification/matched_replays.py) links the original runs by input and plan digests. Use `--json` for the individual comparisons. Each of the 80 paired budget rows stores the physical and hub plan digests as `physical_plan` and `plan` under both demand weightings. The 60 half-budget inputs, 30 tied-price comparisons, 19 changes of reading rule on the physical graph and 18 changes of graph under shared outcomes have separate denominators. Ten further pairs compare unrestricted Esc solutions from the reliability and detour studies. The script also identifies the nine initial detour costs requiring a further solve or a transfer.
+- [The table generator](tables/generate_tables.py) checks the ten [data tables](tables/generated). Omit `--check` to regenerate them. Two analytical tables describe [map operations](tables/maps.tex) and [conditions for preserving coverage](tables/rules.tex).
 
-## Build and test the solver
+## What the later checks add
 
-Install the dependencies in an isolated environment. The smoke test needs a C11 compiler and CBC through PuLP. Install the PROJ command-line utilities for the urban case. The test compiles five libraries, imports all five suites in separate processes and solves Grid Esc with side length 10. With `proj` available it also solves the Winterswijk case. Both are compared with their stored optima and checked by physical replay.
+The bound for the last edge-drop case gives a complete comparison of 100 optimal plans under the four spatial operations. For the 95% detection target, use the five 20 m Prox inputs with heterogeneous site prices and one outcome per site. In every city the lower bound on hub cost exceeds the cost of a feasible physical plan. This comparison does not require either price to be known exactly. See the [follow-up records](verification/reliability/README.md).
+
+## Rebuild and check the networks
+
+Install the dependencies in an isolated environment. For the city checks, install the offline PROJ command `proj` on `PATH`. The solver smoke test also requires a C11 compiler and CBC via PuLP. Each program below runs independently.
 
 ```sh
 python3 -m pip install -r requirements.txt
-python3 verification/smoke_production_solver.py
+python3 -B verification/check_amsterdam_tie.py
+python3 -B verification/replay_spatial.py
+python3 -B verification/check_spatial_bound.py
+python3 -B verification/check_reliability.py
+python3 -B verification/independent_tree.py
+python3 -B verification/reliability_comparison.py
+python3 -B verification/check_snap_rounding.py
+python3 -B verification/check_pricing.py
+python3 -B verification/smoke_production_solver.py
 ```
 
-## Replay the two Amsterdam orders
-
-With the Python dependencies and PROJ installed, run `python3 -B verification/check_amsterdam_tie.py`. The script verifies the two network representations, trip and price data, the four site-list hashes and the published bounds, and independently checks coverage by graph search. Both 38-site plans cost 54. One needs three further sites costing 5 and the other needs six costing 8. A separate search branches on the sites along each surviving route and rules out repairs at budgets 4 and 7. The two initial optimum certificates come from the published records.
-
-## Check distance rounding
-
-With the core dependencies and offline PROJ installed, run `python3 -B verification/check_snap_rounding.py`. It rebuilds the five networks, checks every trip against the [published ledger](results/suite4_detour/rounding/replay.json) and verifies both the plans and the lower bounds without invoking a solver.
-
-We held the physical trip limits fixed and changed how the snapped map measures distance. In all 40 finite cases, the archived order is optimal both when rounding each road once and when summing its rounded pieces. Coverage agrees on all 1,000 checks, including the 263 previously undecided. Of 439 finite residual distances, 394 change by up to 14 mm. The smallest remaining margin under piecewise rounding is 3,139 mm. Returning the same sensors to their physical ports exposes 601 misses before repair. The [certificate guide](results/suite4_detour/rounding/README.md) explains the bounds and [optional recovery run](RUNNING.md#recover-the-finite-snap-orders).
+| Check | Evidence and scope |
+|---|---|
+| [Amsterdam](verification/check_amsterdam_tie.py) | Checks the two illustrated routes, the S1 hub and subset identities, a second hub optimum and 150 routes proving the three prices. Rules out cheaper subsets and repairs by finite search. |
+| [100 spatial plans](verification/replay_spatial.py) | Rebuilds the original and modified maps for all 100 cases, checks each plan before and after the recorded additions, and verifies all 2,500 physical OD checks after repair. Use `--json` for case-level results. |
+| [Rotterdam](verification/check_spatial_bound.py) | Verifies the later 91-site plan at price 176 on both maps. Weights on 327 paths prove the initial price. The timed matrix retains its earlier interval. |
+| [Detection targets](verification/check_reliability.py) | Rebuilds all 17 unresolved inputs from the original time-limited study, checks the added plans on three models and verifies integer multipliers on the supplied paths. A [second implementation](verification/independent_tree.py) repeats the proofs and rational probability checks. The [comparison](verification/reliability_comparison.py) combines [archived replay counts and new checks of the 17 supplied lists](verification/reliability/README.md) without changing the timed matrix. Neither verifier uses an optimiser. |
+| [Rounding](verification/check_snap_rounding.py) | Checks both distance conventions and the common-path price certificates against the [ledger](results/suite4_detour/rounding/replay.json). The [certificate guide](results/suite4_detour/rounding/README.md) describes the 40 designs and 1,000 OD comparisons. |
+| [Pricing and solver inputs](verification/check_pricing.py) | Recounts 33 [archived pricing logs](verification/pricing_records), reconstructs 63 timed inputs and repeats the small-support traversal on 51 configurations (37 on urban networks and 14 on synthetic grids). The fractional oracles are not rerun. |
+| [Solver](verification/smoke_production_solver.py) | Compiles five C11 libraries, imports the five suites separately and solves a grid case. With PROJ available it also solves one Winterswijk case. Checks costs, bounds and physical coverage. |
 
 ## Rebuild the figures
 
-Figure 1 combines original road geometry and a schematic Blender render. The PNG is included. To rerender it, run `blender --background --python figure_sources/render_fig1a_gantry.py` with Blender 5.2. The [editable PowerPoint diagrams](figure_sources/pptx_sources) for Figures 2 and 3 contain native text, nodes and connectors. Export from the included source with LibreOffice (`soffice` on PATH). The chart scripts prefer Arial, with a fallback on systems without it. Font metrics and PDF metadata can vary by system.
+The [eleven PDF plates](figures) are 143.4 mm wide. Figures 1, 3 and 4 have [editable PowerPoint sources](figure_sources/pptx_sources). The drawing code generates native slide text and grouped vector shapes. Direction arrows are freeform paths. Moving a single node may require moving its adjoining paths. The first plate also embeds a [Blender rendering](figure_sources/gantry.png). The other plates are vector maps and plots drawn from the archived geometry and measurements.
 
 ```sh
-python3 figure_sources/build_fig01_amsterdam.py
-python3 figure_sources/build_pptx_diagrams.py
-python3 figure_sources/build_data_figures.py
-python3 figure_sources/audit_pdf_figures.py
+python3 -B figure_sources/diagrams.py
+python3 -B figure_sources/amsterdam.py
+python3 -B figure_sources/networks.py
+python3 -B figure_sources/conditions.py
+python3 -B figure_sources/audit_pdf_figures.py
 ```
 
-## Evidence by experiment
+The first command uses LibreOffice Impress through `soffice`. The included PNG can optionally be regenerated first with `blender --background --python figure_sources/gantry.py` using Blender 5.2. Text in PowerPoint uses Arial. The released PDFs use Liberation Sans. If that font is not visible to Matplotlib, set `FIGURE_FONT_DIR` to the LibreOffice TrueType font directory. Font selection, rendering and PDF metadata can vary across systems. The audit checks page width, embedded fonts, text boundaries, minimum printed type, raster resolution and slide structure.
 
-| Records | Question | Comparisons |
+## Scope of the experiments
+
+| Records | Design | Sample |
 |---|---|---|
-| [S1](results/suite1_core) | What does the hub assumption cost? | 90 primary cases, 120 radius cases with 30 repeats, 80 budgets under each of two weightings |
-| [S2](results/suite2_spatial) | What will it cost to retain the selected sites? | 100 spatial plans, 99 certified initial optima and 100 certified minimum additions |
-| [S3](results/suite3_reliability) | How often do repeated readings matter? | 55 of 72 model costs certified, 19 certified independent designs replayed under shared failure |
-| [S4](results/suite4_detour) | Does a short distance allowance protect the decision? | 250 model costs, 150 repairs, 40 independent designs with shared-site checks |
-| [S5](results/suite5_engine) | How much can be proved within a fixed time? | 180 ablation runs and 99 scaling runs |
+| [S1](results/suite1_core) | Minimum cost, radius and budget | 90 primary cases, 120 radius cases with 30 repeats and 80 budget inputs under each of two weightings |
+| [S2](results/suite2_spatial) | Junction groups and displaced observations | 99 initial prices certified in the timed study and the last one in a separate check. All 100 minimum additions verified |
+| [S3](results/suite3_reliability) | Independent readings and shared site outcomes | 55 of 72 costs certified under the time limit. The [separate follow-up](verification/reliability/summary.json) certifies 11 more, giving 66 exact costs and six intervals. |
+| [S4](results/suite4_detour) | Common distance allowances | 250 initial costs, 150 minimum additions and 40 independent-reading designs checked under shared outcomes |
+| [S5](results/suite5_engine) | Computational performance | 180 ablation runs and 99 scaling runs |
 
-Trips, costs, cutoffs and reading probabilities are benchmark inputs. No vehicle traces or field performance data are used. The recorded solver timings are observations on the original host. Repeating a solve may return a different optimum or a different completion time.
+Trips, costs, distance limits and detection probabilities are constructed inputs. The extracts preserve the road geometry and directions supplied with the benchmark. No vehicle trajectories or observed equipment failures enter the analysis. Timings refer to the original host. Some records retain only plan digests and aggregated values. A fresh run may select a different optimum or finish at a different time.
 
 ## Attribution
+
+OpenAI Codex (GPT-6) assisted with the supplementary optimisations, verification programs, table and figure code and manuscript revisions. OpenAI Codex and Google Antigravity (Gemini 4) helped with earlier drafting and software development. The article gives the full declaration.
 
 The [five GraphML extracts](data/cities) are © OpenStreetMap contributors, under the [Open Database License](https://www.openstreetmap.org/copyright), via the CoarseningFIP benchmark of [van Droffelaar and colleagues](https://doi.org/10.1007/s41109-024-00689-1). See [LICENSE](LICENSE) for the MIT terms for code and the data attribution.

@@ -111,6 +111,7 @@ def bounded(method, g, h, qs, costs, mode, budget, limit, recourse=None, *, runn
             raise RuntimeError("Invalid worker handshake")
         phase = "heuristic" if method in HEURISTICS else "recourse" if method == "Recourse" else "build"
         last = start
+        reported = False
         phases = {}
         metrics = {"active_sites": len(costs), "master_vars": None, "iterations": None if method in HEURISTICS else 0,
                    "total_cuts": None if method in HEURISTICS else 0}
@@ -122,6 +123,8 @@ def bounded(method, g, h, qs, costs, mode, budget, limit, recourse=None, *, runn
                     if proc.exitcode not in (0, None):
                         fallback.update(status="worker_failure", exitcode=proc.exitcode)
                     break
+                if kind in ("done", "error"):
+                    reported = True
                 if kind == "progress":
                     if "_phase" in data:
                         now = data.pop("_at")
@@ -149,11 +152,14 @@ def bounded(method, g, h, qs, costs, mode, budget, limit, recourse=None, *, runn
             phases[phase] = phases.get(phase, 0) + end-last
             # Includes a CBC subprocess still writing an MPS/solution at the deadline.
             try:
-                os.killpg(proc.pid, signal.SIGKILL)
-            except ProcessLookupError:
-                pass
-            proc.join()
-            rx.close()
+                if not reported:
+                    try:
+                        os.killpg(proc.pid, signal.SIGKILL)
+                    except ProcessLookupError:
+                        pass
+            finally:
+                proc.join()
+                rx.close()
     fallback["wall_s"] = elapsed
     if fallback.get("objective") is not None and fallback.get("bound") is not None:
         fallback["certified_gap"] = abs(fallback["objective"] - fallback["bound"]) / max(1, abs(fallback["objective"]))

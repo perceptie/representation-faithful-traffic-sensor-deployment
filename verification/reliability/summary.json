@@ -1,0 +1,685 @@
+[
+  {
+    "arithmetic": 181,
+    "case": [
+      "Winterswijk",
+      20,
+      "Prox",
+      "p95",
+      "P_port"
+    ],
+    "certificate_sha256": "ce043831c76204660e18a83390f0b8522a6ddbd05da0bcbc4464251a7df6aea1",
+    "leaves": 1036,
+    "lower": 181,
+    "method": "branch arithmetic",
+    "paths": 2194,
+    "replay": {
+      "P_port": [],
+      "P_site": [
+        2,
+        14,
+        17,
+        18
+      ],
+      "Q_site": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "worst_escape": {
+        "port": "343/8000",
+        "site": "1/5"
+      }
+    },
+    "selected_sha256": "b317fcb594b6e81f256783bf5d1fbaf393fdf5f64caefcf91e128f96b602ac6e",
+    "upper": 181
+  },
+  {
+    "arithmetic": 185,
+    "case": [
+      "Winterswijk",
+      20,
+      "Prox",
+      "p95",
+      "P_site"
+    ],
+    "certificate_sha256": "f10f4197765a2b99345f07a8da3121426501790e39902ac5210d02e7216c07ae",
+    "leaves": 181,
+    "lower": 185,
+    "method": "branch arithmetic",
+    "paths": 1757,
+    "replay": {
+      "P_port": [],
+      "P_site": [],
+      "Q_site": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    "selected_sha256": "3a837d24c6541d6e93e3dfe4efa495a6caf7187462d3248738f58d53bde3d971",
+    "upper": 188
+  },
+  {
+    "arithmetic": 203,
+    "case": [
+      "Winterswijk",
+      20,
+      "Prox",
+      "p95",
+      "Q_site"
+    ],
+    "certificate_sha256": "bfdc5c4d12e49497f7c47c6d97f07c3cf224073902b267487339644960141355",
+    "leaves": 160,
+    "lower": 203,
+    "method": "branch arithmetic",
+    "paths": 1452,
+    "replay": {
+      "P_port": [],
+      "P_site": [],
+      "Q_site": []
+    },
+    "selected_sha256": "8341f5b403697bb3a80bf1838786d4fb34653f28134624f7b7d02c907f942d62",
+    "upper": 208
+  },
+  {
+    "arithmetic": 13,
+    "case": [
+      "Manhattan",
+      20,
+      "Esc",
+      "p95",
+      "Q_site"
+    ],
+    "certificate_sha256": "f31bf80ebdff1f6adbd9fdfc3773c2917b8dde4965e3549f7b660c08e556175d",
+    "leaves": 7,
+    "lower": 13,
+    "method": "branch arithmetic",
+    "paths": 405,
+    "replay": {
+      "P_port": [],
+      "P_site": [],
+      "Q_site": []
+    },
+    "selected_sha256": "1d86aad529c19689af299dccc2c2d3d1a4e4f6de22d8e4bb009f93726d54f06e",
+    "upper": 13
+  },
+  {
+    "arithmetic": 260,
+    "case": [
+      "Manhattan",
+      20,
+      "Prox",
+      "k2",
+      "P_port"
+    ],
+    "certificate_sha256": "26f1e132ed24d73cbadf59d9700d7bb7184fb0b528d0c6fdd903c53ad2c71206",
+    "leaves": 154,
+    "lower": 260,
+    "method": "branch arithmetic",
+    "paths": 1029,
+    "replay": {
+      "P_port": [],
+      "P_site": [
+        1,
+        4,
+        6,
+        7,
+        8,
+        9,
+        19,
+        20,
+        23
+      ],
+      "Q_site": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        23
+      ]
+    },
+    "selected_sha256": "adeb9b5e66a825cadfb8fe86c75a7b185723d08702e5df0acb5d314a2154533a",
+    "upper": 260
+  },
+  {
+    "arithmetic": 342,
+    "case": [
+      "Manhattan",
+      20,
+      "Prox",
+      "p95",
+      "P_port"
+    ],
+    "certificate_sha256": "f2c38d34faac4dd0b295593f1c40c769d67b88a3546d262a513e8eb77108ea0a",
+    "leaves": 536,
+    "lower": 342,
+    "method": "branch arithmetic",
+    "paths": 2369,
+    "replay": {
+      "P_port": [],
+      "P_site": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        12,
+        13,
+        19,
+        20,
+        23
+      ],
+      "Q_site": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "worst_escape": {
+        "port": "343/8000",
+        "site": "1/5"
+      }
+    },
+    "selected_sha256": "2ff4f3e3fe241c65525e4b0af5ad52c060345dcc239ec69a6140f11104712ee7",
+    "upper": 353
+  },
+  {
+    "arithmetic": 347,
+    "case": [
+      "Manhattan",
+      20,
+      "Prox",
+      "p95",
+      "P_site"
+    ],
+    "certificate_sha256": "3fc72d307ac4285d0b18f624428d4e517727fbd1346d88d955366a597be1cf11",
+    "leaves": 35,
+    "lower": 347,
+    "method": "branch arithmetic",
+    "paths": 1316,
+    "replay": {
+      "P_port": [],
+      "P_site": [],
+      "Q_site": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    "selected_sha256": "c55202f216af55c2495f3d8f3c9b113ec8e25a545e1ba973ab623349e11ca369",
+    "upper": 363
+  },
+  {
+    "arithmetic": 390,
+    "case": [
+      "Manhattan",
+      20,
+      "Prox",
+      "p95",
+      "Q_site"
+    ],
+    "certificate_sha256": "af33341c126074b129ebef802446f40cc95a3f425c5e504e2bf661abd879243e",
+    "leaves": 29,
+    "lower": 390,
+    "method": "branch arithmetic",
+    "paths": 1470,
+    "replay": {
+      "P_port": [],
+      "P_site": [],
+      "Q_site": []
+    },
+    "selected_sha256": "86d9483eb9fdaa2e2e48e32da168aa9b2799db9ba08fcbc8c8dcad9d2b2084c8",
+    "upper": 411
+  },
+  {
+    "arithmetic": 123,
+    "case": [
+      "Amsterdam",
+      20,
+      "Prox",
+      "p95",
+      "P_site"
+    ],
+    "certificate_sha256": "c02b7520c7cadf5aadcc8068bf02e5ab8ea9b53985984ff0fa27d9b5b569ebf8",
+    "leaves": 3,
+    "lower": 123,
+    "method": "branch arithmetic",
+    "paths": 107,
+    "replay": {
+      "P_port": [],
+      "P_site": [],
+      "Q_site": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        22,
+        23,
+        24
+      ]
+    },
+    "selected_sha256": "1eb521cb15ccd970143a720af892212bd101cbec1e01df98fdc742c835ef6403",
+    "upper": 123
+  },
+  {
+    "arithmetic": 185,
+    "case": [
+      "Amsterdam",
+      20,
+      "Prox",
+      "p95",
+      "Q_site"
+    ],
+    "certificate_sha256": "e1521c0837e4e44dc05e441910c2652bade450bb2c1f81335602fcd614d89aee",
+    "leaves": 13,
+    "lower": 185,
+    "method": "branch arithmetic",
+    "paths": 441,
+    "replay": {
+      "P_port": [],
+      "P_site": [],
+      "Q_site": []
+    },
+    "selected_sha256": "d692673e6b7ff5da906aa0311748f774f0d43e668a257f859331d8b6e45c4776",
+    "upper": 185
+  },
+  {
+    "arithmetic": 146,
+    "case": [
+      "Utrecht",
+      20,
+      "Prox",
+      "p95",
+      "P_port"
+    ],
+    "certificate_sha256": "89eedebc9df1e5dd7ea6012bb2a833b24ec09cad49e3d8a52c578679adf1a078",
+    "leaves": 262,
+    "lower": 146,
+    "method": "branch arithmetic",
+    "paths": 1509,
+    "replay": {
+      "P_port": [],
+      "P_site": [
+        0,
+        1,
+        4,
+        5,
+        16,
+        18,
+        20,
+        22
+      ],
+      "Q_site": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "worst_escape": {
+        "port": "1/25",
+        "site": "1/5"
+      }
+    },
+    "selected_sha256": "88bda5c523114f0b11c1848f38af81539c842a497468cbeda81ba9aa6fa627d6",
+    "upper": 146
+  },
+  {
+    "arithmetic": 150,
+    "case": [
+      "Utrecht",
+      20,
+      "Prox",
+      "p95",
+      "P_site"
+    ],
+    "certificate_sha256": "f53806793b6c85913c758a27c65158dda1c3ebbece58f5e58473b33d845cc055",
+    "leaves": 117,
+    "lower": 150,
+    "method": "branch arithmetic",
+    "paths": 1218,
+    "replay": {
+      "P_port": [],
+      "P_site": [],
+      "Q_site": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    "selected_sha256": "8565e1e2b2268a0ba45db18312a2a8f93e3f46f24c59b41e336a55c5c5a50776",
+    "upper": 150
+  },
+  {
+    "arithmetic": 205,
+    "case": [
+      "Utrecht",
+      20,
+      "Prox",
+      "p95",
+      "Q_site"
+    ],
+    "certificate_sha256": "98db5ec3a73ed7e5c07af027596ffc2885139ab898cee837acb98e01f7dd5a17",
+    "leaves": 463,
+    "lower": 205,
+    "method": "branch arithmetic",
+    "paths": 1269,
+    "replay": {
+      "P_port": [],
+      "P_site": [],
+      "Q_site": []
+    },
+    "selected_sha256": "83186b06c3ef9e53313ff1659f39eeef5fa6bfc0bca821c4a9a0b38895a5767f",
+    "upper": 205
+  },
+  {
+    "arithmetic": 175,
+    "case": [
+      "Rotterdam",
+      20,
+      "Prox",
+      "k2",
+      "P_site"
+    ],
+    "certificate_sha256": "f9d1a70be2d15d73d88f575ca2b6bbff5101addff2eaf31a2644883557683b01",
+    "leaves": 3,
+    "lower": 175,
+    "method": "branch arithmetic",
+    "paths": 315,
+    "replay": {
+      "P_port": [],
+      "P_site": [],
+      "Q_site": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    "selected_sha256": "feb2a95fd5164020ad5d7a87d052d9949fe31aa85e69ffd58af4ac526889b0ce",
+    "upper": 175
+  },
+  {
+    "arithmetic": 187,
+    "case": [
+      "Rotterdam",
+      20,
+      "Prox",
+      "p95",
+      "P_port"
+    ],
+    "certificate_sha256": "57e9a0045f09fab7ceb98a842fee5f3981e89be7e8f7c3863b6a056d4c164e82",
+    "leaves": 29,
+    "lower": 187,
+    "method": "branch arithmetic",
+    "paths": 1057,
+    "replay": {
+      "P_port": [],
+      "P_site": [
+        0,
+        10,
+        13,
+        14,
+        15,
+        16,
+        20
+      ],
+      "Q_site": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "worst_escape": {
+        "port": "343/8000",
+        "site": "1/5"
+      }
+    },
+    "selected_sha256": "915a56cfea20d5328d696ebd5a5f86053639a0758462fbd9dd6fec8841afa642",
+    "upper": 187
+  },
+  {
+    "arithmetic": 204,
+    "case": [
+      "Rotterdam",
+      20,
+      "Prox",
+      "p95",
+      "P_site"
+    ],
+    "certificate_sha256": "cd5a312731c56b6e7649a85b2e0ed538ef48beef1ba623b49a828a5e17fdf189",
+    "leaves": 282,
+    "lower": 204,
+    "method": "branch arithmetic",
+    "paths": 2413,
+    "replay": {
+      "P_port": [],
+      "P_site": [],
+      "Q_site": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24
+      ]
+    },
+    "selected_sha256": "86c47c3ae179623f0a8d75c2f829e83bc5affea03f4659c63635049bc72bbbd9",
+    "upper": 204
+  },
+  {
+    "arithmetic": 277,
+    "case": [
+      "Rotterdam",
+      20,
+      "Prox",
+      "p95",
+      "Q_site"
+    ],
+    "certificate_sha256": "bc5e500ab5e33662f6c3026035a2d35c613ae658832ef0b1412d0a67e185bba7",
+    "leaves": 33,
+    "lower": 277,
+    "method": "branch arithmetic",
+    "paths": 1848,
+    "replay": {
+      "P_port": [],
+      "P_site": [],
+      "Q_site": []
+    },
+    "selected_sha256": "84dce25a788a6e63ecef6877859207f6645127bcf08840808a1791511c4a3da1",
+    "upper": 280
+  }
+]

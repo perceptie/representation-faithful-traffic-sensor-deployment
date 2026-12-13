@@ -1,24 +1,24 @@
 \begin{table}[tbp]
-\tbl{Physical audit of spatial simplifications.}{%
+\tbl{Coverage on the original roads and the cost of restoring it.}{%
 \begin{minipage}{\linewidth}
 \footnotesize
 \setlength{\tabcolsep}{2.5pt}
 \renewcommand{\arraystretch}{1.09}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
 \toprule
- & Optimum & \multicolumn{2}{c}{Physical misses} & Costlier & \multicolumn{2}{c}{Median cost ratio} \\
+ &  & \multicolumn{2}{c}{Physical misses} & Costlier & \multicolumn{2}{c}{Median cost ratio} \\
 \cmidrule(lr){3-4}\cmidrule(l){6-7}
-Operator & certified & Plans & OD checks & with misses & Initial & Repaired \\
+Operation & Cases & Plans & OD checks & with misses & Initial & Repaired \\
 \midrule
-edge-drop & 39/40 & 0/40 & 0/1000 & 0/40 & 1.22 & 1.22 \\
-cluster-absorb & 40/40 & 35/40 & 516/1000 & 21/40 & 1.06 & 1.30 \\
-snap-nearest & 10/10 & 10/10 & 195/250 & 0/10 & 0.74 & 1.27 \\
-snap-both & 10/10 & 10/10 & 219/250 & 0/10 & 0.63 & 1.33 \\
+Edge drop & 40 & 0/40 & 0/1000 & 0/40 & 1.22 & 1.22 \\
+Absorption & 40 & 35/40 & 516/1000 & 21/40 & 1.06 & 1.30 \\
+Nearest endpoint & 10 & 10/10 & 195/250 & 0/10 & 0.74 & 1.27 \\
+Both endpoints & 10 & 10/10 & 219/250 & 0/10 & 0.63 & 1.33 \\
 \bottomrule
 \end{tabular*}
 \end{minipage}}
 \label{tab:spatial}
 \begin{tabnote}
-\noindent Costs are relative to $z_P$. All 100 repairs are certified. For Rotterdam Prox edge-drop at $R=50$\,m, the plan costs 179 and the lower bound is 174.
+\noindent All 100 initial costs and minimum additions are certified, including the follow-up for Rotterdam Prox at $R=50$\,m. Costs are relative to $z_P$. Costlier means the initial cost exceeds $z_P$.
 \end{tabnote}
 \end{table}

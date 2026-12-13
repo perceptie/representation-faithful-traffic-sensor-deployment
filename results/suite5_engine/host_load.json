@@ -1506,23 +1506,18 @@
       "sampled_external_cpu_equivalents": 0.20952816011822797,
       "largest_external_consumers": [
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.07420789004186755
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.02619102001477815
         },
         {
-          "name": "dbus-daemon",
           "cpu_equivalents": 0.021825850012315122
         },
         {
-          "name": "avahi-daemon",
           "cpu_equivalents": 0.013095510007389462
         },
         {
-          "name": "cupsd",
           "cpu_equivalents": 0.013095510007389352
         }
       ]
@@ -1541,23 +1536,18 @@
       "sampled_external_cpu_equivalents": 0.3437997095351843,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14956258550400442
         },
         {
-          "name": "cups-browsed",
           "cpu_equivalents": 0.093233819534966
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04661690976748477
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0077694849612456205
         },
         {
-          "name": "cupsd",
           "cpu_equivalents": 0.005827113720935375
         }
       ]
@@ -1576,23 +1566,18 @@
       "sampled_external_cpu_equivalents": 0.19567030315836126,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1433624003338614
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.007749318936961464
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005811989202722474
         },
         {
-          "name": "cups-browsed",
           "cpu_equivalents": 0.005811989202722259
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00581198920272213
         }
       ]
@@ -1611,23 +1596,18 @@
       "sampled_external_cpu_equivalents": 0.2138145405959548,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13217626145930447
         },
         {
-          "name": "cups-browsed",
           "cpu_equivalents": 0.03110029681396151
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.009718842754365173
         },
         {
-          "name": "avahi-daemon",
           "cpu_equivalents": 0.009718842754362928
         },
         {
-          "name": "cupsd",
           "cpu_equivalents": 0.005831305652617783
         }
       ]
@@ -1646,23 +1626,18 @@
       "sampled_external_cpu_equivalents": 0.38686649045920274,
       "largest_external_consumers": [
         {
-          "name": "cups-browsed",
           "cpu_equivalents": 0.15826356427874727
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.14458646613124745
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.042985165606567566
         },
         {
-          "name": "dbus-daemon",
           "cpu_equivalents": 0.0058616134918060255
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005861613491805678
         }
       ]
@@ -1681,23 +1656,18 @@
       "sampled_external_cpu_equivalents": 0.17871472860573515,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14140066439134483
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.009819490582734451
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007855592466186443
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00392779623309392
         },
         {
-          "name": "avahi-daemon",
           "cpu_equivalents": 0.00392779623309392
         }
       ]
@@ -1716,23 +1686,18 @@
       "sampled_external_cpu_equivalents": 0.17794635613389334,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1427481757997179
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.01564363570408073
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007821817852037586
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005866363389029232
         },
         {
-          "name": "systemd",
           "cpu_equivalents": 0.0019554544630100913
         }
       ]
@@ -1751,23 +1716,18 @@
       "sampled_external_cpu_equivalents": 0.28269849526567786,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14037442523535124
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.048741119873399394
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.03704325110378309
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.007798579179743736
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005848934384808149
         }
       ]
@@ -1786,23 +1746,18 @@
       "sampled_external_cpu_equivalents": 0.18247124311497628,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1533534915540737
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.011647100624361006
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005823550312180503
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003882366874786772
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019411834373944206
         }
       ]
@@ -1821,23 +1776,18 @@
       "sampled_external_cpu_equivalents": 0.17399693084121792,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14271658372371504
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005865065084532658
         },
         {
-          "name": "avahi-daemon",
           "cpu_equivalents": 0.003910043389688381
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003910043389688206
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.003910043389688206
         }
       ]
@@ -1856,23 +1806,18 @@
       "sampled_external_cpu_equivalents": 0.27752335780826837,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15331709976820337
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04269590120126805
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.03493301007377079
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.009703613909380545
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005822168345628465
         }
       ]
@@ -1891,23 +1836,18 @@
       "sampled_external_cpu_equivalents": 0.16926831848428786,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14008412564216027
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.009728064280707726
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0038912257122853022
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003891225712283574
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019456128561426511
         }
       ]
@@ -1926,23 +1866,18 @@
       "sampled_external_cpu_equivalents": 0.05446272907271006,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.02723136453634242
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005835292400650332
         },
         {
-          "name": "systemd",
           "cpu_equivalents": 0.0038901949337666578
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038901949337666578
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.0038901949337666578
         }
       ]
@@ -1961,23 +1896,18 @@
       "sampled_external_cpu_equivalents": 0.20089530341685832,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.12092727001794368
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.044860116296957644
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007801759355990465
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0058513195169938885
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0039008796779959254
         }
       ]
@@ -1996,23 +1926,18 @@
       "sampled_external_cpu_equivalents": 0.18425590165270628,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14897285665537177
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.009800845832595526
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007840676666073078
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.003920338333037932
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003920338333037236
         }
       ]
@@ -2031,23 +1956,18 @@
       "sampled_external_cpu_equivalents": 0.16939014580107276,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14602598775954104
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.00778805268051284
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003894026340254691
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.00194701317012821
         },
         {
-          "name": "kworker/79:1-events",
           "cpu_equivalents": 0.0019470131701272155
         }
       ]
@@ -2066,23 +1986,18 @@
       "sampled_external_cpu_equivalents": 0.23361511663474951,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14919957028774955
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04515250153444113
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.017668370165655728
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007852608962509318
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005889456721883034
         }
       ]
@@ -2101,23 +2016,18 @@
       "sampled_external_cpu_equivalents": 0.19651547458242247,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15524722492011372
         },
         {
-          "name": "udisksd",
           "cpu_equivalents": 0.00982577372912154
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.007860618983295696
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005895464237473168
         },
         {
-          "name": "gvfs-udisks2-volume-monitor",
           "cpu_equivalents": 0.003930309491648633
         }
       ]
@@ -2136,23 +2046,18 @@
       "sampled_external_cpu_equivalents": 0.1641868883071911,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1368224069226532
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007818423252723517
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039092116263628
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.0039092116263624525
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.001954605813182268
         }
       ]
@@ -2171,23 +2076,18 @@
       "sampled_external_cpu_equivalents": 0.22892276788368673,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14744178270476443
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04850058641602701
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0077600938265627774
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0058200703699231165
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0019400234566413835
         }
       ]
@@ -2206,23 +2106,18 @@
       "sampled_external_cpu_equivalents": 0.17020008039476237,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13694259342106335
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.011737936578951782
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005868968289481451
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003912645526317029
         },
         {
-          "name": "kworker/67:0-events",
           "cpu_equivalents": 0.0019563227631585567
         }
       ]
@@ -2241,23 +2136,18 @@
       "sampled_external_cpu_equivalents": 0.18829744713814217,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13976717725719204
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.01747089715714349
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0077648431809508225
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038824215904761012
         },
         {
-          "name": "migration/101",
           "cpu_equivalents": 0.0019412107952380935
         }
       ]
@@ -2276,23 +2166,18 @@
       "sampled_external_cpu_equivalents": 0.2006184140912261,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1480291210770122
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.03700728026926412
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005843254779357784
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003895503186234832
         },
         {
-          "name": "migration/92",
           "cpu_equivalents": 0.0019477515931191893
         }
       ]
@@ -2311,23 +2196,18 @@
       "sampled_external_cpu_equivalents": 0.1867453543999254,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1556211286666129
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.007781056433327328
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005835792324996879
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003890528216664355
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019452641083332143
         }
       ]
@@ -2346,23 +2226,18 @@
       "sampled_external_cpu_equivalents": 0.21631565083400717,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15142095558380553
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04522963608346785
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0039330118333477035
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003933011833345607
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.001966505916676646
         }
       ]
@@ -2381,23 +2256,18 @@
       "sampled_external_cpu_equivalents": 0.18231828926194427,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15487252528702783
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005881235137482564
         },
         {
-          "name": "kworker/u449:2-events_power_efficient",
           "cpu_equivalents": 0.003920823424988228
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003920823424988143
         },
         {
-          "name": "ollama",
           "cpu_equivalents": 0.003920823424988143
         }
       ]
@@ -2416,23 +2286,18 @@
       "sampled_external_cpu_equivalents": 0.1730928418884427,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1439198910083613
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.009724316960026728
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.00583459017601659
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003889726784011175
         },
         {
-          "name": "kworker/u449:4-flush-8:0",
           "cpu_equivalents": 0.001944863392005458
         }
       ]
@@ -2451,23 +2316,18 @@
       "sampled_external_cpu_equivalents": 0.22101847018187085,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14669367489946478
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.039118313306532836
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.01760324098793644
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005867746995978813
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005867746995978466
         }
       ]
@@ -2486,23 +2346,18 @@
       "sampled_external_cpu_equivalents": 0.18056202364542898,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14755606233391017
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.0038830542719444964
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038830542719438064
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.003883054271943117
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0038830542719403578
         }
       ]
@@ -2521,23 +2376,18 @@
       "sampled_external_cpu_equivalents": 0.17246425599592524,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1450267607238398
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.009799105454315834
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003919642181728561
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0019598210908635845
         },
         {
-          "name": "kworker/u449:3-flush-8:0",
           "cpu_equivalents": 0.0019598210908632796
         }
       ]
@@ -2556,23 +2406,18 @@
       "sampled_external_cpu_equivalents": 0.2221333701411193,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1493994347851963
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.0432472048062228
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058973461099404885
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.0058973461099404885
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003931564073293776
         }
       ]
@@ -2591,23 +2436,18 @@
       "sampled_external_cpu_equivalents": 0.07078488799611005,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.05308866599705953
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003932493777566769
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003932493777563277
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.001966246888787227
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.001966246888783734
         }
       ]
@@ -2626,23 +2466,18 @@
       "sampled_external_cpu_equivalents": 0.19055469238645018,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.09625958687564835
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.03732514593135539
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.009822406824043244
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005893444094430413
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.005893444094424829
         }
       ]
@@ -2661,23 +2496,18 @@
       "sampled_external_cpu_equivalents": 0.2745672279883627,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15101197539359731
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04314627868389132
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.03530150074136259
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.009805972428156041
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.00588358345688819
         }
       ]
@@ -2696,23 +2526,18 @@
       "sampled_external_cpu_equivalents": 0.1895406402078731,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1485060686164825
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005862081655917875
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003908054437274996
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.003908054437274649
         },
         {
-          "name": "avahi-daemon",
           "cpu_equivalents": 0.003908054437274649
         }
       ]
@@ -2731,23 +2556,18 @@
       "sampled_external_cpu_equivalents": 0.18009204505212484,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14877168939089822
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.009787611144134673
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003915044457654008
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003915044457650531
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0019575222288273518
         }
       ]
@@ -2766,23 +2586,18 @@
       "sampled_external_cpu_equivalents": 0.2142808378942147,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1454750642584441
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.043249343428193025
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007863516986949266
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003931758493472538
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019658792467373166
         }
       ]
@@ -2801,23 +2616,18 @@
       "sampled_external_cpu_equivalents": 0.17860212331526082,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1494822119051658
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007765309709357901
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038826548546796406
         },
         {
-          "name": "systemd-journald",
           "cpu_equivalents": 0.001941327427340165
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.001941327427340165
         }
       ]
@@ -2836,23 +2646,18 @@
       "sampled_external_cpu_equivalents": 0.1707979567249046,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13586201103116602
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.009704429359370971
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0077635434874956735
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005822657615623134
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0019408858718780555
         }
       ]
@@ -2871,23 +2676,18 @@
       "sampled_external_cpu_equivalents": 0.23302761403667138,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1495260523401947
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.042721729240061936
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.015535174269108415
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005825690350917036
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00582569035091669
         }
       ]
@@ -2906,23 +2706,18 @@
       "sampled_external_cpu_equivalents": 0.24807657432050922,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15040863167463725
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.035160459352514765
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.009766794264587205
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007813435411668098
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0058600765587521145
         }
       ]
@@ -2941,23 +2736,18 @@
       "sampled_external_cpu_equivalents": 0.1804923707508789,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14555836350877074
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.011644669080702101
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007763112720471746
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0038815563602331146
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0019407781801172468
         }
       ]
@@ -2976,23 +2766,18 @@
       "sampled_external_cpu_equivalents": 0.213765555574901,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14769256566992403
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.0388664646499899
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.005829969697498346
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005829969697493513
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038866464649991274
         }
       ]
@@ -3011,23 +2796,18 @@
       "sampled_external_cpu_equivalents": 0.17892405582943513,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14746488117810577
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.01179719049424891
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0039323968314181655
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00393239683141607
         },
         {
-          "name": "kworker/51:1-mm_percpu_wq",
           "cpu_equivalents": 0.001966198415708079
         }
       ]
@@ -3046,23 +2826,18 @@
       "sampled_external_cpu_equivalents": 0.16107433338695723,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1377864779575175
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005821963857359816
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003881309238239648
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.001940654619120858
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0019406546191201685
         }
       ]
@@ -3081,23 +2856,18 @@
       "sampled_external_cpu_equivalents": 0.21433853248316828,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1455142330619822
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.041294579652707455
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.01573126843913064
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003932817109784058
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003932817109782312
         }
       ]
@@ -3116,23 +2886,18 @@
       "sampled_external_cpu_equivalents": 0.19746656500957044,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15640916040363032
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.013685801535313208
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0039102290100918695
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003910229010089785
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003910229010086312
         }
       ]
@@ -3151,23 +2916,18 @@
       "sampled_external_cpu_equivalents": 0.15483192550770464,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13915274317781018
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005879693373710211
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003919795582473242
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019598977912376656
         },
         {
-          "name": "migration/98",
           "cpu_equivalents": 0.0019598977912366647
         }
       ]
@@ -3186,23 +2946,18 @@
       "sampled_external_cpu_equivalents": 0.20487224475978247,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13658149650650767
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.044876777423582016
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003902328471617515
         },
         {
-          "name": "kworker/u449:2-events_unbound",
           "cpu_equivalents": 0.003902328471615517
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0039023284716154356
         }
       ]
@@ -3221,23 +2976,18 @@
       "sampled_external_cpu_equivalents": 0.18769974005513582,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15055083316922388
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.013686439379022121
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005865616876723369
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003910411251148682
         },
         {
-          "name": "ollama",
           "cpu_equivalents": 0.0019552056255744276
         }
       ]
@@ -3256,23 +3006,18 @@
       "sampled_external_cpu_equivalents": 0.15362077562453683,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13223054104390908
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058337003401701835
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003889133560113571
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0019445667800604125
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0019445667800569583
         }
       ]
@@ -3291,23 +3036,18 @@
       "sampled_external_cpu_equivalents": 0.12742936657253773,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.05097174662898696
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04705084304218638
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.015683614347391746
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003920903586850722
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.0039209035868493294
         }
       ]
@@ -3326,23 +3066,18 @@
       "sampled_external_cpu_equivalents": 0.13961278239468955,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.10028523805817063
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.011798263300956648
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007865508867302569
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003932754433651983
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019663772168270395
         }
       ]
@@ -3361,23 +3096,18 @@
       "sampled_external_cpu_equivalents": 0.172811790676992,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13942769475075473
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007855081394406752
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.00589131104580646
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003927540697204074
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0019637703486058743
         }
       ]
@@ -3396,23 +3126,18 @@
       "sampled_external_cpu_equivalents": 0.2829903101531421,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.141495155076555
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.041269420230669325
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.033408578281971205
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.009826052435874047
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005895631461524987
         }
       ]
@@ -3431,23 +3156,18 @@
       "sampled_external_cpu_equivalents": 0.18863385429781132,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15130007063470022
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.015719487858150707
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005894807946806864
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.003929871964539771
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019649359822698853
         }
       ]
@@ -3466,23 +3186,18 @@
       "sampled_external_cpu_equivalents": 0.1807486322923963,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15324340563920072
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007858636186626682
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.005893977139971407
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003929318093314038
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.001964659046657368
         }
       ]
@@ -3501,23 +3216,18 @@
       "sampled_external_cpu_equivalents": 0.20143144518621478,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13689515692268264
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.0410685470767959
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005866935296684334
         },
         {
-          "name": "rtkit-daemon",
           "cpu_equivalents": 0.003911290197789411
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003911290197789324
         }
       ]
@@ -3536,23 +3246,18 @@
       "sampled_external_cpu_equivalents": 0.3064221362627173,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14338984581524927
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.06678431174956716
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.017678200169003563
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.013749711242556466
         },
         {
-          "name": "dbus-daemon",
           "cpu_equivalents": 0.007856977852890357
         }
       ]
@@ -3571,23 +3276,18 @@
       "sampled_external_cpu_equivalents": 0.1822918528532749,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15092981365271152
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005880382350106006
         },
         {
-          "name": "snapd",
           "cpu_equivalents": 0.005880382350105657
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003920254900070787
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019601274500362638
         }
       ]
@@ -3606,23 +3306,18 @@
       "sampled_external_cpu_equivalents": 0.261922715254848,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14268924040003036
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.0410475897041133
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.03127435406028473
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.009773235643836897
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.00781858851507049
         }
       ]
@@ -3641,23 +3336,18 @@
       "sampled_external_cpu_equivalents": 0.17360733620809327,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1384957401210497
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.015605153816465168
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007802576908231198
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003901288454116292
         },
         {
-          "name": "kworker/44:1H-kblockd",
           "cpu_equivalents": 0.0019506442270581892
         }
       ]
@@ -3676,23 +3366,18 @@
       "sampled_external_cpu_equivalents": 0.22678173309061594,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14271609065188473
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.03519026892784052
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007820059761746044
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.007820059761741877
         },
         {
-          "name": "systemd",
           "cpu_equivalents": 0.0039100298808709385
         }
       ]
@@ -3711,23 +3396,18 @@
       "sampled_external_cpu_equivalents": 0.21171516299824625,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1470244187487799
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.043127162832980785
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005880976749951419
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0039206511666340475
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039206511666340475
         }
       ]
@@ -3746,23 +3426,18 @@
       "sampled_external_cpu_equivalents": 0.2083606940244668,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15725335398071735
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.017691002322837403
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007862667699036985
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.003931333849519191
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019656669247606427
         }
       ]
@@ -3781,23 +3456,18 @@
       "sampled_external_cpu_equivalents": 0.1680087817674875,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.144565695939473
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003907180971337859
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003907180971335776
         },
         {
-          "name": "migration/82",
           "cpu_equivalents": 0.0019535904856679315
         },
         {
-          "name": "kworker/u449:3-flush-8:0",
           "cpu_equivalents": 0.0019535904856679315
         }
       ]
@@ -3816,23 +3486,18 @@
       "sampled_external_cpu_equivalents": 0.2868847928485219,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15719714676633212
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.0432292153607257
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.03340439368784111
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.011789786007472675
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007859857338313255
         }
       ]
@@ -3851,23 +3516,18 @@
       "sampled_external_cpu_equivalents": 0.1846877219294476,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14342769894518856
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.013753340994753786
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005894288997751223
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005894288997750874
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019647629992513385
         }
       ]
@@ -3886,23 +3546,18 @@
       "sampled_external_cpu_equivalents": 0.22984981306559746,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14144603880961876
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0373260380191913
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.011787169900797144
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.007858113267198095
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007858113267196699
         }
       ]
@@ -3921,23 +3576,18 @@
       "sampled_external_cpu_equivalents": 0.2240766931210557,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.153315632135444
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.041277285574936685
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007862340109516537
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003931170054756174
         },
         {
-          "name": "migration/44",
           "cpu_equivalents": 0.0019655850273781307
         }
       ]
@@ -3956,23 +3606,18 @@
       "sampled_external_cpu_equivalents": 0.07389311591180364,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.02722377954649551
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.017501001136989797
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005833667045664187
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.005833667045664187
         },
         {
-          "name": "kworker/u449:1-events_power_efficient",
           "cpu_equivalents": 0.003889111363775978
         }
       ]
@@ -3991,23 +3636,18 @@
       "sampled_external_cpu_equivalents": 0.1826705830058986,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.11392358940152092
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.03928399634535474
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007856799269069832
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.003928399634543289
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003928399634535613
         }
       ]
@@ -4026,23 +3666,18 @@
       "sampled_external_cpu_equivalents": 0.16546701858277604,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14210696890050414
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007786683227423142
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038933416137126083
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019466708068571687
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.001946670806856477
         }
       ]
@@ -4061,23 +3696,18 @@
       "sampled_external_cpu_equivalents": 0.19023142197938306,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1455852719229971
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.019411369589734606
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005823410876920105
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038822739179465073
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0019411369589735984
         }
       ]
@@ -4096,23 +3726,18 @@
       "sampled_external_cpu_equivalents": 0.2209835837256819,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14080369936501597
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04302335258377218
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.015644855485008567
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005866820806877866
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005866820806877519
         }
       ]
@@ -4131,23 +3756,18 @@
       "sampled_external_cpu_equivalents": 0.16502508590208492,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13978595511707095
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007765886395388538
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038829431976949587
         },
         {
-          "name": "xdg-desktop-portal-gtk",
           "cpu_equivalents": 0.0019414715988475225
         },
         {
-          "name": "xdg-desktop-portal",
           "cpu_equivalents": 0.0019414715988475225
         }
       ]
@@ -4166,23 +3786,18 @@
       "sampled_external_cpu_equivalents": 0.18532957354114807,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13655863313557132
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.021459213778449615
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058525128486746295
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0058525128486683915
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019508376162239523
         }
       ]
@@ -4201,23 +3816,18 @@
       "sampled_external_cpu_equivalents": 0.2214255386643009,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14304481701322094
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04506891494937342
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007838072165106241
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.005878554123831073
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.005878554123831073
         }
       ]
@@ -4236,23 +3846,18 @@
       "sampled_external_cpu_equivalents": 0.17689136294610017,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1474094691217499
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00589637876487022
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.00589637876487022
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.001965459588290306
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.001965459588290306
         }
       ]
@@ -4271,23 +3876,18 @@
       "sampled_external_cpu_equivalents": 0.18229198384510845,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13524889123992104
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.02156141744404635
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005880386575648498
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039202577170987666
         },
         {
-          "name": "systemd",
           "cpu_equivalents": 0.0019601288585497315
         }
       ]
@@ -4306,23 +3906,18 @@
       "sampled_external_cpu_equivalents": 0.2286700579042537,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14658337045144576
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.03908889878704998
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.015635559514823323
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007817779757408884
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.003908889878705137
         }
       ]
@@ -4341,23 +3936,18 @@
       "sampled_external_cpu_equivalents": 0.17257406765090846,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14708017129338852
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005883206851735763
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005883206851735763
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.001961068950579517
         },
         {
-          "name": "kworker/u449:3-flush-8:0",
           "cpu_equivalents": 0.001961068950578515
         }
       ]
@@ -4376,23 +3966,18 @@
       "sampled_external_cpu_equivalents": 0.267297294370528,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1463306356043045
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.037070427686423366
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.023412901696689605
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.009755375706953772
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007804300565561354
         }
       ]
@@ -4411,23 +3996,18 @@
       "sampled_external_cpu_equivalents": 0.21210824667126477,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14336946302779408
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04320723543303811
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005891895740868326
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005891895740868326
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.00196396524695983
         }
       ]
@@ -4446,23 +4026,18 @@
       "sampled_external_cpu_equivalents": 0.16817464454215034,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1427528959485728
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007822076490331004
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.0039110382451668915
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003911038245166197
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.0019555191225834457
         }
       ]
@@ -4481,23 +4056,18 @@
       "sampled_external_cpu_equivalents": 0.19804232429063148,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14510031680698227
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.023529781103842795
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007843260367951313
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005882445275960699
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019608150919878282
         }
       ]
@@ -4516,23 +4086,18 @@
       "sampled_external_cpu_equivalents": 0.2153552183138078,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13774973423676926
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04462315334429575
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005820411305778905
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005820411305778216
         },
         {
-          "name": "NetworkManager",
           "cpu_equivalents": 0.0019401371019263593
         }
       ]
@@ -4551,23 +4116,18 @@
       "sampled_external_cpu_equivalents": 0.1681677966228848,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14470252267550016
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005866318486846554
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039108789912308045
         },
         {
-          "name": "kworker/u450:3-events_unbound",
           "cpu_equivalents": 0.0019554394956154456
         },
         {
-          "name": "kworker/78:1-events",
           "cpu_equivalents": 0.0019554394956154456
         }
       ]
@@ -4586,23 +4146,18 @@
       "sampled_external_cpu_equivalents": 0.2111608409859203,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1388187010185225
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.023462315665099303
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.017596736748832116
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007820771888365509
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0058655789162755205
         }
       ]
@@ -4621,23 +4176,18 @@
       "sampled_external_cpu_equivalents": 0.15523152677157517,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.07179458113189444
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04268866986216189
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007761576338574388
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.005821182253926655
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.0038807881692885728
         }
       ]
@@ -4656,23 +4206,18 @@
       "sampled_external_cpu_equivalents": 0.18084032446772572,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.09238581793458069
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.03734745831399488
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.007862622802946218
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0058969671022100125
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058969671022100125
         }
       ]
@@ -4691,23 +4236,18 @@
       "sampled_external_cpu_equivalents": 0.16145161597652932,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.11282161116431857
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.01945200192488385
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0077808007699524335
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.003890400384978981
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.003890400384976908
         }
       ]
@@ -4726,23 +4266,18 @@
       "sampled_external_cpu_equivalents": 0.2296902925141043,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1452742021029477
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.043189627652219245
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007852659573133816
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005889494679847572
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.005889494679847572
         }
       ]
@@ -4761,23 +4296,18 @@
       "sampled_external_cpu_equivalents": 0.16813062527939954,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15053555984318412
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007820029082761441
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003910014541381414
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.0019550072706910546
         },
         {
-          "name": "kworker/68:2-events",
           "cpu_equivalents": 0.001955007270690751
         }
       ]
@@ -4796,23 +4326,18 @@
       "sampled_external_cpu_equivalents": 0.19414463368707985,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1417255825915687
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0252388023793217
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005824339010612488
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005824339010612488
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0038828926737421187
         }
       ]
@@ -4831,23 +4356,18 @@
       "sampled_external_cpu_equivalents": 0.23867687038485613,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15846579099322017
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04695282696095907
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007825471160157992
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.005869103370119884
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039127355800796905
         }
       ]
@@ -4866,23 +4386,18 @@
       "sampled_external_cpu_equivalents": 0.2320586415400297,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.18915704394438626
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.017550653561854555
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058502178539515184
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005850217853950826
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0019500726179847634
         }
       ]
@@ -4901,23 +4416,18 @@
       "sampled_external_cpu_equivalents": 0.20338532173171492,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15253899129879558
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.019556280935736896
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.009778140467871227
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005866884280721625
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.001955628093574801
         }
       ]
@@ -4936,23 +4446,18 @@
       "sampled_external_cpu_equivalents": 0.2810034751293259,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14541438573123858
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.041266244599424864
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0373361260661394
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.01179035559983408
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005895177799911455
         }
       ]
@@ -4971,23 +4476,18 @@
       "sampled_external_cpu_equivalents": 0.17634400000607994,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14891271111624432
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005878133333540064
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003918755555689431
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0019593777778485442
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.001959377777845064
         }
       ]
@@ -5006,23 +4506,18 @@
       "sampled_external_cpu_equivalents": 0.18966659174837247,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14469410092143353
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.021508582569408515
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.0058659770643836985
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003910651376256031
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003910651376252557
         }
       ]
@@ -5041,23 +4536,18 @@
       "sampled_external_cpu_equivalents": 0.277132570731561,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1533073795536498
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.03734410527587902
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.03734410527586785
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.009827396125230882
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005896437675144674
         }
       ]
@@ -5076,23 +4566,18 @@
       "sampled_external_cpu_equivalents": 0.2130043287492621,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14265427521740334
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.021495849690290232
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007816672614644934
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.003908336307326633
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.003908336307326633
         }
       ]
@@ -5111,23 +4596,18 @@
       "sampled_external_cpu_equivalents": 0.19252104767641653,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14144403502758102
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.023574005837922726
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.003929000972988982
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003929000972988982
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003929000972986888
         }
       ]
@@ -5146,23 +4626,18 @@
       "sampled_external_cpu_equivalents": 0.22595703887184843,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15325781766958196
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.041261720141831146
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007859375265107769
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003929687632554583
         },
         {
-          "name": "systemd-journald",
           "cpu_equivalents": 0.0019648438162776405
         }
       ]
@@ -5181,23 +4656,18 @@
       "sampled_external_cpu_equivalents": 0.16694414852952258,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14533961166099726
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005892146418687419
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039280976124587445
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0039280976124587445
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.001964048806232861
         }
       ]
@@ -5216,23 +4686,18 @@
       "sampled_external_cpu_equivalents": 0.19942747753649004,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14663785112977662
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.02346205618076237
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.00782068539358653
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00391034269679396
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0019551713483973274
         }
       ]
@@ -5251,23 +4716,18 @@
       "sampled_external_cpu_equivalents": 0.22094580872609396,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15251126620029715
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.03910545287188161
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007821090574380766
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005865817930782102
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0019552726435944972
         }
       ]
@@ -5286,23 +4746,18 @@
       "sampled_external_cpu_equivalents": 0.11751610889523055,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.0744268689669848
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.019586018149205357
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005875805444760494
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003917203629840097
         },
         {
-          "name": "kworker/81:1-events",
           "cpu_equivalents": 0.001958601814920092
         }
       ]
@@ -5321,23 +4776,18 @@
       "sampled_external_cpu_equivalents": 0.24956948575913307,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.07663944838270982
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.07270922026053861
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.021616254672056096
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.01965114061095723
         },
         {
-          "name": "dbus-daemon",
           "cpu_equivalents": 0.007860456244382892
         }
       ]
@@ -5356,23 +4806,18 @@
       "sampled_external_cpu_equivalents": 0.19834656496724748,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13157643418619813
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.041240374894173
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0058914821277391005
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.003927654751828392
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003927654751828392
         }
       ]
@@ -5391,23 +4836,18 @@
       "sampled_external_cpu_equivalents": 0.2061021347615644,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.16095595286140274
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.013740142317440357
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007851509895679407
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.005888632421760252
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003925754947840401
         }
       ]
@@ -5426,23 +4866,18 @@
       "sampled_external_cpu_equivalents": 0.19069914424012824,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1517809515380702
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.011675457810618232
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005837728905309116
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003891819270207921
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0038918192702023903
         }
       ]
@@ -5461,23 +4896,18 @@
       "sampled_external_cpu_equivalents": 0.21815834412961552,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13364655316047352
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04716937170370968
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007861561950616418
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0039307809753089075
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039307809753089075
         }
       ]
@@ -5496,23 +4926,18 @@
       "sampled_external_cpu_equivalents": 0.19597001616375076,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14746258642025808
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.02328356627687705
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005820891569219263
         },
         {
-          "name": "avahi-daemon",
           "cpu_equivalents": 0.0038805943794794507
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038805943794792785
         }
       ]
@@ -5531,23 +4956,18 @@
       "sampled_external_cpu_equivalents": 0.2503653795675385,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15256640317397885
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04498752914103706
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.025427733862327957
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005867938583613288
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00391195905574196
         }
       ]
@@ -5566,23 +4986,18 @@
       "sampled_external_cpu_equivalents": 0.15918501404545815,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13756729608865909
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005895741260944288
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005895741260944288
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0019652470869851533
         },
         {
-          "name": "kworker/2:1-events",
           "cpu_equivalents": 0.001965247086981357
         }
       ]
@@ -5601,23 +5016,18 @@
       "sampled_external_cpu_equivalents": 0.20220196497222204,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14970722406597162
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.02333099595833191
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005832748989583668
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005832748989583668
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0038884993263895726
         }
       ]
@@ -5636,23 +5046,18 @@
       "sampled_external_cpu_equivalents": 0.22009399538536123,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14148899703346468
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.047162999011139996
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058953748763924995
         },
         {
-          "name": "snapd",
           "cpu_equivalents": 0.0039302499175951165
         },
         {
-          "name": "kworker/u449:2-ext4-rsv-conversion",
           "cpu_equivalents": 0.003930249917594849
         }
       ]
@@ -5671,23 +5076,18 @@
       "sampled_external_cpu_equivalents": 0.18574657378975623,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14859725903179857
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007820908370095539
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005865681277573044
         },
         {
-          "name": "ollama",
           "cpu_equivalents": 0.003910454185048551
         },
         {
-          "name": "systemd-journald",
           "cpu_equivalents": 0.003910454185048464
         }
       ]
@@ -5706,23 +5106,18 @@
       "sampled_external_cpu_equivalents": 0.19203179186171404,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13771976992103044
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.023276580831723143
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005819145207930786
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.003879430138620294
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003879430138620294
         }
       ]
@@ -5741,23 +5136,18 @@
       "sampled_external_cpu_equivalents": 0.22008297656416784,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13951688692907668
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04519561125870507
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.01375518603526462
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007860106305861508
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0058950797293968295
         }
       ]
@@ -5776,23 +5166,18 @@
       "sampled_external_cpu_equivalents": 0.2289954039918413,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.139726009215345
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.03493150230384177
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.011643834101281737
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007762556067525296
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038812780337612687
         }
       ]
@@ -5811,23 +5196,18 @@
       "sampled_external_cpu_equivalents": 0.19154831169302036,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14463852107431432
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0234548953093533
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005863723827338325
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.003909149218227864
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003909149218222309
         }
       ]
@@ -5846,23 +5226,18 @@
       "sampled_external_cpu_equivalents": 0.219895304638644,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14400223489611438
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04475745138661938
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.0077839045889765025
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058379284417327225
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038919522944882512
         }
       ]
@@ -5881,23 +5256,18 @@
       "sampled_external_cpu_equivalents": 0.17355290548039937,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14040235050098918
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005850097937543063
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003900065291695145
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0019500326458486116
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019500326458486116
         }
       ]
@@ -5916,23 +5286,18 @@
       "sampled_external_cpu_equivalents": 0.1812539545581006,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13642770773191484
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.021438639786438063
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00584690175993715
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003897934506626613
         },
         {
-          "name": "avahi-daemon",
           "cpu_equivalents": 0.0038979345066245358
         }
       ]
@@ -5951,23 +5316,18 @@
       "sampled_external_cpu_equivalents": 0.21647330638739873,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1462657475590512
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04095440931654143
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0078008398698145125
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003900419934907949
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.003900419934907949
         }
       ]
@@ -5986,23 +5346,18 @@
       "sampled_external_cpu_equivalents": 0.1035765608305557,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.06058251671220191
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.017588472593874388
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005862824197956277
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003908549465306037
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019542747326530183
         }
       ]
@@ -6021,23 +5376,18 @@
       "sampled_external_cpu_equivalents": 0.1511749109897495,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.10012883714907245
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.021596415855670147
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005889931597001964
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003926621064667743
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0019633105323342203
         }
       ]
@@ -6056,23 +5406,18 @@
       "sampled_external_cpu_equivalents": 0.21306980859411154,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1466076664638477
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.044959684382239073
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003909537772369189
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.003909537772365717
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003909537772365717
         }
       ]
@@ -6091,23 +5436,18 @@
       "sampled_external_cpu_equivalents": 0.16901665643894098,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.141502317018642
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005895929875778611
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003930619917185508
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019653099585938013
         },
         {
-          "name": "systemd-journald",
           "cpu_equivalents": 0.001965309958593103
         }
       ]
@@ -6126,23 +5466,18 @@
       "sampled_external_cpu_equivalents": 0.20618886287402363,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1531688695635712
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.023564441471313494
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007854813823769303
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.003927406911887443
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00392740691188535
         }
       ]
@@ -6161,23 +5496,18 @@
       "sampled_external_cpu_equivalents": 0.22006428892118562,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1493293389107817
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04322691389524509
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005894579167538499
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003929719445022409
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0019648597225112043
         }
       ]
@@ -6196,23 +5526,18 @@
       "sampled_external_cpu_equivalents": 0.21222747008634818,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14738018755996377
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.017685622507196325
         },
         {
-          "name": "udisksd",
           "cpu_equivalents": 0.009825345837331058
         },
         {
-          "name": "gvfs-udisks2-volume-monitor",
           "cpu_equivalents": 0.009825345837330883
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007860276669863171
         }
       ]
@@ -6231,23 +5556,18 @@
       "sampled_external_cpu_equivalents": 0.18564095323030733,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1426504166927631
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.023449383565933964
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005862345891483491
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003908230594322095
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019541152971620894
         }
       ]
@@ -6266,23 +5586,18 @@
       "sampled_external_cpu_equivalents": 0.2862221455186073,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14507149841356465
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.041168938738967396
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.039208513084738016
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.013722979579657192
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.011762553925420848
         }
       ]
@@ -6301,23 +5616,18 @@
       "sampled_external_cpu_equivalents": 0.16735829646009726,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1401139226177518
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0077841068120979365
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0038920534060503512
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00389205340604966
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0019460267030251756
         }
       ]
@@ -6336,23 +5646,18 @@
       "sampled_external_cpu_equivalents": 0.2076262740948642,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15474033635371737
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.02154612278342988
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.007834953739428921
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005876215304572039
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003917476869714461
         }
       ]
@@ -6371,23 +5676,18 @@
       "sampled_external_cpu_equivalents": 0.2736886885919908,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14075418270447532
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.04105330328879234
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.03714346488033407
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.009774596021141495
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007819676816910974
         }
       ]
@@ -6406,23 +5706,18 @@
       "sampled_external_cpu_equivalents": 0.16109434177618973,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1355549949092181
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007858260574456004
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003929130287225908
         },
         {
-          "name": "kworker/2:1-mm_percpu_wq",
           "cpu_equivalents": 0.001964565143612998
         },
         {
-          "name": "kworker/u450:2-writeback",
           "cpu_equivalents": 0.0019645651436129953
         }
       ]
@@ -6441,23 +5736,18 @@
       "sampled_external_cpu_equivalents": 0.20399566989454646,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14318926829139939
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.023537961910897822
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.00980748412954099
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058844904777195775
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003922993651816536
         }
       ]
@@ -6476,23 +5766,18 @@
       "sampled_external_cpu_equivalents": 0.22538904885372965,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14503295317542167
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.0431179049981164
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007839619090569657
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00391980954528274
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.001959904772642414
         }
       ]
@@ -6511,23 +5796,18 @@
       "sampled_external_cpu_equivalents": 0.1808030294071822,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1473937739732475
         },
         {
-          "name": "snapd",
           "cpu_equivalents": 0.005895750958930123
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005895750958930123
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005895750958930123
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.003930500639287214
         }
       ]
@@ -6546,23 +5826,18 @@
       "sampled_external_cpu_equivalents": 0.19121076130869094,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14828589652509758
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.02146243239179978
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007804520869742854
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00390226043487212
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0019511302174364065
         }
       ]
@@ -6581,23 +5856,18 @@
       "sampled_external_cpu_equivalents": 0.25337114277902895,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1669499778001608
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.045174699875310705
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.01767705647295689
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005892352157650435
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003928234771766724
         }
       ]
@@ -6616,23 +5886,18 @@
       "sampled_external_cpu_equivalents": 0.16704095904472005,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1395283304961838
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007860751013867542
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003930375506934469
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.003930375506930979
         },
         {
-          "name": "nxrunner.bin",
           "cpu_equivalents": 0.001965187753467322
         }
       ]
@@ -6651,23 +5916,18 @@
       "sampled_external_cpu_equivalents": 0.09822645254255355,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.04125511006782264
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.017680761457671376
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007858116203414464
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.007858116203410277
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005893587152558056
         }
       ]
@@ -6686,23 +5946,18 @@
       "sampled_external_cpu_equivalents": 0.18411474164195996,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.10576804307091096
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.045049351678357566
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005876002392823439
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0039173349285545256
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003917334928552439
         }
       ]
@@ -6721,23 +5976,18 @@
       "sampled_external_cpu_equivalents": 0.1501166329132591,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1306209663011464
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007798266644847703
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038991333224217737
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.003899133322421081
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0019495666612112331
         }
       ]
@@ -6756,23 +6006,18 @@
       "sampled_external_cpu_equivalents": 0.19307350738597776,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14041709628072688
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.023402849380113756
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007800949793369405
         },
         {
-          "name": "systemd",
           "cpu_equivalents": 0.0039004748966853953
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039004748966853953
         }
       ]
@@ -6791,23 +6036,18 @@
       "sampled_external_cpu_equivalents": 0.22381141621172376,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13939132062310028
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04515493484972681
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.017669322332499855
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005889774110835144
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0039265160738919565
         }
       ]
@@ -6826,23 +6066,18 @@
       "sampled_external_cpu_equivalents": 0.2318910072960909,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14149281801115685
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.03930356055866895
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.013756246195532318
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007860712111731555
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003930356055866476
         }
       ]
@@ -6861,23 +6096,18 @@
       "sampled_external_cpu_equivalents": 0.20231430424301328,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1492804574996881
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.02357059855259056
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007856866184194993
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003928433092098194
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.003928433092097497
         }
       ]
@@ -6896,23 +6126,18 @@
       "sampled_external_cpu_equivalents": 0.21008237078830086,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13616449958501795
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.038904142738570235
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.007780828547712113
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058356214107899585
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0038904142738581298
         }
       ]
@@ -6931,23 +6156,18 @@
       "sampled_external_cpu_equivalents": 0.1630735636889149,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13556717945223962
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007858966924759745
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005894225193575392
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.00196474173119203
         },
         {
-          "name": "kworker/u449:2-flush-8:0",
           "cpu_equivalents": 0.0019647417311917247
         }
       ]
@@ -6966,23 +6186,18 @@
       "sampled_external_cpu_equivalents": 0.2004095434645402,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14735995842981145
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.017683195011575253
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005894398337192681
         },
         {
-          "name": "systemd",
           "cpu_equivalents": 0.003929598891461555
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003929598891461555
         }
       ]
@@ -7001,23 +6216,18 @@
       "sampled_external_cpu_equivalents": 0.20417821339541034,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13939089568340615
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.047118049245094405
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005889756155636801
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003926504103757634
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.001963252051879166
         }
       ]
@@ -7036,23 +6246,18 @@
       "sampled_external_cpu_equivalents": 0.20471905908587576,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14817760467169033
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.019497053246268336
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005849115973886597
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005849115973881055
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0019497053246272493
         }
       ]
@@ -7071,23 +6276,18 @@
       "sampled_external_cpu_equivalents": 0.1905644253787789,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13555613764055055
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.02553956216417841
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.007858326819746452
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007858326819745055
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.00392916340987532
         }
       ]
@@ -7106,23 +6306,18 @@
       "sampled_external_cpu_equivalents": 0.19787050037109274,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13967329437961093
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.03685823046127274
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0058197205991486175
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058197205991486175
         },
         {
-          "name": "kworker/u449:1-flush-8:0",
           "cpu_equivalents": 0.0019399068663828007
         }
       ]
@@ -7141,23 +6336,18 @@
       "sampled_external_cpu_equivalents": 0.17637709219115624,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14502116469050505
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0058792364063730874
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005879236406368214
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019597454687921897
         },
         {
-          "name": "kworker/64:1-events",
           "cpu_equivalents": 0.0019597454687911887
         }
       ]
@@ -7176,23 +6366,18 @@
       "sampled_external_cpu_equivalents": 0.23459803120284195,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14662376950177414
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04105465546049276
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.02150481952692676
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007819934373431954
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003909967186713894
         }
       ]
@@ -7211,23 +6396,18 @@
       "sampled_external_cpu_equivalents": 0.17458355555911753,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14936593086726135
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0058194518519681425
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.00581945185196263
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0019398172839896106
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.0019398172839896106
         }
       ]
@@ -7246,23 +6426,18 @@
       "sampled_external_cpu_equivalents": 0.17596429046057638,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13295079723684736
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.01955158782896481
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.00782063513159037
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003910317565793101
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019551587828975925
         }
       ]
@@ -7281,23 +6456,18 @@
       "sampled_external_cpu_equivalents": 0.2464524014649599,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14360218668038355
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.03881140180550549
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.023286841083298884
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0077622803610977896
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005821710270824721
         }
       ]
@@ -7316,23 +6486,18 @@
       "sampled_external_cpu_equivalents": 0.1656771929621451,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13838918470955644
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005847430339840335
         },
         {
-          "name": "ollama",
           "cpu_equivalents": 0.003898286893226746
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038982868932266597
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019491434466143685
         }
       ]
@@ -7351,23 +6516,18 @@
       "sampled_external_cpu_equivalents": 0.037041376524525556,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.019495461328690154
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005848638398612587
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038990922657414937
         },
         {
-          "name": "kworker/u449:3-writeback",
           "cpu_equivalents": 0.0019495461328707902
         },
         {
-          "name": "kworker/71:1-events",
           "cpu_equivalents": 0.0019495461328707686
         }
       ]
@@ -7386,23 +6546,18 @@
       "sampled_external_cpu_equivalents": 0.22209267733247864,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.12775242501427048
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.041273860389216044
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.02161964115625802
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007861687693183211
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005896265769888804
         }
       ]
@@ -7421,23 +6576,18 @@
       "sampled_external_cpu_equivalents": 0.174742391938472,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14921822232948095
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007853590648921813
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003926795324458813
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.003926795324458813
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.001963397662233243
         }
       ]
@@ -7456,23 +6606,18 @@
       "sampled_external_cpu_equivalents": 0.17592918087637133,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.138788576024677
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.015638149411237316
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005864306029215382
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003909537352810024
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019547686764060535
         }
       ]
@@ -7491,23 +6636,18 @@
       "sampled_external_cpu_equivalents": 0.25096662748840143,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1400743967377393
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.044745987846754494
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.02334573278961308
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.007781910929871488
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0058364331974039615
         }
       ]
@@ -7526,23 +6666,18 @@
       "sampled_external_cpu_equivalents": 0.1841670654559802,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1547787039470484
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007836896402381
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003918448201191196
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.001959224100596642
         },
         {
-          "name": "migration/71",
           "cpu_equivalents": 0.0019592241005956415
         }
       ]
@@ -7561,23 +6696,18 @@
       "sampled_external_cpu_equivalents": 0.1599978904941224,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14438834020200433
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005853581359542665
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039023875730282123
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0019511937865179189
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.001951193786515146
         }
       ]
@@ -7596,23 +6726,18 @@
       "sampled_external_cpu_equivalents": 0.23510273286743263,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1360098454605205
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04468894922272857
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.023315973507509597
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007771991169168025
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005828993376877399
         }
       ]
@@ -7631,23 +6756,18 @@
       "sampled_external_cpu_equivalents": 0.17775305451993692,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15431309128653792
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058599908083500326
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00390666053889979
         },
         {
-          "name": "kworker/u449:1-writeback",
           "cpu_equivalents": 0.0019533302694499386
         },
         {
-          "name": "kworker/81:1-events",
           "cpu_equivalents": 0.0019533302694499386
         }
       ]
@@ -7666,23 +6786,18 @@
       "sampled_external_cpu_equivalents": 0.18575018336465138,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14468961651563741
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.017597385792431877
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007821060352192563
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.005865795264145811
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019552650880495298
         }
       ]
@@ -7701,23 +6816,18 @@
       "sampled_external_cpu_equivalents": 0.2658609988564621,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1474849336721733
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04463359834817513
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.019405912325290896
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.01358413862770859
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058217736975878205
         }
       ]
@@ -7736,23 +6846,18 @@
       "sampled_external_cpu_equivalents": 0.21364706165844038,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14308472936757938
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.027440907002003738
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058801943575718316
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.003920129571715019
         },
         {
-          "name": "kworker/u449:2-events_unbound",
           "cpu_equivalents": 0.0039201295717143985
         }
       ]
@@ -7771,23 +6876,18 @@
       "sampled_external_cpu_equivalents": 0.17486175255970388,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14146119308201677
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.009823693964025607
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005894216378415504
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003929477585610103
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019647387928060987
         }
       ]
@@ -7806,23 +6906,18 @@
       "sampled_external_cpu_equivalents": 0.24440624508637623,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14664374705179098
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04106024917452237
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.025418249488994404
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007820999842770928
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003910499921383381
         }
       ]
@@ -7841,23 +6936,18 @@
       "sampled_external_cpu_equivalents": 0.1688734071841263,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1492369644882945
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.00785457707833217
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039272885391667825
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019636442695844377
         },
         {
-          "name": "nxrunner.bin",
           "cpu_equivalents": 0.0019636442695833913
         }
       ]
@@ -7876,23 +6966,18 @@
       "sampled_external_cpu_equivalents": 0.17483814172413945,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1434065656838604
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005893420507552313
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0039289470050353405
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003928947005034642
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0019644735025176703
         }
       ]
@@ -7911,23 +6996,18 @@
       "sampled_external_cpu_equivalents": 0.2764130274985313,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14506783003466797
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.047049025957205275
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.01960376081550591
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.01960376081550034
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.007841504326200415
         }
       ]
@@ -7946,23 +7026,18 @@
       "sampled_external_cpu_equivalents": 0.1776998772413513,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15231418049259388
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.00585823771125233
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003905491807501322
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.001952745903751008
         },
         {
-          "name": "kworker/u449:2-events_power_efficient",
           "cpu_equivalents": 0.0019527459037507044
         }
       ]
@@ -7981,23 +7056,18 @@
       "sampled_external_cpu_equivalents": 0.1994378958657576,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14664551166599465
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.023463281866560035
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007821093955523717
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.003910546977760469
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019552734888809292
         }
       ]
@@ -8016,23 +7086,18 @@
       "sampled_external_cpu_equivalents": 0.11168069664035951,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.04506414074962659
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.043104830282242323
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005877931402119397
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003918620934749745
         },
         {
-          "name": "kworker/2:1-events",
           "cpu_equivalents": 0.0019593104673749596
         }
       ]
@@ -8051,23 +7116,18 @@
       "sampled_external_cpu_equivalents": 0.1272929493154859,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.09595930025319671
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007833412265574576
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039167061327852
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.001958353066396427
         },
         {
-          "name": "fwupd",
           "cpu_equivalents": 0.0019583530663926873
         }
       ]
@@ -8086,23 +7146,18 @@
       "sampled_external_cpu_equivalents": 0.19163575856138562,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14861548623128853
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.01955466924095507
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007821867696379804
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003910933848190597
         },
         {
-          "name": "migration/26",
           "cpu_equivalents": 0.001955466924095342
         }
       ]
@@ -8121,23 +7176,18 @@
       "sampled_external_cpu_equivalents": 0.23383905425897056,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13951741892762215
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04519578359627322
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.019650340694029166
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058951022082093085
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003930068138806671
         }
       ]
@@ -8156,23 +7206,18 @@
       "sampled_external_cpu_equivalents": 0.18434287425544751,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14904317492994507
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005883283220917418
         },
         {
-          "name": "kworker/u449:1-flush-8:0",
           "cpu_equivalents": 0.0039221888139448
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003922188813944713
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019610944069734016
         }
       ]
@@ -8191,23 +7236,18 @@
       "sampled_external_cpu_equivalents": 0.18418554199569565,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13911886682653588
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.019594206595284627
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005878261978585944
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.001959420659532361
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.00195942065952888
         }
       ]
@@ -8226,23 +7266,18 @@
       "sampled_external_cpu_equivalents": 0.21368372889546516,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14703008868951764
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04116842483308589
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007841604730110802
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039208023650560975
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.001960401182528397
         }
       ]
@@ -8261,23 +7296,18 @@
       "sampled_external_cpu_equivalents": 0.23966132071092439,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1532260902906022
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.039288741100147684
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.009822185275035525
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005893311165021873
         },
         {
-          "name": "systemd",
           "cpu_equivalents": 0.003928874110014349
         }
       ]
@@ -8296,23 +7326,18 @@
       "sampled_external_cpu_equivalents": 0.20616985951877445,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14530066289893792
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.023562269659292284
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007854089886429832
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.005890567414823768
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039270449432156134
         }
       ]
@@ -8331,23 +7356,18 @@
       "sampled_external_cpu_equivalents": 0.20769778521336021,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14303715396769145
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.0450665005651655
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.00587823920415178
         },
         {
-          "name": "avahi-daemon",
           "cpu_equivalents": 0.003918826136101129
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039188261361009545
         }
       ]
@@ -8366,23 +7386,18 @@
       "sampled_external_cpu_equivalents": 0.16270007066715053,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13917716888394124
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005880725445805826
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.001960241815270466
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.001960241815266984
         },
         {
-          "name": "kworker/2:1-events_freezable",
           "cpu_equivalents": 0.0019602418152667228
         }
       ]
@@ -8401,23 +7416,18 @@
       "sampled_external_cpu_equivalents": 0.18944527704433053,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14452526289981257
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.02148348502564084
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007812176372958792
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00390608818648009
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0019530440932403919
         }
       ]
@@ -8436,23 +7446,18 @@
       "sampled_external_cpu_equivalents": 0.20652345327937077,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1363834125429668
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.044811692692704276
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005845003394700317
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0038966689297999803
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019483344649010286
         }
       ]
@@ -8471,23 +7476,18 @@
       "sampled_external_cpu_equivalents": 0.18273058258903055,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1355743032112231
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.017683604766680544
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005894534922221264
         },
         {
-          "name": "systemd",
           "cpu_equivalents": 0.003929689948151174
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003929689948151
         }
       ]
@@ -8506,23 +7506,18 @@
       "sampled_external_cpu_equivalents": 0.19706757847287035,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15023963903376691
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.019511641432958866
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005853492429892928
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039023282865920505
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0019511641432960252
         }
       ]
@@ -8541,23 +7536,18 @@
       "sampled_external_cpu_equivalents": 0.20947360289074884,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14682729174585632
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04502703613538837
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.003915394446556085
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003915394446552607
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.001957697223281868
         }
       ]
@@ -8576,23 +7566,18 @@
       "sampled_external_cpu_equivalents": 0.17879398747464215,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14342814379833893
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007859076372515547
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.00392953818625568
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.0019647690931281886
         },
         {
-          "name": "kworker/2:1-events",
           "cpu_equivalents": 0.001964769093127927
         }
       ]
@@ -8611,23 +7596,18 @@
       "sampled_external_cpu_equivalents": 0.1781522978825907,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1389979466996127
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.023492610709790605
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007830870236590376
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.001957717559149681
         },
         {
-          "name": "kworker/u449:3-events_unbound",
           "cpu_equivalents": 0.0019577175591493764
         }
       ]
@@ -8646,23 +7626,18 @@
       "sampled_external_cpu_equivalents": 0.21415413519249746,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14538904591051352
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04518848724244604
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005894150509884023
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.003929433673257877
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039294336732564805
         }
       ]
@@ -8681,23 +7656,18 @@
       "sampled_external_cpu_equivalents": 0.06087613221687485,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.023564954406519355
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.015709969604357398
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003927492401092141
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.003927492401090745
         },
         {
-          "name": "snapd",
           "cpu_equivalents": 0.003927492401090048
         }
       ]
@@ -8716,23 +7686,18 @@
       "sampled_external_cpu_equivalents": 0.16450737933020873,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.11554684976765406
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0215426330075233
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.007833684730008346
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005875263547506607
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.00391684236500626
         }
       ]
@@ -8751,23 +7716,18 @@
       "sampled_external_cpu_equivalents": 0.2743857932715994,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1430725922058607
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04311776751412613
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.04115786899075322
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.011759391140215207
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005879695570107603
         }
       ]
@@ -8786,23 +7746,18 @@
       "sampled_external_cpu_equivalents": 0.2482131180628452,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14853698403762347
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.03713424600939476
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.009772170002471865
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007817736001981936
         },
         {
-          "name": "systemd",
           "cpu_equivalents": 0.003908868000989059
         }
       ]
@@ -8821,23 +7776,18 @@
       "sampled_external_cpu_equivalents": 0.23239637989149178,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1484212174096833
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04101112586321073
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.017576196798521262
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007811643021557605
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.005858732266173754
         }
       ]
@@ -8856,23 +7806,18 @@
       "sampled_external_cpu_equivalents": 0.15708528606722147,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14334032353633316
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.003927132151687852
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.001963566075841136
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0019635660758404385
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0019635660758404385
         }
       ]
@@ -8891,23 +7836,18 @@
       "sampled_external_cpu_equivalents": 0.1650930563226032,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14150833399081775
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007861574110591055
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0019653935276498584
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.0019653935276498584
         },
         {
-          "name": "kworker/71:1-events",
           "cpu_equivalents": 0.001965393527649553
         }
       ]
@@ -8926,23 +7866,18 @@
       "sampled_external_cpu_equivalents": 0.22189865610388715,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1413867543316617
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.039274098425470264
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.02160075413400976
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005891114763826679
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.00196370492127742
         }
       ]
@@ -8961,23 +7896,18 @@
       "sampled_external_cpu_equivalents": 0.17286774746618253,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.15125927903291267
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007857624884825255
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.003928812442409836
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019644062212077094
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0019644062212070116
         }
       ]
@@ -8996,23 +7926,18 @@
       "sampled_external_cpu_equivalents": 0.18277358077501563,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1356062050911432
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.017687765881452735
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005895921960484245
         },
         {
-          "name": "kworker/u449:1-flush-8:0",
           "cpu_equivalents": 0.0039306146403226844
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.001965307320161648
         }
       ]
@@ -9031,23 +7956,18 @@
       "sampled_external_cpu_equivalents": 0.22386445384675704,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.14335179939309578
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.043201912145868764
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.017673509514217516
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007854893117428147
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0019637232793612226
         }
       ]
@@ -9066,23 +7986,18 @@
       "sampled_external_cpu_equivalents": 0.15523607383359794,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13362092431245956
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058950407784925055
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.001965013592831068
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.001965013592831068
         },
         {
-          "name": "kworker/2:1-mm_percpu_wq",
           "cpu_equivalents": 0.001965013592830806
         }
       ]
@@ -9101,23 +8016,18 @@
       "sampled_external_cpu_equivalents": 0.1729705382957964,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1415213495147375
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005896722896449258
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0039311485976326055
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.003931148597631907
         },
         {
-          "name": "migration/46",
           "cpu_equivalents": 0.0019655742988163465
         }
       ]
@@ -9136,23 +8046,18 @@
       "sampled_external_cpu_equivalents": 0.22525285341851012,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13711043251563435
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04505057068369443
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.017628484180575357
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007834881858031635
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.005876161393525119
         }
       ]
@@ -9171,23 +8076,18 @@
       "sampled_external_cpu_equivalents": 0.15480474744008846,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13912831731957756
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005878661295195143
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0019595537650634234
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.0019595537650634234
         },
         {
-          "name": "kworker/u449:1-events_power_efficient",
           "cpu_equivalents": 0.001959553765063119
         }
       ]
@@ -9206,23 +8106,18 @@
       "sampled_external_cpu_equivalents": 0.16905912964475245,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13367466064931474
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.01965803833080393
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005897411499234474
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.001965803833080253
         },
         {
-          "name": "ksoftirqd/0",
           "cpu_equivalents": 0.001965803833079991
         }
       ]
@@ -9241,23 +8136,18 @@
       "sampled_external_cpu_equivalents": 0.21409966500194444,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13945941481779145
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.037320125092071506
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.01571373688087677
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007856868440436988
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.0019642171101106427
         }
       ]
@@ -9276,23 +8166,18 @@
       "sampled_external_cpu_equivalents": 0.1591902016297541,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1375717791862099
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058959333936982215
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.003930622262461524
         },
         {
-          "name": "migration/87",
           "cpu_equivalents": 0.0019653111312308057
         },
         {
-          "name": "migration/79",
           "cpu_equivalents": 0.0019653111312308057
         }
       ]
@@ -9311,23 +8196,18 @@
       "sampled_external_cpu_equivalents": 0.1395343826402971,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.0471665518783833
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.03930545989868626
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.007861091979738229
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007861091979736135
         },
         {
-          "name": "dbus-daemon",
           "cpu_equivalents": 0.0058958189848031485
         }
       ]
@@ -9346,23 +8226,18 @@
       "sampled_external_cpu_equivalents": 0.16575753440019456,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.09555434336012845
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.040951861440042384
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.011700531840010527
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005850265920005263
         },
         {
-          "name": "kworker/2:1-events",
           "cpu_equivalents": 0.0019500886400017257
         }
       ]
@@ -9381,23 +8256,18 @@
       "sampled_external_cpu_equivalents": 0.16299510184397506,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13746574854310867
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.00785518563103526
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.005891389223277839
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.001963796407759512
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.001963796407759512
         }
       ]
@@ -9416,23 +8286,18 @@
       "sampled_external_cpu_equivalents": 0.16319754159163838,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13567024541955208
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005898706322588978
         },
         {
-          "name": "kworker/u449:3-flush-8:0",
           "cpu_equivalents": 0.0039324708817258395
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0019662354408667183
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.001966235440863924
         }
       ]
@@ -9451,23 +8316,18 @@
       "sampled_external_cpu_equivalents": 0.20515985243062432,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1328654282407765
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.03712416377316663
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.01367732349537601
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007815613425928356
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.001953903356482783
         }
       ]
@@ -9486,19 +8346,15 @@
       "sampled_external_cpu_equivalents": 0.14345864538973593,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13363271077400593
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0058955607694391385
         },
         {
-          "name": "kworker/2:1-events",
           "cpu_equivalents": 0.0019651869231463504
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0019651869231445177
         }
       ]
@@ -9517,23 +8373,18 @@
       "sampled_external_cpu_equivalents": 0.17500431829041357,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13567750519142605
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.017697065894544766
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005899021964848255
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.003932681309899303
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0019663406549496514
         }
       ]
@@ -9552,23 +8403,18 @@
       "sampled_external_cpu_equivalents": 0.21606620774446192,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13749667765558937
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.04124900329665671
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.011785429513332083
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005892714756666042
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.005892714756666042
         }
       ]
@@ -9587,23 +8433,18 @@
       "sampled_external_cpu_equivalents": 0.16118017200675694,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13955844161560668
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005896835561222739
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.003931223707483688
         },
         {
-          "name": "kworker/72:1-mm_percpu_wq",
           "cpu_equivalents": 0.00196561185374084
         },
         {
-          "name": "kworker/14:1-events",
           "cpu_equivalents": 0.00196561185374084
         }
       ]
@@ -9622,23 +8463,18 @@
       "sampled_external_cpu_equivalents": 0.1522026105869462,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13073813986314484
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007805262081384927
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0019513155203455385
         },
         {
-          "name": "systemd-journald",
           "cpu_equivalents": 0.0019513155203455385
         },
         {
-          "name": "kworker/2:1-events",
           "cpu_equivalents": 0.0019513155203452785
         }
       ]
@@ -9657,23 +8493,18 @@
       "sampled_external_cpu_equivalents": 0.1976996336929158,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1311472817566862
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.039148442315433366
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.011744532694627784
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005872266347308329
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0019574221157750062
         }
       ]
@@ -9692,23 +8523,18 @@
       "sampled_external_cpu_equivalents": 0.15724200229404992,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13562122697861828
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005896575086026638
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.001965525028676477
         },
         {
-          "name": "rcu_preempt",
           "cpu_equivalents": 0.001965525028675779
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.001965525028675779
         }
       ]
@@ -9727,23 +8553,18 @@
       "sampled_external_cpu_equivalents": 0.18091894590057633,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.12978967858084356
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.017698592533750376
         },
         {
-          "name": "snapd",
           "cpu_equivalents": 0.005899530844585322
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005899530844585322
         },
         {
-          "name": "avahi-daemon",
           "cpu_equivalents": 0.003933020563056649
         }
       ]
@@ -9762,23 +8583,18 @@
       "sampled_external_cpu_equivalents": 0.23161407240496662,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13543534742324992
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.041219453563590525
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.01177698673245603
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.009814155610379094
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005888493366228015
         }
       ]
@@ -9797,23 +8613,18 @@
       "sampled_external_cpu_equivalents": 0.18183786051408818,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13295671521459274
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0215077039317802
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007820983247917548
         },
         {
-          "name": "polkitd",
           "cpu_equivalents": 0.003910491623959469
         },
         {
-          "name": "dbus-daemon",
           "cpu_equivalents": 0.0019552458119800812
         }
       ]
@@ -9832,23 +8643,18 @@
       "sampled_external_cpu_equivalents": 0.14890764109281904,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.12735521935569918
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005877933201037239
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.005877933201030974
         },
         {
-          "name": "kworker/u449:0-writeback",
           "cpu_equivalents": 0.003918622134020963
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.001959311067011485
         }
       ]
@@ -9867,23 +8673,18 @@
       "sampled_external_cpu_equivalents": 0.19408500340741208,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.12742954769174383
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.03724863701758101
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.009802272899365768
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005881363739612774
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0019604545798730146
         }
       ]
@@ -9902,23 +8703,18 @@
       "sampled_external_cpu_equivalents": 0.14357989886423736,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.1278451154270541
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005900543788944484
         },
         {
-          "name": "NetworkManager",
           "cpu_equivalents": 0.0019668479296482194
         },
         {
-          "name": "kworker/u449:3-events_power_efficient",
           "cpu_equivalents": 0.0019668479296480884
         },
         {
-          "name": "kworker/4:2-events_freezable",
           "cpu_equivalents": 0.0019668479296480884
         }
       ]
@@ -9937,23 +8733,18 @@
       "sampled_external_cpu_equivalents": 0.08851236569505669,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.06884295109617157
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005900824379665939
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.003933882919777759
         },
         {
-          "name": "gnome-shell",
           "cpu_equivalents": 0.003933882919777759
         },
         {
-          "name": "avahi-daemon",
           "cpu_equivalents": 0.0019669414598887046
         }
       ]
@@ -9972,23 +8763,18 @@
       "sampled_external_cpu_equivalents": 0.1495108470142397,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.06491918357196108
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.045246703701683405
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.01573798389623892
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007868991948122257
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.007868991948116664
         }
       ]
@@ -10007,23 +8793,18 @@
       "sampled_external_cpu_equivalents": 0.13769009808194177,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.11605308266907333
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005901004203505381
         },
         {
-          "name": "tensorboard",
           "cpu_equivalents": 0.0019670014011705567
         },
         {
-          "name": "systemd-oomd",
           "cpu_equivalents": 0.0019670014011705567
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.0019670014011705567
         }
       ]
@@ -10042,23 +8823,18 @@
       "sampled_external_cpu_equivalents": 0.13965675415124165,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.12785477492718406
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.005900989612027406
         },
         {
-          "name": "nxserver.bin",
           "cpu_equivalents": 0.0019669965373461957
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.001966996537342003
         },
         {
-          "name": "main.py",
           "cpu_equivalents": 0.001966996537342003
         }
       ]
@@ -10077,23 +8853,18 @@
       "sampled_external_cpu_equivalents": 0.20262916308445908,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.13770913996033052
         },
         {
-          "name": "server",
           "cpu_equivalents": 0.03934546856007686
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.009836367140019215
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.0059018202840120885
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.001967273428004961
         }
       ]
@@ -10112,23 +8883,18 @@
       "sampled_external_cpu_equivalents": 0.2503392351382289,
       "largest_external_consumers": [
         {
-          "name": "server",
           "cpu_equivalents": 0.2291838068166862
         },
         {
-          "name": "mysqld",
           "cpu_equivalents": 0.007051809440516042
         },
         {
-          "name": "python",
           "cpu_equivalents": 0.003525904720258021
         },
         {
-          "name": "kworker/81:1-events",
           "cpu_equivalents": 0.0035259047202562204
         },
         {
-          "name": "kworker/79:1-events",
           "cpu_equivalents": 0.0035259047202562204
         }
       ]

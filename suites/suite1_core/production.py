@@ -132,7 +132,7 @@ def limited(name,g,h,qs,costs,mode,budget,extra=None):
         state=dict(status='time_limit',bound=0 if mode=='min_cost' else sum(q[2] for q in qs),
                    objective=None if mode=='min_cost' else 0,selected_plan=None if mode=='min_cost' else [])
     else: state=dict(status='time_limit')
-    finished=False
+    finished=reported=False
     with tempfile.TemporaryDirectory(dir=ROOT/'scratch') as tmp:
         proc=CTX.Process(target=run_child,args=(tx,tmp,name,g,h,qs,costs,mode,budget,extra))
         proc.start(); tx.close()
@@ -142,6 +142,7 @@ def limited(name,g,h,qs,costs,mode,budget,extra=None):
             assert kind=='ready'
             while (left:=CAP-(time.monotonic()-start))>0 and rx.poll(left):
                 msg=rx.recv()
+                if msg[0] in ('done','error'): reported=True
                 if msg[0]=='error': raise RuntimeError(msg[1])
                 if msg[0]=='state': state.update(msg[1])
                 elif msg[0]=='done':
@@ -150,9 +151,16 @@ def limited(name,g,h,qs,costs,mode,budget,extra=None):
                     break
             elapsed=time.monotonic()-start
         finally:
-            try: os.killpg(proc.pid,signal.SIGKILL)
-            except ProcessLookupError: pass
-            proc.join(); rx.close()
+            # A child reporting a result (even a late one) or an exception
+            # exits by itself. Only a pending solve can still have CBC running.
+            try:
+                if not reported:
+                    try: os.killpg(proc.pid,signal.SIGKILL)
+                    except ProcessLookupError:
+                        if proc.is_alive(): proc.kill()
+            finally:
+                proc.join()
+                rx.close()
     state.update(wall_s=min(elapsed,CAP),watchdog_elapsed_s=elapsed,watchdog_triggered=not finished)
     return state
 

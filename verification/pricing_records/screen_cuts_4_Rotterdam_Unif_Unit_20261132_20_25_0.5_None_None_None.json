@@ -1,0 +1,53 @@
+{
+  "case": "4_Rotterdam_Unif_Unit_20261132_20_25_0.5_None_None_None",
+  "mode": "cuts",
+  "kind": "screen",
+  "cap_s": 4.0,
+  "state": "finished",
+  "result": {
+    "mwu": {
+      "dual_lb": 3.3333333333333335,
+      "rounds": 10,
+      "seed_rows": 29,
+      "median_round_ms": 3.6084980238229036,
+      "init_ms": 62.76295706629753,
+      "wall_s": 0.09605730324983597
+    },
+    "init_primal_s": 0.9162395009770989,
+    "root": [],
+    "master": [],
+    "cut_passes": [],
+    "misses": {
+      "fractional_queries": 0,
+      "positive_occurrence_discounts": 0,
+      "oracle_violated": 0,
+      "oracle_clear": 0,
+      "oracle_unknown": 0,
+      "additive_hit": 0,
+      "v2_pricing_miss_witness": 0,
+      "unperturbed_miss_witness": 0
+    },
+    "raw_exact": null,
+    "raw_lower": 3.3333333333333335,
+    "strengthened_lower": null,
+    "exact_root_rational": null,
+    "upper": 53,
+    "lower": 3.3333333333333335,
+    "status": "time_limit",
+    "wall_s": 4.048483377322555,
+    "path_rows": 224,
+    "extra_by_family": {},
+    "replay": {
+      "n_selected": 53,
+      "cost": 53,
+      "covered": 25,
+      "coverage": 25,
+      "queries": 25,
+      "plan_sha256": "e899d086db24093f69ce62d08a4f02bb23593d00f29f2830ca2a5134f89e0463"
+    }
+  },
+  "preparation_s": 5.214235877152532,
+  "reference": 22,
+  "comparable": false,
+  "discrepancy": null
+}

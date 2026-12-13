@@ -1,0 +1,43 @@
+{
+  "case": "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_1",
+  "mode": "diagnose",
+  "kind": "screen",
+  "cap_s": 3.5,
+  "solve_start": 3001485.54517801,
+  "state": "hard_limit",
+  "result": {
+    "mwu": {
+      "dual_lb": 5.0,
+      "rounds": 10,
+      "seed_rows": 30,
+      "median_round_ms": 0.31479308381676674,
+      "init_ms": 2.763303928077221,
+      "wall_s": 0.005526218097656965
+    },
+    "init_primal_s": 0.0453283442184329,
+    "root": [],
+    "master": [],
+    "cut_passes": [],
+    "misses": {
+      "fractional_queries": 0,
+      "positive_occurrence_discounts": 0,
+      "oracle_violated": 0,
+      "oracle_clear": 0,
+      "oracle_unknown": 0,
+      "additive_hit": 0,
+      "v2_pricing_miss_witness": 0,
+      "unperturbed_miss_witness": 0
+    },
+    "raw_exact": null,
+    "raw_lower": 5.0,
+    "strengthened_lower": null,
+    "exact_root_rational": null,
+    "upper": 65,
+    "lower": 5.0,
+    "status": "time_limit",
+    "wall_s": 0.05300067272037268,
+    "path_rows": 224,
+    "extra_by_family": {}
+  },
+  "observed_s": 4.374770331662148
+}
