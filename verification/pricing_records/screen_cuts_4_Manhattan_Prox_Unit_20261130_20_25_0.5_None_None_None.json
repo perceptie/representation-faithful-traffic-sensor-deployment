@@ -1,0 +1,9 @@
+{
+  "case": "4_Manhattan_Prox_Unit_20261130_20_25_0.5_None_None_None",
+  "mode": "cuts",
+  "kind": "screen",
+  "cap_s": 4.0,
+  "solve_start": 3001726.016257721,
+  "state": "hard_limit",
+  "observed_s": 4.038150522857904
+}

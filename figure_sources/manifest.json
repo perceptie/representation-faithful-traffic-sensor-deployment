@@ -1,0 +1,79 @@
+[
+  {
+    "drawing": "TA-01",
+    "figure": "1",
+    "document": "article",
+    "file": "figures/fig01_site.pdf",
+    "sha256": "08089f29e50c5826d99f2179d451b97fbc69f9dc28139eeeb6977ba1e7979485"
+  },
+  {
+    "drawing": "TA-02",
+    "figure": "2",
+    "document": "article",
+    "file": "figures/fig02_amsterdam.pdf",
+    "sha256": "a9bc8939ade989a1cfc438aab09f31fd4ae0d7960ed701b1c21075035f906ffa"
+  },
+  {
+    "drawing": "TA-03",
+    "figure": "3",
+    "document": "article",
+    "file": "figures/fig03_contraction.pdf",
+    "sha256": "2f543df2b8757e7014cc8e05456f425f64020d09d7bedf0b8484d3120492016d"
+  },
+  {
+    "drawing": "TA-04",
+    "figure": "4",
+    "document": "article",
+    "file": "figures/fig04_separation.pdf",
+    "sha256": "944e5b0bd76b6963fdfba145d1f782fb1c562fbb1380693736ce23076224b551"
+  },
+  {
+    "drawing": "TA-05",
+    "figure": "5",
+    "document": "article",
+    "file": "figures/fig05_reductions.pdf",
+    "sha256": "00c5d2e13603a9d2be45e94d4f5aa08612417dc3abc11e15b6eb23536e8cc483"
+  },
+  {
+    "drawing": "TA-06",
+    "figure": "6",
+    "document": "article",
+    "file": "figures/fig06_costs.pdf",
+    "sha256": "0cc94828cbdbcd7eb1f8541937c93aafda796027a2d17d0ff8d4d4dd330e36de"
+  },
+  {
+    "drawing": "TA-07",
+    "figure": "S1",
+    "document": "online",
+    "file": "figures/figS1_budgets.pdf",
+    "sha256": "12d4629b49d0c52b575ade21ab43768716fe9aa6aaea0750de6db9c4373dfc5b"
+  },
+  {
+    "drawing": "TA-08",
+    "figure": "7",
+    "document": "article",
+    "file": "figures/fig07_repairs.pdf",
+    "sha256": "d106c62c8d419b4a50a4bb00b88a13d584d00f14cc9a261be50da926e1cfcde7"
+  },
+  {
+    "drawing": "TA-09",
+    "figure": "8",
+    "document": "article",
+    "file": "figures/fig08_limits.pdf",
+    "sha256": "04b90f13c695b173bb7b9ccf240d17fadda3e2a6130138528f649ff1f67287f7"
+  },
+  {
+    "drawing": "TA-10",
+    "figure": "9",
+    "document": "article",
+    "file": "figures/fig09_readings.pdf",
+    "sha256": "fe8387cac614d2d8f24af562a2a668f71aa60f7ed1fa7abd45f065172b057400"
+  },
+  {
+    "drawing": "TA-11",
+    "figure": "10",
+    "document": "article",
+    "file": "figures/fig10_computation.pdf",
+    "sha256": "d6c3cd88d8fb816e4387f04ed44833d36f6e926b69220c82bf87880784fd6d24"
+  }
+]

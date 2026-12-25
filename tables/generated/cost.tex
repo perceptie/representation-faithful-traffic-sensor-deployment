@@ -1,0 +1,27 @@
+\begin{table}[tbp]
+\tbl{Hub premiums and savings from changing the hub plan at $r=20$\,m.}{%
+\begin{minipage}{\linewidth}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Premium by case} & \multicolumn{5}{c}{Total cost units} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-9}
+City & Positive & Median & Max. & $P$ & $Q$ & Premium & Saved & Remaining \\
+\midrule
+Winterswijk & 6/18 & 0.00\% & 18.18\% & 355 & 372 & 17 & 7 & 10 \\
+Manhattan & 8/18 & 0.00\% & 29.41\% & 681 & 749 & 68 & 9 & 59 \\
+Amsterdam & 11/18 & 11.32\% & 75.68\% & 332 & 427 & 95 & 36 & 59 \\
+Utrecht & 14/18 & 10.39\% & 38.46\% & 453 & 530 & 77 & 22 & 55 \\
+Rotterdam & 12/18 & 10.61\% & 75.00\% & 484 & 581 & 97 & 30 & 67 \\
+\midrule
+All cities & 51/90 & 4.10\% & 75.68\% & 2,305 & 2,659 & 354 & 104 & 250 \\
+\bottomrule
+\end{tabular*}
+\end{minipage}}
+\label{tab:cost}
+\begin{tabnote}
+\noindent Positive premiums have $z_Q>z_P$. Percentages use $(z_Q-z_P)/z_P$. For the archived hub plans, greedy deletion saved the amounts shown and attained the cheapest feasible subset cost in every case. Closing the remaining gap requires new sites.
+\end{tabnote}
+\end{table}

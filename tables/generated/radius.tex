@@ -1,0 +1,28 @@
+\begin{table}[tbp]
+\tbl{Hub premiums by sensing radius and sample.}{%
+\begin{minipage}{\linewidth}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Premium by case} & \multicolumn{3}{c}{Total cost units} & Premium \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-8}
+$r$ (m) or sample & Positive & Median & Max. & Premium & Saved & Remaining & Share left \\
+\midrule
+15 & 19/30 & 5.81\% & 60.00\% & 60 & 11 & 49 & 81.67\% \\
+20 & 23/30 & 10.39\% & 75.00\% & 70 & 25 & 45 & 64.29\% \\
+30 & 26/30 & 12.70\% & 112.50\% & 99 & 49 & 50 & 50.51\% \\
+50 & 29/30 & 26.79\% & 90.00\% & 142 & 53 & 89 & 62.68\% \\
+\midrule
+Main & 51/90 & 4.10\% & 75.68\% & 354 & 104 & 250 & 70.62\% \\
+Pooled & 148/210 & 11.11\% & 112.50\% & 725 & 242 & 483 & 66.62\% \\
+Unique & 125/180 & 11.11\% & 112.50\% & 655 & 217 & 438 & 66.87\% \\
+\bottomrule
+\end{tabular*}
+\end{minipage}}
+\label{tab:radius}
+\begin{tabnote}
+\noindent The radius sweep uses Esc-Hetero and Prox-Unit. The pooled sample counts the 30 repeated inputs at 20\,m twice. The unique sample keeps the main run for each OD set, price vector and radius. Deletion saves part of the premium. The remaining gap is shown in cost units and as a share of the total premium.
+\end{tabnote}
+\end{table}

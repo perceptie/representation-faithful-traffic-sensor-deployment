@@ -1,0 +1,1669 @@
+{
+ "sources": {
+  "results/production/exp1_mincost.json": "e93984a807aef829653bc034d874c6c805c0ef2ba65bd2c1be6e438fc1552b81",
+  "results/production/exp4_ablation.json": "426d8d734014f9e05398c36f0a333b3df36bf43aad28049aca50aaebabe5caec",
+  "results/production/exp5_scaling.json": "1b1ddfb56b94c8333be6bb055be00eb0bc073381cc08174a2e3d8716121198b2"
+ },
+ "probe_manifest_sha256": "65f568a969ae7ca314cf4b3c1840fac4a001a240884b040509d9d56ad640379d",
+ "inputs": {
+  "1_Winterswijk_Unif_Unit_20261130_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "1",
+    "city": "Winterswijk",
+    "regime": "Unif",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "60a512eab7867997820190b6d134a9111046a7880bd37f5a5d9810107b2054c9",
+   "costs_sha256": "9a743d63e609ebb033b12fb3b854774f84494d2d411f22d45025b4503cb98309",
+   "topology": {
+    "physical_roads": 2467,
+    "nodes": 1926,
+    "sites": 2443,
+    "ports": 3474,
+    "P_vertices": 5400,
+    "P_arcs": 10821,
+    "collisions": {
+     "loop_or_zero_length": 24,
+     "dropped_nonhost_ports": 1,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 2443,
+    "same_query_samples": true
+   }
+  },
+  "4_Manhattan_Unif_Unit_20261130_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "4",
+    "city": "Manhattan",
+    "regime": "Unif",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "af1e174cd8a81b2d651443e8eb1ff7b680e7f8cedd7a8dda861b83e6e5881dfa",
+   "costs_sha256": "dd60f03689f080b4dba11b3c60d9b7145aa4415b608733a64add18c8a7cd8721",
+   "topology": {
+    "physical_roads": 4502,
+    "nodes": 2533,
+    "sites": 4499,
+    "ports": 6783,
+    "P_vertices": 9316,
+    "P_arcs": 12681,
+    "collisions": {
+     "loop_or_zero_length": 3,
+     "dropped_nonhost_ports": 0,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 4499,
+    "same_query_samples": true
+   }
+  },
+  "4_Manhattan_Unif_Unit_20261131_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "4",
+    "city": "Manhattan",
+    "regime": "Unif",
+    "cost": "Unit",
+    "seed": 20261131,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "3b9028b11f76c91c10e28ff48d0484ba7ebf9b9def5d7d254d18a93441ecafc2",
+   "costs_sha256": "dd60f03689f080b4dba11b3c60d9b7145aa4415b608733a64add18c8a7cd8721",
+   "topology": {
+    "physical_roads": 4502,
+    "nodes": 2533,
+    "sites": 4499,
+    "ports": 6783,
+    "P_vertices": 9316,
+    "P_arcs": 12681,
+    "collisions": {
+     "loop_or_zero_length": 3,
+     "dropped_nonhost_ports": 0,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 4499,
+    "same_query_samples": true
+   }
+  },
+  "4_Manhattan_Unif_Unit_20261132_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "4",
+    "city": "Manhattan",
+    "regime": "Unif",
+    "cost": "Unit",
+    "seed": 20261132,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "10d73d35e4da6c2b93ad548bb77db9ad6d7c9c711ce694b76a0ad8c82811e738",
+   "costs_sha256": "dd60f03689f080b4dba11b3c60d9b7145aa4415b608733a64add18c8a7cd8721",
+   "topology": {
+    "physical_roads": 4502,
+    "nodes": 2533,
+    "sites": 4499,
+    "ports": 6783,
+    "P_vertices": 9316,
+    "P_arcs": 12681,
+    "collisions": {
+     "loop_or_zero_length": 3,
+     "dropped_nonhost_ports": 0,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 4499,
+    "same_query_samples": true
+   }
+  },
+  "4_Manhattan_Prox_Unit_20261130_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "4",
+    "city": "Manhattan",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "e11e06f430010f2de200897434bed9b149181009e4678bce491ff970403c42bc",
+   "costs_sha256": "dd60f03689f080b4dba11b3c60d9b7145aa4415b608733a64add18c8a7cd8721",
+   "topology": {
+    "physical_roads": 4502,
+    "nodes": 2533,
+    "sites": 4499,
+    "ports": 6783,
+    "P_vertices": 9316,
+    "P_arcs": 12681,
+    "collisions": {
+     "loop_or_zero_length": 3,
+     "dropped_nonhost_ports": 0,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 4499,
+    "same_query_samples": true
+   }
+  },
+  "4_Manhattan_Prox_Unit_20261131_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "4",
+    "city": "Manhattan",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261131,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "e80d0ceb7786a635f7059b881a7d16fb2e6a096139296a0680c6bd9691050636",
+   "costs_sha256": "dd60f03689f080b4dba11b3c60d9b7145aa4415b608733a64add18c8a7cd8721",
+   "topology": {
+    "physical_roads": 4502,
+    "nodes": 2533,
+    "sites": 4499,
+    "ports": 6783,
+    "P_vertices": 9316,
+    "P_arcs": 12681,
+    "collisions": {
+     "loop_or_zero_length": 3,
+     "dropped_nonhost_ports": 0,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 4499,
+    "same_query_samples": true
+   }
+  },
+  "4_Amsterdam_Unif_Unit_20261130_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "4",
+    "city": "Amsterdam",
+    "regime": "Unif",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "6328b3bca5888ecc3171d61b3cfd74d9cf89b4c0cf3f642db604d54aa7f4c91c",
+   "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+   "topology": {
+    "physical_roads": 4963,
+    "nodes": 3241,
+    "sites": 4960,
+    "ports": 12613,
+    "P_vertices": 15854,
+    "P_arcs": 18467,
+    "collisions": {
+     "loop_or_zero_length": 3,
+     "dropped_nonhost_ports": 43,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 4960,
+    "same_query_samples": true
+   }
+  },
+  "4_Utrecht_Unif_Unit_20261131_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "4",
+    "city": "Utrecht",
+    "regime": "Unif",
+    "cost": "Unit",
+    "seed": 20261131,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "c29f22c392914a716af845e8097783d8900dc96c1c9e50c8916fa2bfdb2c7fce",
+   "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+   "topology": {
+    "physical_roads": 6540,
+    "nodes": 4557,
+    "sites": 6517,
+    "ports": 10793,
+    "P_vertices": 15350,
+    "P_arcs": 25342,
+    "collisions": {
+     "loop_or_zero_length": 23,
+     "dropped_nonhost_ports": 5,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 6517,
+    "same_query_samples": true
+   }
+  },
+  "4_Utrecht_Unif_Unit_20261132_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "4",
+    "city": "Utrecht",
+    "regime": "Unif",
+    "cost": "Unit",
+    "seed": 20261132,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "8d1571b71760e11a9c0f9d87a7466cef42819ea9bd67475bef9134ce0c1913fa",
+   "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+   "topology": {
+    "physical_roads": 6540,
+    "nodes": 4557,
+    "sites": 6517,
+    "ports": 10793,
+    "P_vertices": 15350,
+    "P_arcs": 25342,
+    "collisions": {
+     "loop_or_zero_length": 23,
+     "dropped_nonhost_ports": 5,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 6517,
+    "same_query_samples": true
+   }
+  },
+  "4_Utrecht_Prox_Unit_20261132_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "4",
+    "city": "Utrecht",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261132,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "0da3a8355243b0239c599e3dfcaca6a91d848c420ff3b701072c31acef992a37",
+   "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+   "topology": {
+    "physical_roads": 6540,
+    "nodes": 4557,
+    "sites": 6517,
+    "ports": 10793,
+    "P_vertices": 15350,
+    "P_arcs": 25342,
+    "collisions": {
+     "loop_or_zero_length": 23,
+     "dropped_nonhost_ports": 5,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 6517,
+    "same_query_samples": true
+   }
+  },
+  "4_Rotterdam_Unif_Unit_20261130_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "4",
+    "city": "Rotterdam",
+    "regime": "Unif",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "5ee961281dc9001826818b0cf7c89b5f95b888dad3835fbc9bfe35b451283409",
+   "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+   "topology": {
+    "physical_roads": 10481,
+    "nodes": 7108,
+    "sites": 10425,
+    "ports": 18935,
+    "P_vertices": 26043,
+    "P_arcs": 39350,
+    "collisions": {
+     "loop_or_zero_length": 56,
+     "dropped_nonhost_ports": 19,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 10425,
+    "same_query_samples": true
+   }
+  },
+  "4_Rotterdam_Unif_Unit_20261131_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "4",
+    "city": "Rotterdam",
+    "regime": "Unif",
+    "cost": "Unit",
+    "seed": 20261131,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "af639d844aac976288ca5aca8f1feccab77b35e551ba288428558eaf726b0cd3",
+   "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+   "topology": {
+    "physical_roads": 10481,
+    "nodes": 7108,
+    "sites": 10425,
+    "ports": 18935,
+    "P_vertices": 26043,
+    "P_arcs": 39350,
+    "collisions": {
+     "loop_or_zero_length": 56,
+     "dropped_nonhost_ports": 19,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 10425,
+    "same_query_samples": true
+   }
+  },
+  "4_Rotterdam_Unif_Unit_20261132_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "4",
+    "city": "Rotterdam",
+    "regime": "Unif",
+    "cost": "Unit",
+    "seed": 20261132,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "361a1f166c567921245fef6520c76c47d8064716bbe59e9c6f2847922b83fd3d",
+   "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+   "topology": {
+    "physical_roads": 10481,
+    "nodes": 7108,
+    "sites": 10425,
+    "ports": 18935,
+    "P_vertices": 26043,
+    "P_arcs": 39350,
+    "collisions": {
+     "loop_or_zero_length": 56,
+     "dropped_nonhost_ports": 19,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 10425,
+    "same_query_samples": true
+   }
+  },
+  "5a_Amsterdam_Esc_Unit_20261130_20_10_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Amsterdam",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 10,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "b74ab728823b5de5140afc09662e2c111190cf8e9c448c32d25ac41bfc3a165b",
+   "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+   "topology": {
+    "physical_roads": 4963,
+    "nodes": 3241,
+    "sites": 4960,
+    "ports": 12613,
+    "P_vertices": 15854,
+    "P_arcs": 18467,
+    "collisions": {
+     "loop_or_zero_length": 3,
+     "dropped_nonhost_ports": 43,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+    "eligible_min_count": 10,
+    "max_interceptable": 10,
+    "all_site_cost": 4960,
+    "same_query_samples": true
+   }
+  },
+  "5a_Amsterdam_Esc_Unit_20261130_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Amsterdam",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "0f716613566dec6be61642c17d2725feec2e53512cb9af97c485539fa5b3ef83",
+   "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+   "topology": {
+    "physical_roads": 4963,
+    "nodes": 3241,
+    "sites": 4960,
+    "ports": 12613,
+    "P_vertices": 15854,
+    "P_arcs": 18467,
+    "collisions": {
+     "loop_or_zero_length": 3,
+     "dropped_nonhost_ports": 43,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 4960,
+    "same_query_samples": true
+   }
+  },
+  "5a_Amsterdam_Esc_Unit_20261130_20_50_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Amsterdam",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 50,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "aefd2c899d6005ea6ece3f514f3299a10916e68a0add8a5e3d23d5c5268136ab",
+   "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+   "topology": {
+    "physical_roads": 4963,
+    "nodes": 3241,
+    "sites": 4960,
+    "ports": 12613,
+    "P_vertices": 15854,
+    "P_arcs": 18467,
+    "collisions": {
+     "loop_or_zero_length": 3,
+     "dropped_nonhost_ports": 43,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+    "eligible_min_count": 50,
+    "max_interceptable": 50,
+    "all_site_cost": 4960,
+    "same_query_samples": true
+   }
+  },
+  "5a_Amsterdam_Esc_Unit_20261130_20_100_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Amsterdam",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 100,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "dbff97de414cd8af77732fde2562b98a61cb49205cc94f99c32e8012aa2c8116",
+   "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+   "topology": {
+    "physical_roads": 4963,
+    "nodes": 3241,
+    "sites": 4960,
+    "ports": 12613,
+    "P_vertices": 15854,
+    "P_arcs": 18467,
+    "collisions": {
+     "loop_or_zero_length": 3,
+     "dropped_nonhost_ports": 43,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+    "eligible_min_count": 100,
+    "max_interceptable": 100,
+    "all_site_cost": 4960,
+    "same_query_samples": true
+   }
+  },
+  "5a_Amsterdam_Esc_Unit_20261130_20_200_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Amsterdam",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 200,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "d872a5fba62db067f348d711d58e1da9335e163b10d525d5477a034445692831",
+   "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+   "topology": {
+    "physical_roads": 4963,
+    "nodes": 3241,
+    "sites": 4960,
+    "ports": 12613,
+    "P_vertices": 15854,
+    "P_arcs": 18467,
+    "collisions": {
+     "loop_or_zero_length": 3,
+     "dropped_nonhost_ports": 43,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+    "eligible_min_count": 200,
+    "max_interceptable": 200,
+    "all_site_cost": 4960,
+    "same_query_samples": true
+   }
+  },
+  "5a_Amsterdam_Prox_Unit_20261130_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Amsterdam",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "705a70e9dd5e7bd991980e7bf1ee476bec9d52532eeeb53b59655a6a6de97069",
+   "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+   "topology": {
+    "physical_roads": 4963,
+    "nodes": 3241,
+    "sites": 4960,
+    "ports": 12613,
+    "P_vertices": 15854,
+    "P_arcs": 18467,
+    "collisions": {
+     "loop_or_zero_length": 3,
+     "dropped_nonhost_ports": 43,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 4960,
+    "same_query_samples": true
+   }
+  },
+  "5a_Amsterdam_Prox_Unit_20261130_20_50_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Amsterdam",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 50,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "7a188cb2f1a98f81e628336b1c919280cd61b1bea137757130c80631727e29f3",
+   "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+   "topology": {
+    "physical_roads": 4963,
+    "nodes": 3241,
+    "sites": 4960,
+    "ports": 12613,
+    "P_vertices": 15854,
+    "P_arcs": 18467,
+    "collisions": {
+     "loop_or_zero_length": 3,
+     "dropped_nonhost_ports": 43,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+    "eligible_min_count": 50,
+    "max_interceptable": 50,
+    "all_site_cost": 4960,
+    "same_query_samples": true
+   }
+  },
+  "5a_Amsterdam_Prox_Unit_20261130_20_100_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Amsterdam",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 100,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "3c8f1ea1e73e312e9df71afd9eb14c7b39fbe6091335c3a12e543150141bedc7",
+   "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+   "topology": {
+    "physical_roads": 4963,
+    "nodes": 3241,
+    "sites": 4960,
+    "ports": 12613,
+    "P_vertices": 15854,
+    "P_arcs": 18467,
+    "collisions": {
+     "loop_or_zero_length": 3,
+     "dropped_nonhost_ports": 43,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+    "eligible_min_count": 100,
+    "max_interceptable": 100,
+    "all_site_cost": 4960,
+    "same_query_samples": true
+   }
+  },
+  "5a_Utrecht_Esc_Unit_20261130_20_10_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Utrecht",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 10,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "4c32e7ef7774a2de6a8974538f08841c579be5d5e8d6957e4e49e55dae950cf1",
+   "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+   "topology": {
+    "physical_roads": 6540,
+    "nodes": 4557,
+    "sites": 6517,
+    "ports": 10793,
+    "P_vertices": 15350,
+    "P_arcs": 25342,
+    "collisions": {
+     "loop_or_zero_length": 23,
+     "dropped_nonhost_ports": 5,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+    "eligible_min_count": 10,
+    "max_interceptable": 10,
+    "all_site_cost": 6517,
+    "same_query_samples": true
+   }
+  },
+  "5a_Utrecht_Esc_Unit_20261130_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Utrecht",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "717d372e92d226cf1f6fb84c79b109056f5bd7e1a8bb03961ffaece971c823aa",
+   "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+   "topology": {
+    "physical_roads": 6540,
+    "nodes": 4557,
+    "sites": 6517,
+    "ports": 10793,
+    "P_vertices": 15350,
+    "P_arcs": 25342,
+    "collisions": {
+     "loop_or_zero_length": 23,
+     "dropped_nonhost_ports": 5,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 6517,
+    "same_query_samples": true
+   }
+  },
+  "5a_Utrecht_Esc_Unit_20261130_20_50_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Utrecht",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 50,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "8f6cbd90d8d77043d4789858f30cb564f0d700739803209b7a6e4ae5fe1ff190",
+   "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+   "topology": {
+    "physical_roads": 6540,
+    "nodes": 4557,
+    "sites": 6517,
+    "ports": 10793,
+    "P_vertices": 15350,
+    "P_arcs": 25342,
+    "collisions": {
+     "loop_or_zero_length": 23,
+     "dropped_nonhost_ports": 5,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+    "eligible_min_count": 50,
+    "max_interceptable": 50,
+    "all_site_cost": 6517,
+    "same_query_samples": true
+   }
+  },
+  "5a_Utrecht_Esc_Unit_20261130_20_100_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Utrecht",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 100,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "4b5de3b0766378cb8bf92c644ee837a794669386aeb48954229de8cea20a4692",
+   "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+   "topology": {
+    "physical_roads": 6540,
+    "nodes": 4557,
+    "sites": 6517,
+    "ports": 10793,
+    "P_vertices": 15350,
+    "P_arcs": 25342,
+    "collisions": {
+     "loop_or_zero_length": 23,
+     "dropped_nonhost_ports": 5,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+    "eligible_min_count": 100,
+    "max_interceptable": 100,
+    "all_site_cost": 6517,
+    "same_query_samples": true
+   }
+  },
+  "5a_Utrecht_Esc_Unit_20261130_20_200_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Utrecht",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 200,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "0a4c3081358f79d86257ebf645a3fd337beb1a67f3be9b270de12d618ccdca64",
+   "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+   "topology": {
+    "physical_roads": 6540,
+    "nodes": 4557,
+    "sites": 6517,
+    "ports": 10793,
+    "P_vertices": 15350,
+    "P_arcs": 25342,
+    "collisions": {
+     "loop_or_zero_length": 23,
+     "dropped_nonhost_ports": 5,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+    "eligible_min_count": 200,
+    "max_interceptable": 200,
+    "all_site_cost": 6517,
+    "same_query_samples": true
+   }
+  },
+  "5a_Utrecht_Prox_Unit_20261130_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Utrecht",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "7fb118e2e63d4920a42ec4aa1c8a346289ac10986c2109c2fde2d3786ebd1def",
+   "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+   "topology": {
+    "physical_roads": 6540,
+    "nodes": 4557,
+    "sites": 6517,
+    "ports": 10793,
+    "P_vertices": 15350,
+    "P_arcs": 25342,
+    "collisions": {
+     "loop_or_zero_length": 23,
+     "dropped_nonhost_ports": 5,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 6517,
+    "same_query_samples": true
+   }
+  },
+  "5a_Utrecht_Prox_Unit_20261130_20_50_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Utrecht",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 50,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "4aa126964c4c6db8dacc969e1e76b9ae0aaf1270779c51a512146c116459c568",
+   "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+   "topology": {
+    "physical_roads": 6540,
+    "nodes": 4557,
+    "sites": 6517,
+    "ports": 10793,
+    "P_vertices": 15350,
+    "P_arcs": 25342,
+    "collisions": {
+     "loop_or_zero_length": 23,
+     "dropped_nonhost_ports": 5,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+    "eligible_min_count": 50,
+    "max_interceptable": 50,
+    "all_site_cost": 6517,
+    "same_query_samples": true
+   }
+  },
+  "5a_Utrecht_Prox_Unit_20261130_20_100_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Utrecht",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 100,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "5b04931b485103df55cb62f0bb4a50a2954965b0da61ffe6a42201023bd0ce4b",
+   "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+   "topology": {
+    "physical_roads": 6540,
+    "nodes": 4557,
+    "sites": 6517,
+    "ports": 10793,
+    "P_vertices": 15350,
+    "P_arcs": 25342,
+    "collisions": {
+     "loop_or_zero_length": 23,
+     "dropped_nonhost_ports": 5,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+    "eligible_min_count": 100,
+    "max_interceptable": 100,
+    "all_site_cost": 6517,
+    "same_query_samples": true
+   }
+  },
+  "5a_Rotterdam_Esc_Unit_20261130_20_10_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Rotterdam",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 10,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "b67aa45b45d072dd9c80ce236fcc4d627eeadf0df0e7fa1561a7c5838f2407f4",
+   "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+   "topology": {
+    "physical_roads": 10481,
+    "nodes": 7108,
+    "sites": 10425,
+    "ports": 18935,
+    "P_vertices": 26043,
+    "P_arcs": 39350,
+    "collisions": {
+     "loop_or_zero_length": 56,
+     "dropped_nonhost_ports": 19,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+    "eligible_min_count": 10,
+    "max_interceptable": 10,
+    "all_site_cost": 10425,
+    "same_query_samples": true
+   }
+  },
+  "5a_Rotterdam_Esc_Unit_20261130_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Rotterdam",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "44d45e02207b4adf84d7aadd2d00875ee2afb2ac03b4b325c38ebea303204f75",
+   "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+   "topology": {
+    "physical_roads": 10481,
+    "nodes": 7108,
+    "sites": 10425,
+    "ports": 18935,
+    "P_vertices": 26043,
+    "P_arcs": 39350,
+    "collisions": {
+     "loop_or_zero_length": 56,
+     "dropped_nonhost_ports": 19,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 10425,
+    "same_query_samples": true
+   }
+  },
+  "5a_Rotterdam_Esc_Unit_20261130_20_50_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Rotterdam",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 50,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "2d3691195ddaaac81a7c7296cc0e47b9dc31b6dbb555cbe8ffb9870a5fcc81f5",
+   "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+   "topology": {
+    "physical_roads": 10481,
+    "nodes": 7108,
+    "sites": 10425,
+    "ports": 18935,
+    "P_vertices": 26043,
+    "P_arcs": 39350,
+    "collisions": {
+     "loop_or_zero_length": 56,
+     "dropped_nonhost_ports": 19,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+    "eligible_min_count": 50,
+    "max_interceptable": 50,
+    "all_site_cost": 10425,
+    "same_query_samples": true
+   }
+  },
+  "5a_Rotterdam_Esc_Unit_20261130_20_100_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Rotterdam",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 100,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "a44c557236bf41149e3cf152f355849afcd6b1c0afda9fc66f68417580f9ab34",
+   "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+   "topology": {
+    "physical_roads": 10481,
+    "nodes": 7108,
+    "sites": 10425,
+    "ports": 18935,
+    "P_vertices": 26043,
+    "P_arcs": 39350,
+    "collisions": {
+     "loop_or_zero_length": 56,
+     "dropped_nonhost_ports": 19,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+    "eligible_min_count": 100,
+    "max_interceptable": 100,
+    "all_site_cost": 10425,
+    "same_query_samples": true
+   }
+  },
+  "5a_Rotterdam_Esc_Unit_20261130_20_200_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Rotterdam",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 200,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "df56b010f31073cba6d2b41556546709d6ca919981ab8435ce0966ef0c8cc5fb",
+   "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+   "topology": {
+    "physical_roads": 10481,
+    "nodes": 7108,
+    "sites": 10425,
+    "ports": 18935,
+    "P_vertices": 26043,
+    "P_arcs": 39350,
+    "collisions": {
+     "loop_or_zero_length": 56,
+     "dropped_nonhost_ports": 19,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+    "eligible_min_count": 200,
+    "max_interceptable": 200,
+    "all_site_cost": 10425,
+    "same_query_samples": true
+   }
+  },
+  "5a_Rotterdam_Prox_Unit_20261130_20_25_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Rotterdam",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "cc1c432fff6781980085f963aa9c2945edcee7433efc2cdb44215c3aa59c1db0",
+   "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+   "topology": {
+    "physical_roads": 10481,
+    "nodes": 7108,
+    "sites": 10425,
+    "ports": 18935,
+    "P_vertices": 26043,
+    "P_arcs": 39350,
+    "collisions": {
+     "loop_or_zero_length": 56,
+     "dropped_nonhost_ports": 19,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+    "eligible_min_count": 25,
+    "max_interceptable": 25,
+    "all_site_cost": 10425,
+    "same_query_samples": true
+   }
+  },
+  "5a_Rotterdam_Prox_Unit_20261130_20_50_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Rotterdam",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 50,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "829f3472ca33c14863ba2cd33fa8fd0cf865cd35b943d6e3a5d530e230be6ae7",
+   "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+   "topology": {
+    "physical_roads": 10481,
+    "nodes": 7108,
+    "sites": 10425,
+    "ports": 18935,
+    "P_vertices": 26043,
+    "P_arcs": 39350,
+    "collisions": {
+     "loop_or_zero_length": 56,
+     "dropped_nonhost_ports": 19,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+    "eligible_min_count": 50,
+    "max_interceptable": 50,
+    "all_site_cost": 10425,
+    "same_query_samples": true
+   }
+  },
+  "5a_Rotterdam_Prox_Unit_20261130_20_100_0.5_None_None_None": {
+   "spec": {
+    "part": "5a",
+    "city": "Rotterdam",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 100,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": null,
+    "avg_ports": null
+   },
+   "od_sha256": "2b2275c7ab623ac52b780a52873040ab61777fbf68c1b0aad80084b1fecf9164",
+   "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+   "topology": {
+    "physical_roads": 10481,
+    "nodes": 7108,
+    "sites": 10425,
+    "ports": 18935,
+    "P_vertices": 26043,
+    "P_arcs": 39350,
+    "collisions": {
+     "loop_or_zero_length": 56,
+     "dropped_nonhost_ports": 19,
+     "too_few_after_resolution": 0
+    },
+    "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+    "eligible_min_count": 100,
+    "max_interceptable": 100,
+    "all_site_cost": 10425,
+    "same_query_samples": true
+   }
+  },
+  "5b_phase_Grid_Esc_Hetero_20261130_20_25_0.5_None_20_1": {
+   "spec": {
+    "part": "5b_phase",
+    "city": "Grid",
+    "regime": "Esc",
+    "cost": "Hetero",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": 20,
+    "avg_ports": 1
+   },
+   "od_sha256": "5bab04629be68c538cd0ec7f16073e8d46819ec05b75490e9bab19b0779a508b",
+   "costs_sha256": "1dfe714415472b674eb2c411a138dbca949249ed7e1c9e94bcbaf1ec47a928ef",
+   "topology": {
+    "sites": 760,
+    "ports": 760,
+    "nodes": 400,
+    "P_vertices": 1160,
+    "P_arcs": 2608,
+    "all_site_cost": 4242,
+    "site_density": 1.0
+   }
+  },
+  "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_1": {
+   "spec": {
+    "part": "5b_phase",
+    "city": "Grid",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": 20,
+    "avg_ports": 1
+   },
+   "od_sha256": "fb44399f24f73c2d4257a21f1ede6db9d2e91d9797992e18e69928ec6fdf1727",
+   "costs_sha256": "155641cfec7b5ccc439e576bfd3fc58067383f5add5d911c62665c6a58ffbb06",
+   "topology": {
+    "sites": 760,
+    "ports": 760,
+    "nodes": 400,
+    "P_vertices": 1160,
+    "P_arcs": 2608,
+    "all_site_cost": 760,
+    "site_density": 1.0
+   }
+  },
+  "5b_phase_Grid_Esc_Hetero_20261130_20_25_0.5_None_20_2": {
+   "spec": {
+    "part": "5b_phase",
+    "city": "Grid",
+    "regime": "Esc",
+    "cost": "Hetero",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": 20,
+    "avg_ports": 2
+   },
+   "od_sha256": "5bab04629be68c538cd0ec7f16073e8d46819ec05b75490e9bab19b0779a508b",
+   "costs_sha256": "1dfe714415472b674eb2c411a138dbca949249ed7e1c9e94bcbaf1ec47a928ef",
+   "topology": {
+    "sites": 760,
+    "ports": 1520,
+    "nodes": 400,
+    "P_vertices": 1920,
+    "P_arcs": 3911,
+    "all_site_cost": 4242,
+    "site_density": 1.0
+   }
+  },
+  "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_2": {
+   "spec": {
+    "part": "5b_phase",
+    "city": "Grid",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": 20,
+    "avg_ports": 2
+   },
+   "od_sha256": "fb44399f24f73c2d4257a21f1ede6db9d2e91d9797992e18e69928ec6fdf1727",
+   "costs_sha256": "155641cfec7b5ccc439e576bfd3fc58067383f5add5d911c62665c6a58ffbb06",
+   "topology": {
+    "sites": 760,
+    "ports": 1520,
+    "nodes": 400,
+    "P_vertices": 1920,
+    "P_arcs": 3911,
+    "all_site_cost": 760,
+    "site_density": 1.0
+   }
+  },
+  "5b_phase_Grid_Esc_Hetero_20261130_20_25_0.5_None_20_3": {
+   "spec": {
+    "part": "5b_phase",
+    "city": "Grid",
+    "regime": "Esc",
+    "cost": "Hetero",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": 20,
+    "avg_ports": 3
+   },
+   "od_sha256": "5bab04629be68c538cd0ec7f16073e8d46819ec05b75490e9bab19b0779a508b",
+   "costs_sha256": "1dfe714415472b674eb2c411a138dbca949249ed7e1c9e94bcbaf1ec47a928ef",
+   "topology": {
+    "sites": 760,
+    "ports": 2280,
+    "nodes": 400,
+    "P_vertices": 2680,
+    "P_arcs": 5218,
+    "all_site_cost": 4242,
+    "site_density": 1.0
+   }
+  },
+  "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_3": {
+   "spec": {
+    "part": "5b_phase",
+    "city": "Grid",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": 20,
+    "avg_ports": 3
+   },
+   "od_sha256": "fb44399f24f73c2d4257a21f1ede6db9d2e91d9797992e18e69928ec6fdf1727",
+   "costs_sha256": "155641cfec7b5ccc439e576bfd3fc58067383f5add5d911c62665c6a58ffbb06",
+   "topology": {
+    "sites": 760,
+    "ports": 2280,
+    "nodes": 400,
+    "P_vertices": 2680,
+    "P_arcs": 5218,
+    "all_site_cost": 760,
+    "site_density": 1.0
+   }
+  },
+  "5b_phase_Grid_Esc_Hetero_20261130_20_25_0.5_None_20_4": {
+   "spec": {
+    "part": "5b_phase",
+    "city": "Grid",
+    "regime": "Esc",
+    "cost": "Hetero",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": 20,
+    "avg_ports": 4
+   },
+   "od_sha256": "5bab04629be68c538cd0ec7f16073e8d46819ec05b75490e9bab19b0779a508b",
+   "costs_sha256": "1dfe714415472b674eb2c411a138dbca949249ed7e1c9e94bcbaf1ec47a928ef",
+   "topology": {
+    "sites": 760,
+    "ports": 3040,
+    "nodes": 400,
+    "P_vertices": 3440,
+    "P_arcs": 6530,
+    "all_site_cost": 4242,
+    "site_density": 1.0
+   }
+  },
+  "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_4": {
+   "spec": {
+    "part": "5b_phase",
+    "city": "Grid",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": 20,
+    "avg_ports": 4
+   },
+   "od_sha256": "fb44399f24f73c2d4257a21f1ede6db9d2e91d9797992e18e69928ec6fdf1727",
+   "costs_sha256": "155641cfec7b5ccc439e576bfd3fc58067383f5add5d911c62665c6a58ffbb06",
+   "topology": {
+    "sites": 760,
+    "ports": 3040,
+    "nodes": 400,
+    "P_vertices": 3440,
+    "P_arcs": 6530,
+    "all_site_cost": 760,
+    "site_density": 1.0
+   }
+  },
+  "5b_phase_Grid_Esc_Hetero_20261130_20_25_0.5_None_20_6": {
+   "spec": {
+    "part": "5b_phase",
+    "city": "Grid",
+    "regime": "Esc",
+    "cost": "Hetero",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": 20,
+    "avg_ports": 6
+   },
+   "od_sha256": "5bab04629be68c538cd0ec7f16073e8d46819ec05b75490e9bab19b0779a508b",
+   "costs_sha256": "1dfe714415472b674eb2c411a138dbca949249ed7e1c9e94bcbaf1ec47a928ef",
+   "topology": {
+    "sites": 760,
+    "ports": 4560,
+    "nodes": 400,
+    "P_vertices": 4960,
+    "P_arcs": 9102,
+    "all_site_cost": 4242,
+    "site_density": 1.0
+   }
+  },
+  "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_6": {
+   "spec": {
+    "part": "5b_phase",
+    "city": "Grid",
+    "regime": "Prox",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": 20,
+    "avg_ports": 6
+   },
+   "od_sha256": "fb44399f24f73c2d4257a21f1ede6db9d2e91d9797992e18e69928ec6fdf1727",
+   "costs_sha256": "155641cfec7b5ccc439e576bfd3fc58067383f5add5d911c62665c6a58ffbb06",
+   "topology": {
+    "sites": 760,
+    "ports": 4560,
+    "nodes": 400,
+    "P_vertices": 4960,
+    "P_arcs": 9102,
+    "all_site_cost": 760,
+    "site_density": 1.0
+   }
+  },
+  "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_20_3": {
+   "spec": {
+    "part": "5b_size",
+    "city": "Grid",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": 20,
+    "avg_ports": 3
+   },
+   "od_sha256": "5bab04629be68c538cd0ec7f16073e8d46819ec05b75490e9bab19b0779a508b",
+   "costs_sha256": "155641cfec7b5ccc439e576bfd3fc58067383f5add5d911c62665c6a58ffbb06",
+   "topology": {
+    "sites": 760,
+    "ports": 2280,
+    "nodes": 400,
+    "P_vertices": 2680,
+    "P_arcs": 5218,
+    "all_site_cost": 760,
+    "site_density": 1.0
+   }
+  },
+  "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_30_3": {
+   "spec": {
+    "part": "5b_size",
+    "city": "Grid",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": 30,
+    "avg_ports": 3
+   },
+   "od_sha256": "7bacd1edbcbb7ea8dc2c1bf9168087a869b06a63643a7f62bde0333ecafc22f4",
+   "costs_sha256": "3edfe0740cab9acfc9c4f19a92fb39da7b499d6a28caeb54ebb0891512c1524f",
+   "topology": {
+    "sites": 1740,
+    "ports": 5220,
+    "nodes": 900,
+    "P_vertices": 6120,
+    "P_arcs": 11917,
+    "all_site_cost": 1740,
+    "site_density": 1.0
+   }
+  },
+  "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_40_3": {
+   "spec": {
+    "part": "5b_size",
+    "city": "Grid",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": 40,
+    "avg_ports": 3
+   },
+   "od_sha256": "9d8ae35fde40e395828a4c8c54d244557b2ee1e0489148207b11161f037c8081",
+   "costs_sha256": "5148d3775c7128576059a2d1f64ef74062051d31941a223f37e1f9ad06d91976",
+   "topology": {
+    "sites": 3120,
+    "ports": 9360,
+    "nodes": 1600,
+    "P_vertices": 10960,
+    "P_arcs": 21351,
+    "all_site_cost": 3120,
+    "site_density": 1.0
+   }
+  },
+  "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_50_3": {
+   "spec": {
+    "part": "5b_size",
+    "city": "Grid",
+    "regime": "Esc",
+    "cost": "Unit",
+    "seed": 20261130,
+    "radius": 20,
+    "queries": 25,
+    "ratio": 0.5,
+    "fixed": null,
+    "grid_n": 50,
+    "avg_ports": 3
+   },
+   "od_sha256": "13ec1b077e67f94fcdb72c8640c426db65eb71eeef275d5296eab371a48b4ac5",
+   "costs_sha256": "6215da11b51dc5211c489545ce693ba29a8b860c9490348114fa2fccbb5c76fe",
+   "topology": {
+    "sites": 4900,
+    "ports": 14700,
+    "nodes": 2500,
+    "P_vertices": 17200,
+    "P_arcs": 33475,
+    "all_site_cost": 4900,
+    "site_density": 1.0
+   }
+  }
+ }
+}

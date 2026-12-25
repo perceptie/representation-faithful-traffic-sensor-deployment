@@ -1,0 +1,53 @@
+{
+  "cities": {
+    "Amsterdam": {
+      "filename": "Amsterdam.graph.graphml",
+      "bytes": 4441214,
+      "sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+      "source": "van Droffelaar et al. (2025) CoarseningFIP public OSM repository (commit eb6cffa47ffe7701bc5a32008bc92141d18ad5ca)",
+      "network_scope": "motorway/primary/secondary regional arterial network"
+    },
+    "Winterswijk": {
+      "filename": "Winterswijk.graph.graphml",
+      "bytes": 3602889,
+      "sha256": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+      "source": "van Droffelaar et al. (2025) CoarseningFIP public OSM repository (commit eb6cffa47ffe7701bc5a32008bc92141d18ad5ca)",
+      "network_scope": "urban road network"
+    },
+    "Manhattan": {
+      "filename": "Manhattan.graph.graphml",
+      "bytes": 6301500,
+      "sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+      "source": "van Droffelaar et al. (2025) CoarseningFIP public OSM repository (commit eb6cffa47ffe7701bc5a32008bc92141d18ad5ca)",
+      "network_scope": "urban road network"
+    },
+    "Rotterdam": {
+      "filename": "Rotterdam.graph.graphml",
+      "bytes": 10285220,
+      "sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+      "source": "van Droffelaar et al. (2025) CoarseningFIP public OSM repository (commit eb6cffa47ffe7701bc5a32008bc92141d18ad5ca)",
+      "network_scope": "urban road network"
+    },
+    "Utrecht": {
+      "filename": "Utrecht.graph.graphml",
+      "bytes": 6749105,
+      "sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+      "source": "van Droffelaar et al. (2025) CoarseningFIP public OSM repository (commit eb6cffa47ffe7701bc5a32008bc92141d18ad5ca)",
+      "network_scope": "urban road network"
+    }
+  },
+  "cohorts": {
+    "Amsterdam": {
+      "sha256": "36f7199fa5c5e2e4b58855112bbdf0a45ecc6040860b29f92e47c92a46ce068e",
+      "epsg": 32631,
+      "original_sites": 1984,
+      "cohort_mm_sha256": "261f2cd8c47d47536e9990b66a339aad81dc98a7d8c0e14820f8adf26d9c3975"
+    },
+    "Winterswijk": {
+      "sha256": "cf32d9a36fd636c99c8b66c1c64373ee92093dceadceff38b6a9328e057e5012",
+      "epsg": 32632,
+      "original_sites": 150,
+      "cohort_mm_sha256": "35841ec72c6a467ddd161be38df485d639c2af59d13b340b0aedc0059dc8fbb5"
+    }
+  }
+}

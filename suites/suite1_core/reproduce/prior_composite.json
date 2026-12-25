@@ -1,0 +1,3492 @@
+{
+ "equal": {
+  "2_Amsterdam_Esc_Hetero_20261130_20_25_0.25_None_None_None": {
+   "Phi_P": 10,
+   "Phi_Q": 10,
+   "budget": 2
+  },
+  "2_Amsterdam_Esc_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 14,
+   "Phi_Q": 14,
+   "budget": 4
+  },
+  "2_Amsterdam_Esc_Hetero_20261130_20_25_0.75_None_None_None": {
+   "Phi_P": 22,
+   "Phi_Q": 22,
+   "budget": 7
+  },
+  "2_Amsterdam_Esc_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 16,
+   "Phi_Q": 16,
+   "budget": 4
+  },
+  "2_Amsterdam_Esc_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 12,
+   "Phi_Q": 12,
+   "budget": 2
+  },
+  "2_Amsterdam_Esc_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 15,
+   "Phi_Q": 15,
+   "budget": 3
+  },
+  "2_Amsterdam_Esc_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 20,
+   "Phi_Q": 20,
+   "budget": 3
+  },
+  "2_Amsterdam_Esc_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 13,
+   "Phi_Q": 13,
+   "budget": 2
+  },
+  "2_Amsterdam_Prox_Unit_20261130_20_25_0.25_None_None_None": {
+   "Phi_P": 10,
+   "Phi_Q": 7,
+   "budget": 6
+  },
+  "2_Amsterdam_Prox_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 16,
+   "Phi_Q": 13,
+   "budget": 12
+  },
+  "2_Amsterdam_Prox_Unit_20261130_20_25_0.75_None_None_None": {
+   "Phi_P": 21,
+   "Phi_Q": 18,
+   "budget": 17
+  },
+  "2_Amsterdam_Prox_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 15,
+   "Phi_Q": 14,
+   "budget": 13
+  },
+  "2_Amsterdam_Prox_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 14,
+   "Phi_Q": 13,
+   "budget": 12
+  },
+  "2_Amsterdam_Unif_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 14,
+   "Phi_Q": 13,
+   "budget": 9
+  },
+  "2_Amsterdam_Unif_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 17,
+   "Phi_Q": 17,
+   "budget": 8
+  },
+  "2_Amsterdam_Unif_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 16,
+   "Phi_Q": 16,
+   "budget": 8
+  },
+  "2_Manhattan_Esc_Hetero_20261130_20_25_0.25_None_None_None": {
+   "Phi_P": 2,
+   "Phi_Q": 2,
+   "budget": 2
+  },
+  "2_Manhattan_Esc_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 3,
+   "Phi_Q": 3,
+   "budget": 4
+  },
+  "2_Manhattan_Esc_Hetero_20261130_20_25_0.75_None_None_None": {
+   "Phi_P": null,
+   "Phi_Q": null,
+   "budget": 6
+  },
+  "2_Manhattan_Esc_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": null,
+   "Phi_Q": 5,
+   "budget": 6
+  },
+  "2_Manhattan_Esc_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 9,
+   "Phi_Q": 9,
+   "budget": 8
+  },
+  "2_Manhattan_Esc_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": null,
+   "Phi_Q": null,
+   "budget": 2
+  },
+  "2_Manhattan_Esc_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 5,
+   "Phi_Q": 5,
+   "budget": 2
+  },
+  "2_Manhattan_Esc_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": null,
+   "Phi_Q": null,
+   "budget": 3
+  },
+  "2_Manhattan_Prox_Unit_20261130_20_25_0.25_None_None_None": {
+   "Phi_P": 9,
+   "Phi_Q": 9,
+   "budget": 9
+  },
+  "2_Manhattan_Prox_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 15,
+   "Phi_Q": 15,
+   "budget": 18
+  },
+  "2_Manhattan_Prox_Unit_20261130_20_25_0.75_None_None_None": {
+   "Phi_P": 20,
+   "Phi_Q": 20,
+   "budget": 28
+  },
+  "2_Manhattan_Prox_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 15,
+   "Phi_Q": 15,
+   "budget": 19
+  },
+  "2_Manhattan_Prox_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 15,
+   "Phi_Q": 15,
+   "budget": 20
+  },
+  "2_Manhattan_Unif_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 14,
+   "Phi_Q": 14,
+   "budget": 12
+  },
+  "2_Manhattan_Unif_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 17,
+   "Phi_Q": 17,
+   "budget": 15
+  },
+  "2_Manhattan_Unif_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 15,
+   "Phi_Q": 15,
+   "budget": 16
+  },
+  "2_Rotterdam_Esc_Hetero_20261130_20_25_0.25_None_None_None": {
+   "Phi_P": 7,
+   "Phi_Q": 1,
+   "budget": 2
+  },
+  "2_Rotterdam_Esc_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 20,
+   "Phi_Q": 20,
+   "budget": 4
+  },
+  "2_Rotterdam_Esc_Hetero_20261130_20_25_0.75_None_None_None": {
+   "Phi_P": 23,
+   "Phi_Q": 21,
+   "budget": 7
+  },
+  "2_Rotterdam_Esc_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 12,
+   "Phi_Q": 5,
+   "budget": 2
+  },
+  "2_Rotterdam_Esc_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 18,
+   "Phi_Q": 14,
+   "budget": 4
+  },
+  "2_Rotterdam_Esc_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 22,
+   "Phi_Q": 20,
+   "budget": 3
+  },
+  "2_Rotterdam_Esc_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 24,
+   "Phi_Q": 11,
+   "budget": 2
+  },
+  "2_Rotterdam_Esc_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 18,
+   "Phi_Q": 11,
+   "budget": 2
+  },
+  "2_Rotterdam_Prox_Unit_20261130_20_25_0.25_None_None_None": {
+   "Phi_P": 8,
+   "Phi_Q": 8,
+   "budget": 8
+  },
+  "2_Rotterdam_Prox_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 16,
+   "Phi_Q": 14,
+   "budget": 16
+  },
+  "2_Rotterdam_Prox_Unit_20261130_20_25_0.75_None_None_None": {
+   "Phi_P": 21,
+   "Phi_Q": 19,
+   "budget": 25
+  },
+  "2_Rotterdam_Prox_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 16,
+   "Phi_Q": 14,
+   "budget": 16
+  },
+  "2_Rotterdam_Prox_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 16,
+   "Phi_Q": 16,
+   "budget": 16
+  },
+  "2_Rotterdam_Unif_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 15,
+   "Phi_Q": 15,
+   "budget": 13
+  },
+  "2_Rotterdam_Unif_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 15,
+   "Phi_Q": 15,
+   "budget": 11
+  },
+  "2_Rotterdam_Unif_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 15,
+   "Phi_Q": 15,
+   "budget": 11
+  },
+  "2_Utrecht_Esc_Hetero_20261130_20_25_0.25_None_None_None": {
+   "Phi_P": 7,
+   "Phi_Q": 6,
+   "budget": 3
+  },
+  "2_Utrecht_Esc_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 19,
+   "Phi_Q": 16,
+   "budget": 6
+  },
+  "2_Utrecht_Esc_Hetero_20261130_20_25_0.75_None_None_None": {
+   "Phi_P": 23,
+   "Phi_Q": 22,
+   "budget": 10
+  },
+  "2_Utrecht_Esc_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 20,
+   "Phi_Q": 15,
+   "budget": 6
+  },
+  "2_Utrecht_Esc_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 21,
+   "Phi_Q": 20,
+   "budget": 10
+  },
+  "2_Utrecht_Esc_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 19,
+   "Phi_Q": 19,
+   "budget": 4
+  },
+  "2_Utrecht_Esc_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 22,
+   "Phi_Q": 22,
+   "budget": 4
+  },
+  "2_Utrecht_Esc_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 19,
+   "Phi_Q": 18,
+   "budget": 4
+  },
+  "2_Utrecht_Prox_Unit_20261130_20_25_0.25_None_None_None": {
+   "Phi_P": 7,
+   "Phi_Q": 7,
+   "budget": 7
+  },
+  "2_Utrecht_Prox_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 14,
+   "Phi_Q": 14,
+   "budget": 14
+  },
+  "2_Utrecht_Prox_Unit_20261130_20_25_0.75_None_None_None": {
+   "Phi_P": 20,
+   "Phi_Q": 19,
+   "budget": 20
+  },
+  "2_Utrecht_Prox_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 17,
+   "Phi_Q": 17,
+   "budget": 16
+  },
+  "2_Utrecht_Prox_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 16,
+   "Phi_Q": 15,
+   "budget": 16
+  },
+  "2_Utrecht_Unif_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 14,
+   "Phi_Q": 14,
+   "budget": 8
+  },
+  "2_Utrecht_Unif_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 14,
+   "Phi_Q": 13,
+   "budget": 10
+  },
+  "2_Utrecht_Unif_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 17,
+   "Phi_Q": 16,
+   "budget": 10
+  },
+  "2_Winterswijk_Esc_Hetero_20261130_20_25_0.25_None_None_None": {
+   "Phi_P": 21,
+   "Phi_Q": 21,
+   "budget": 3
+  },
+  "2_Winterswijk_Esc_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 23,
+   "Phi_Q": 22,
+   "budget": 6
+  },
+  "2_Winterswijk_Esc_Hetero_20261130_20_25_0.75_None_None_None": {
+   "Phi_P": 23,
+   "Phi_Q": 23,
+   "budget": 8
+  },
+  "2_Winterswijk_Esc_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 18,
+   "Phi_Q": 18,
+   "budget": 2
+  },
+  "2_Winterswijk_Esc_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 20,
+   "Phi_Q": 20,
+   "budget": 5
+  },
+  "2_Winterswijk_Esc_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 21,
+   "Phi_Q": 21,
+   "budget": 2
+  },
+  "2_Winterswijk_Esc_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 18,
+   "Phi_Q": 18,
+   "budget": 1
+  },
+  "2_Winterswijk_Esc_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 21,
+   "Phi_Q": 21,
+   "budget": 2
+  },
+  "2_Winterswijk_Prox_Unit_20261130_20_25_0.25_None_None_None": {
+   "Phi_P": 8,
+   "Phi_Q": 8,
+   "budget": 6
+  },
+  "2_Winterswijk_Prox_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 14,
+   "Phi_Q": 14,
+   "budget": 12
+  },
+  "2_Winterswijk_Prox_Unit_20261130_20_25_0.75_None_None_None": {
+   "Phi_P": 21,
+   "Phi_Q": 21,
+   "budget": 17
+  },
+  "2_Winterswijk_Prox_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 15,
+   "Phi_Q": 15,
+   "budget": 13
+  },
+  "2_Winterswijk_Prox_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 15,
+   "Phi_Q": 15,
+   "budget": 11
+  },
+  "2_Winterswijk_Unif_Unit_20261130_20_25_0.5_None_None_None": {
+   "Phi_P": 19,
+   "Phi_Q": 18,
+   "budget": 8
+  },
+  "2_Winterswijk_Unif_Unit_20261131_20_25_0.5_None_None_None": {
+   "Phi_P": 19,
+   "Phi_Q": 19,
+   "budget": 7
+  },
+  "2_Winterswijk_Unif_Unit_20261132_20_25_0.5_None_None_None": {
+   "Phi_P": 21,
+   "Phi_Q": 20,
+   "budget": 6
+  }
+ },
+ "composite_cost": {
+  "case": "1_Manhattan_Unif_Unit_20261132_20_25_0.5_None_None_None",
+  "value": 33
+ },
+ "deterministic_replays": {
+  "1_Winterswijk_Unif_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 52,
+    "cost": 52,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "9379528bb8ba3898e1d113c6662552defb515eec7dcc6804e18b414d722e09c5"
+   },
+   "OD-Freq": {
+    "n_selected": 28,
+    "cost": 28,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "40b7a77752ee68e0f370197d0b60243188a9288429e027128b62b53d82026680"
+   },
+   "PACE-Greedy": {
+    "n_selected": 23,
+    "cost": 23,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "fcc66d6bd745a11b9953d181d30c3da1310d3382ed63d9a0d4e2db7d7892f343"
+   },
+   "Port-Split": {
+    "n_selected": 22,
+    "cost": 22,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "7bd742a10c1f8bc17cd2e0030c2317b313b867cc9592bfbdc0c398c44c5605af"
+   }
+  },
+  "1_Winterswijk_Unif_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 23,
+    "cost": 23,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "374fb9fc8ec393709f610a50a2e95e38839d543d23acac41211a892de208951f"
+   },
+   "OD-Freq": {
+    "n_selected": 27,
+    "cost": 27,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c98a68e40d7f45394a932c1012e3b68f0604512f2f814e4c12b70dd776345def"
+   },
+   "PACE-Greedy": {
+    "n_selected": 26,
+    "cost": 26,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "f9da4e16c9b6541057709dd1930460f58bea50bc207f77912c601e21e0229b72"
+   },
+   "Port-Split": {
+    "n_selected": 25,
+    "cost": 25,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "03d1fd5c0037af72b562e3abf0fcb36ce5bbe0fceb4b946a37869deed29623b8"
+   }
+  },
+  "1_Winterswijk_Unif_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 36,
+    "cost": 36,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "cd123cc1895dfcb78af2abe7b3f33c2fe7caded47b9125ffccf0d67b2bfb8be5"
+   },
+   "OD-Freq": {
+    "n_selected": 25,
+    "cost": 25,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "785a4da3dc891055adf79e3904e35c29cb43c58090eb037a6a6a86ef56fb61d4"
+   },
+   "PACE-Greedy": {
+    "n_selected": 14,
+    "cost": 14,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "56f07536a01066581a7d1b8438d711c9efa7bf365fdd55efbf05dd351f70c83b"
+   },
+   "Port-Split": {
+    "n_selected": 18,
+    "cost": 18,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "a555d64207a5f7bf100aff06bf21595fbacf14bcee9a5ebde6cf50297434d57a"
+   }
+  },
+  "1_Winterswijk_Esc_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 14,
+    "cost": 14,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c24699223d66c4165a994eab69cb49b9698bf290a68a47fe6f0bffe37777c598"
+   },
+   "OD-Freq": {
+    "n_selected": 10,
+    "cost": 10,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "af9fe8cc0bc58c3636bfd533524ed578ae350e9f9403f1cbe672b7b45504d91b"
+   },
+   "PACE-Greedy": {
+    "n_selected": 8,
+    "cost": 8,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "ea097593dcad8dbb70b13d57761db2887fce096296c66f95cc819cfa4397c1ab"
+   },
+   "Port-Split": {
+    "n_selected": 5,
+    "cost": 5,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "7c12077488c450e4e760005c2ef265703ef05f5cb53d82aa2a30bb7708fbe82d"
+   }
+  },
+  "1_Winterswijk_Esc_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 23,
+    "cost": 23,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "93cbb6ec47a64e1db202440d4b604eb104f466ef732cb6ad400f4ccadbc78928"
+   },
+   "OD-Freq": {
+    "n_selected": 5,
+    "cost": 5,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "604e668af15ffaca21d7a83d9480db5c493b7767417bebff079ee0d10656184f"
+   },
+   "PACE-Greedy": {
+    "n_selected": 2,
+    "cost": 2,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "87b1ded7b24e910c631e1d2bf5615a61d1c13c215058d39f0800c396d3c030a0"
+   },
+   "Port-Split": {
+    "n_selected": 2,
+    "cost": 2,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "48084fcb77127afc688262577ded5ef336ccbfdb464a8f72afe2d9882c033291"
+   }
+  },
+  "1_Winterswijk_Esc_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 14,
+    "cost": 14,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c24699223d66c4165a994eab69cb49b9698bf290a68a47fe6f0bffe37777c598"
+   },
+   "OD-Freq": {
+    "n_selected": 16,
+    "cost": 16,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "182a943f1ceab8bc37e7b10a51aec9143b447ae752f0ce50cf5db63ef117acde"
+   },
+   "PACE-Greedy": {
+    "n_selected": 13,
+    "cost": 13,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "ceb0397fd7329426e35f421f9ca3cc262a3cba3153d9e54cbee48e5d8bcb505b"
+   },
+   "Port-Split": {
+    "n_selected": 5,
+    "cost": 5,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "b8f61ab0242a6b4f36d170052b32708c30da9e035324e765f432d31c548a365c"
+   }
+  },
+  "1_Winterswijk_Prox_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 62,
+    "cost": 62,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "385fe3750507f13627a9bd77996fd9994739154bda2fb79a504c4289f4a02805"
+   },
+   "OD-Freq": {
+    "n_selected": 45,
+    "cost": 45,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "2028c03fb5a4ba704eed29ccda00646eff68bfc35b0cd4f5140db650c4eb41a9"
+   },
+   "PACE-Greedy": {
+    "n_selected": 42,
+    "cost": 42,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "06c5999dc28e9b53e510e39f661a78add90c58843464911137766ac4d0e0b8b2"
+   },
+   "Port-Split": {
+    "n_selected": 35,
+    "cost": 35,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "cccecc797cd83b1e3d8d9ea4e7cd68c16be36d979ef73380db7e95ec44d912a9"
+   }
+  },
+  "1_Winterswijk_Prox_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 48,
+    "cost": 48,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "df7e96bc3f8712b19c7cdc19c45b627cbb7f838ab89f7a5aa72bb7096683b48f"
+   },
+   "OD-Freq": {
+    "n_selected": 44,
+    "cost": 44,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "b28e1d1073a1a8bfd20d35821825000a540f4a12b2fb7896aa28f91174ff77bc"
+   },
+   "PACE-Greedy": {
+    "n_selected": 45,
+    "cost": 45,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "2d90219421343c3d7509ccff5c8d026e49419c9624b9f662d0dc062c5a7e6919"
+   },
+   "Port-Split": {
+    "n_selected": 29,
+    "cost": 29,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "9f9d1630093fdb828eb8964e3150e193a02d282c5e32f2c8e7314255ce49d740"
+   }
+  },
+  "1_Winterswijk_Prox_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 47,
+    "cost": 47,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "04fd561b75ac828f4386d237f34435e4f2c70ecbe69aedf9d70b240f654f4a8e"
+   },
+   "OD-Freq": {
+    "n_selected": 45,
+    "cost": 45,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "96e27ff7fb75dad9f3033cba745b8425c249664e896b5faed97a20811451e59b"
+   },
+   "PACE-Greedy": {
+    "n_selected": 48,
+    "cost": 48,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "ab67c72eacf45e2cdf91f00e9805877fc3a7da1b8c59d09640d690da5cda7faf"
+   },
+   "Port-Split": {
+    "n_selected": 39,
+    "cost": 39,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "ba15b7efee8f1a168f7edd8e5b77ee453ae132297e7cca28911e28712a9e1085"
+   }
+  },
+  "1_Winterswijk_Esc_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 13,
+    "cost": 24,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "aca993c7e3272c4939591dd29e43945b950550b1db4043349bf6675080a7e293"
+   },
+   "OD-Freq": {
+    "n_selected": 6,
+    "cost": 13,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "d671af0a07dcb27d17a1a870f6e0e91ca56ffc636a8fd5563efc87b3d5610276"
+   },
+   "PACE-Greedy": {
+    "n_selected": 14,
+    "cost": 19,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "824375482d6380e0c0e81e132bb109d374c01f102d9fec79f939fcba99f80dd9"
+   },
+   "Port-Split": {
+    "n_selected": 7,
+    "cost": 15,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "a2dd371575db4cd41a93fbacef88bc3beecc57dea217bad8765fe6a928daa866"
+   }
+  },
+  "1_Winterswijk_Esc_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 7,
+    "cost": 10,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "6caa18dc78e6fda52a8be7ee0031248c699d0528b152fcb1dfa0b36518e7be11"
+   },
+   "OD-Freq": {
+    "n_selected": 2,
+    "cost": 3,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "67f7a72463da782590eef0ee5eb5110a248d0cd09dffcedcb700989e3532f520"
+   },
+   "PACE-Greedy": {
+    "n_selected": 8,
+    "cost": 9,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "29f1950f9a0d0e95b0e068cc0e2ee4c9b45e6fe3734881d1fd082079461824a2"
+   },
+   "Port-Split": {
+    "n_selected": 2,
+    "cost": 3,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "67f7a72463da782590eef0ee5eb5110a248d0cd09dffcedcb700989e3532f520"
+   }
+  },
+  "1_Winterswijk_Esc_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 19,
+    "cost": 31,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "0f483d6745bf30fbdf8232afbd86f528a1f5128f0085ff6531cd4c2d84f811fc"
+   },
+   "OD-Freq": {
+    "n_selected": 17,
+    "cost": 44,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "8645c8939d05b1a44b8bc0f72f97665f4e878407361cdf85ed29527f8b88e123"
+   },
+   "PACE-Greedy": {
+    "n_selected": 9,
+    "cost": 11,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "572047fc94622057dcd6d8120b8ecfd7866b0f524ad8d0656aab3e22f96f051d"
+   },
+   "Port-Split": {
+    "n_selected": 7,
+    "cost": 11,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "a72378dfc04199201f7b990c06c6045cdc4ac26caedf2b53db6f6881ba28fcfa"
+   }
+  },
+  "1_Winterswijk_Prox_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 44,
+    "cost": 89,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "89cd8b4bca0b9fef7191bff50eb43c3f95ca4f8194a5912b26792608e149d749"
+   },
+   "OD-Freq": {
+    "n_selected": 37,
+    "cost": 110,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "af22f894499437eadad7b39fadf5e51b4c1f7fce70e29e70f70e7a72a706efba"
+   },
+   "PACE-Greedy": {
+    "n_selected": 52,
+    "cost": 99,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c8b735d906ecb1c25758f3c67e94864de806e29cdeebc3000227d404bc1c08a4"
+   },
+   "Port-Split": {
+    "n_selected": 38,
+    "cost": 94,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "70f09676dffbc8c1cb9fc5c13900890cbe7bf7199a7ff733d28ef634c015d403"
+   }
+  },
+  "1_Winterswijk_Prox_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 57,
+    "cost": 87,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "0e06dd4e6ad781397740c04de9a4ea7e3e63d11e84b9492376da605febd57bc6"
+   },
+   "OD-Freq": {
+    "n_selected": 52,
+    "cost": 102,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "f90787178e82dca5246f84fe60e662944fd086d706e8da7aa4e6a518cbc01f71"
+   },
+   "PACE-Greedy": {
+    "n_selected": 47,
+    "cost": 74,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "ba4dde378de8bfb9bd6e5ecbddb7535c59bd3005651ef267dd34151452cff161"
+   },
+   "Port-Split": {
+    "n_selected": 40,
+    "cost": 83,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "659082cc2a81aa8470c313857fc83db362453ea2777262c0571cc9c6fef9392a"
+   }
+  },
+  "1_Winterswijk_Prox_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 51,
+    "cost": 66,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "2d8cc0c3ae37c8d4fcd5839487604ff66c3d1189c2a37645843ff7d05f45f5f1"
+   },
+   "OD-Freq": {
+    "n_selected": 40,
+    "cost": 116,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "49e1c6888188e5194d569c1fd71f6edf6f78a56d6fb91877fca03d5ee7d5b0bf"
+   },
+   "PACE-Greedy": {
+    "n_selected": 53,
+    "cost": 67,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "b287deb4ad4a0fcfb632a05d132235cf7f67b745a767ab5ddcb7c6b5189046cb"
+   },
+   "Port-Split": {
+    "n_selected": 40,
+    "cost": 65,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "b455f6e0375c8598adcb876c61da6f741e7ec45d799da16a7e86a846edb47af6"
+   }
+  },
+  "1_Winterswijk_Esc_Port_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 16,
+    "cost": 40,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "3b0a7c534b3753397e0f022e152627f6fb8d95697749e478dca418f47126ef16"
+   },
+   "OD-Freq": {
+    "n_selected": 11,
+    "cost": 22,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "e4fe7869eb2e1f7b7d49d37beb7794e1262e37e502e91ba4c74df45af45ac5ec"
+   },
+   "PACE-Greedy": {
+    "n_selected": 17,
+    "cost": 34,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "ffdb97a1bd5243e93a807a4110e67fa6a57380664c85362c1ea023ba5def241b"
+   },
+   "Port-Split": {
+    "n_selected": 5,
+    "cost": 10,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "94ba9b8ce56bc63ecd2ee661df7ebf53c25ba538e668c9488632eeaef50ed44a"
+   }
+  },
+  "1_Winterswijk_Esc_Port_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 3,
+    "cost": 6,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "51543a21b58cba09b16705468d5e132662e2b12c1eabc72e23c5864bdc346cf9"
+   },
+   "OD-Freq": {
+    "n_selected": 6,
+    "cost": 12,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c91fbb017678073ae54b1d7f6e8b5f6cf163444afd3977610d088cdc94f6ae51"
+   },
+   "PACE-Greedy": {
+    "n_selected": 2,
+    "cost": 4,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "87b1ded7b24e910c631e1d2bf5615a61d1c13c215058d39f0800c396d3c030a0"
+   },
+   "Port-Split": {
+    "n_selected": 2,
+    "cost": 4,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "94f10c290c271328d447ed028aee803f22c0283c7cbb8ce684052b42f2bf32f3"
+   }
+  },
+  "1_Winterswijk_Esc_Port_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 16,
+    "cost": 40,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "3b0a7c534b3753397e0f022e152627f6fb8d95697749e478dca418f47126ef16"
+   },
+   "OD-Freq": {
+    "n_selected": 6,
+    "cost": 12,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "fe3ed70d70255bedf706dda21f509477af2cba414154f0fbcbc47d59608d86e1"
+   },
+   "PACE-Greedy": {
+    "n_selected": 18,
+    "cost": 36,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "3400c3062f75b16b6264d2fe9e73b3654d07991b71315e165c6ab9a97fabd4f6"
+   },
+   "Port-Split": {
+    "n_selected": 5,
+    "cost": 10,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "207ec8b100a9d09a4e6fb84a64aa3df95f32c270f0443749f1eb98a0cbcdf85b"
+   }
+  },
+  "1_Manhattan_Unif_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 105,
+    "cost": 105,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "35c084a45be86c5787e62fc15a5c5463c9b5e7931eef4fa8c8e44d29efec7b3f"
+   },
+   "OD-Freq": {
+    "n_selected": 29,
+    "cost": 29,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "87043d57d1aff950e1047da3fe7f7a5e224fd16ce5846170de00bd737a5f9c3f"
+   },
+   "PACE-Greedy": {
+    "n_selected": 55,
+    "cost": 55,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "8203f39143b848bda479ebfe40d4c74920c917ef91890798d6481431be2cf4f9"
+   },
+   "Port-Split": {
+    "n_selected": 33,
+    "cost": 33,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "718a2f0454901499ee83a005805c1f68972b04bd9e5de036aaab33c745f6dd72"
+   }
+  },
+  "1_Manhattan_Unif_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 86,
+    "cost": 86,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "153d886809cc5c12f9eeeb5b8f52f91f8507bb1c30a2828d42508e899cea57bb"
+   },
+   "OD-Freq": {
+    "n_selected": 64,
+    "cost": 64,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "e3bd576fa2a5452301e583724d69d03898962a13a084f03ea272cb3b3c3d53c8"
+   },
+   "PACE-Greedy": {
+    "n_selected": 82,
+    "cost": 82,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "9192ce3fa0c2eaea8adc8544d127f1f6f5e4b75a21ad1a0ae2e0da878f763522"
+   },
+   "Port-Split": {
+    "n_selected": 41,
+    "cost": 41,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "cd4a584187d23fa07fd12b86983cff1f75fbd6385877bd98f23db072c9a100d0"
+   }
+  },
+  "1_Manhattan_Unif_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 114,
+    "cost": 114,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "6f7bd4a714b9fabd83f50a39bc129f8d40f7f68085b933301899cd59c51db55c"
+   },
+   "OD-Freq": {
+    "n_selected": 103,
+    "cost": 103,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c899e9dc97e364a65b61ebe956f8f3f660ec828cbd28bd059c660fe7c6e184ea"
+   },
+   "PACE-Greedy": {
+    "n_selected": 96,
+    "cost": 96,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "0eea5ff2c49bb103f1b6d17f9044d9e29bc313b9d7f9418a142b62e4440bfa98"
+   },
+   "Port-Split": {
+    "n_selected": 40,
+    "cost": 40,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "05c963b3bd07026718ec495279c227d500bbf2b312b16b2eebde0b77af29399e"
+   }
+  },
+  "1_Manhattan_Esc_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 9,
+    "cost": 9,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "2c39aaceb43320109d9b646d1044b09f71b9a577d32b457446d008479e39b13c"
+   },
+   "OD-Freq": {
+    "n_selected": 22,
+    "cost": 22,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "b4a227a4aa57c542fc25ad8f3ac5fcdc65fd4740b63e2b2e2a58d043a5d88f4e"
+   },
+   "PACE-Greedy": {
+    "n_selected": 10,
+    "cost": 10,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "eebcea3df7521fd9f1f469c9391261748ff6cb31f95a224615a484dc7a1786be"
+   },
+   "Port-Split": {
+    "n_selected": 39,
+    "cost": 39,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "cedd39c7b4c29405c2dac05f379501dcbdd11a16d07a9055572a03b75103b531"
+   }
+  },
+  "1_Manhattan_Esc_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 9,
+    "cost": 9,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "2c39aaceb43320109d9b646d1044b09f71b9a577d32b457446d008479e39b13c"
+   },
+   "OD-Freq": {
+    "n_selected": 28,
+    "cost": 28,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "e421a1335a6d1ae1797991a28caf96db07468bebcb97e237afbd2b3d282bd662"
+   },
+   "PACE-Greedy": {
+    "n_selected": 10,
+    "cost": 10,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "8d568a76f2b8c0ac6cf69a8ba410d753552def90392e08521981a61b5e951bd3"
+   },
+   "Port-Split": {
+    "n_selected": 38,
+    "cost": 38,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "593f37c14175a80e297343019261e72ebd861aa29e100c0b29a7c1c2bc2bb48b"
+   }
+  },
+  "1_Manhattan_Esc_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 31,
+    "cost": 31,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "3eab20fb0013f860fb391948b7b8c46f7160f08b35c9e91346b62df8295d0540"
+   },
+   "OD-Freq": {
+    "n_selected": 21,
+    "cost": 21,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "2042449dc0fdc97286c855d6d7c71806189c2d4a247a6f505234f944989422d6"
+   },
+   "PACE-Greedy": {
+    "n_selected": 12,
+    "cost": 12,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "d30c425db88f2507bc3b1e69e4927af58426bc9da7ba2c09dd6af7c3f0a10806"
+   },
+   "Port-Split": {
+    "n_selected": 33,
+    "cost": 33,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "f03a5fec25b98ee891152e5d36e5de0bf6305e3cb6d4ff52a806e0ff62a4c07f"
+   }
+  },
+  "1_Manhattan_Prox_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 94,
+    "cost": 94,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "4141f0d73ca25f82fe74e21db698cf587185cc19171a144c40afb9ca7228bf61"
+   },
+   "OD-Freq": {
+    "n_selected": 77,
+    "cost": 77,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "e8944b30086edaf20eac54eb619be113db4929db3da492e98e9b2d8940895e12"
+   },
+   "PACE-Greedy": {
+    "n_selected": 105,
+    "cost": 105,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "1ea16d3d1b88624cca87020b3e9f3f4489a611ffc63967f8e92c85236102489c"
+   },
+   "Port-Split": {
+    "n_selected": 41,
+    "cost": 41,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "97a43ca7a71450d29ee642c1f32fe223410602651d745aa841c1168df32776ca"
+   }
+  },
+  "1_Manhattan_Prox_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 107,
+    "cost": 107,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "f2652fb474b79c147e593008fc82d98fe18deceb36187c9df3ee82c5c9258247"
+   },
+   "OD-Freq": {
+    "n_selected": 132,
+    "cost": 132,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "0e00d20c2494d72bf4cd5d85763d6c40db697f634be7b6f1ee5a8495c9e1fab4"
+   },
+   "PACE-Greedy": {
+    "n_selected": 87,
+    "cost": 87,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "d906001ee64beae3b5821ac41ff3ff4e5c2851614cd0fbcc56bdbe3d3e2d3ddc"
+   },
+   "Port-Split": {
+    "n_selected": 41,
+    "cost": 41,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "eedd40e37237d3e87f1ac89978f34277086071998bf0e406acb22a057282d414"
+   }
+  },
+  "1_Manhattan_Prox_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 126,
+    "cost": 126,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "a68f4370c9cbc697d381fa72f11989c02c52e13435e3b78b26c2301731c0c52f"
+   },
+   "OD-Freq": {
+    "n_selected": 102,
+    "cost": 102,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c8ffb657c845215b7e2e7c3ef14e9e30877f2c232b0f5c74b42dd0439a644d67"
+   },
+   "PACE-Greedy": {
+    "n_selected": 110,
+    "cost": 110,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "1a7bbbd6a44e50a4753f5574db2fe79423359711ec97ea2d2b5872155799c40d"
+   },
+   "Port-Split": {
+    "n_selected": 42,
+    "cost": 42,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "dd6c01272cfab1d33f007c2a158d0d2cfe30862258f13915b04286c6cc62d8e5"
+   }
+  },
+  "1_Manhattan_Esc_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 16,
+    "cost": 24,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "ad3f1ad51564df9550f019f9c96a8bfa789fe208efccb5358f8a808d68e64302"
+   },
+   "OD-Freq": {
+    "n_selected": 17,
+    "cost": 54,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "6f639cf52b6f6ec24258aa9e944ef4f2a6ccafa6ce05342f589a1bc441865634"
+   },
+   "PACE-Greedy": {
+    "n_selected": 12,
+    "cost": 15,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "42a53c71d0b8e7ffc245d148b788bf394deee9ab15123ce8de4be9aab372b62c"
+   },
+   "Port-Split": {
+    "n_selected": 5,
+    "cost": 8,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "50ccddfc23b3a2027b20608ac3f3dacac74a3dbe87e6aa1d7084eadadafade91"
+   }
+  },
+  "1_Manhattan_Esc_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 11,
+    "cost": 26,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "991b8fdad44d9148196480ab9b70291c92bb3d620086c4001513a0c92413a2d8"
+   },
+   "OD-Freq": {
+    "n_selected": 24,
+    "cost": 95,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "bc66635ac49b575f16b321b80979b8b8623b030b5e5064468c1ca7115a94fea1"
+   },
+   "PACE-Greedy": {
+    "n_selected": 10,
+    "cost": 16,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "f9c6834be0cd98b29ca1092e0941a6f608d627b51afc9787df9e164d464bc7c0"
+   },
+   "Port-Split": {
+    "n_selected": 7,
+    "cost": 17,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "c043f20c5683c1b6d4d83daf0d554a9bc11d8e4362a442ec263a6544a4311120"
+   }
+  },
+  "1_Manhattan_Esc_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 21,
+    "cost": 32,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "0f15085f383aa048367ace833c74dee7ecaaa05233636827d4fcf16c2e967472"
+   },
+   "OD-Freq": {
+    "n_selected": 26,
+    "cost": 88,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "07c0eb94097dc7649e59e5cc3b51b29aa7ebcc46118efaf593dbf9900cf68e8b"
+   },
+   "PACE-Greedy": {
+    "n_selected": 18,
+    "cost": 26,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "6b2c54d6e8590942e211588dbaccded2ddfa688a4c97e18f46975fb8fa67b52a"
+   },
+   "Port-Split": {
+    "n_selected": 31,
+    "cost": 92,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "521d8ba7bbfd04af84a2b9ebd522a6d532d1ff88a6e42ff04022533ca9cca291"
+   }
+  },
+  "1_Manhattan_Prox_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 115,
+    "cost": 180,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "aaf81ab39b111195cac9c0d106565b65e23e2aa2c2ab82df64772bca3fc8a961"
+   },
+   "OD-Freq": {
+    "n_selected": 103,
+    "cost": 236,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "fc48895bd723a955f4a47faf8cd09d824cea13bccd36b790a6423a566f581f46"
+   },
+   "PACE-Greedy": {
+    "n_selected": 111,
+    "cost": 182,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "27032204350ef25d18e69d80d4942d4bf6a0a82a281363215819ab4200faf3b1"
+   },
+   "Port-Split": {
+    "n_selected": 53,
+    "cost": 136,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "e547d6c80ef5ae7c8b4f86de917e65d1ce607012cfbc4af7ee128b5fafd5d113"
+   }
+  },
+  "1_Manhattan_Prox_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 139,
+    "cost": 241,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "248a8894789e6473e394111ab7c12ba48210f93ac00d4a3e74330aaeed45a03f"
+   },
+   "OD-Freq": {
+    "n_selected": 121,
+    "cost": 333,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "f9f4f823b544c3348db15a47380a20535dd9702b1ad4bc0e65403f5b31c80485"
+   },
+   "PACE-Greedy": {
+    "n_selected": 135,
+    "cost": 227,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "1a07430700480a1069f8c8762f70eabb4060781f8f0394e33b2f47fbdfffb855"
+   },
+   "Port-Split": {
+    "n_selected": 58,
+    "cost": 148,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "410a1ed3076bab1a64080e6e976aeb8b9f31ae574b6be4618f48b8049dcf84c5"
+   }
+  },
+  "1_Manhattan_Prox_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 128,
+    "cost": 229,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c7e229814be3432fccf43dce375c5233a4bea8ccabdcfb214366d7a6300ce16f"
+   },
+   "OD-Freq": {
+    "n_selected": 124,
+    "cost": 271,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c2eaece0c3e30ad63068ff5232122e532ef324e7fadb4f632dfc3ad6aa103cb6"
+   },
+   "PACE-Greedy": {
+    "n_selected": 132,
+    "cost": 231,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "535d415713f331cb64f7b044efe14bed7db9bc44e83fa83e940990f358855fe5"
+   },
+   "Port-Split": {
+    "n_selected": 52,
+    "cost": 155,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "4c1387419fb7418a288cf9dbb0b8a656f3731136c89d721d1bb7d44cca16df63"
+   }
+  },
+  "1_Manhattan_Esc_Port_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 9,
+    "cost": 20,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "349ff828ac95d202d2e0cd4317182ede15b37f1aa72358d9ca47f47f2777ad85"
+   },
+   "OD-Freq": {
+    "n_selected": 19,
+    "cost": 44,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "0ff704b499ea134f4f757d9ba6bd2af7da1c396ce6eb297eb894911ca98c45be"
+   },
+   "PACE-Greedy": {
+    "n_selected": 14,
+    "cost": 29,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c4265f1637f86a8c5c8d509024dcec34198b62f8e2b87b60887bc68b792e0405"
+   },
+   "Port-Split": {
+    "n_selected": 42,
+    "cost": 89,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "e6cecd0f368a8fa2d7756bc5c29b7e13762fdd3288c2284561e2acc80e4be478"
+   }
+  },
+  "1_Manhattan_Esc_Port_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 9,
+    "cost": 20,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "349ff828ac95d202d2e0cd4317182ede15b37f1aa72358d9ca47f47f2777ad85"
+   },
+   "OD-Freq": {
+    "n_selected": 29,
+    "cost": 62,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "7af2765c2df7ac8aede82a5ab7f19138f3e38ca8d32427498f4e1585aa417ca6"
+   },
+   "PACE-Greedy": {
+    "n_selected": 12,
+    "cost": 25,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "014e0f87a947fc27e1281fb904259f60136f4e108d97c638fbd5c9377bde7e07"
+   },
+   "Port-Split": {
+    "n_selected": 36,
+    "cost": 74,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "9348ce37cba49262addca359cb63ba7f71d2bd4ac6e4023a502b9ac86af00631"
+   }
+  },
+  "1_Manhattan_Esc_Port_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 35,
+    "cost": 113,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "4671de37b5491063b136e10c8bacccc8335f5370e8eaa137d9e431a3360f5e1d"
+   },
+   "OD-Freq": {
+    "n_selected": 24,
+    "cost": 54,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "f1baf469460d583a31835e2f4e09bddd214f9cbbb96c9fb87a973ae8268bcf90"
+   },
+   "PACE-Greedy": {
+    "n_selected": 20,
+    "cost": 41,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "a4e26fdefaf3cc0d8b1ba734ebcf899880c8e8f641cba52e2d339e5badf56334"
+   },
+   "Port-Split": {
+    "n_selected": 35,
+    "cost": 73,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "3ee777d685d61f2fe947cb504e81c2d382b0af7094972a810ae7b3fd443d2cfb"
+   }
+  },
+  "1_Amsterdam_Unif_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 46,
+    "cost": 46,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "8871973719653b59b8a7fd1ad022a01047a00b8d4566a6ce7d2c1fab0b0ff655"
+   },
+   "OD-Freq": {
+    "n_selected": 37,
+    "cost": 37,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "d7d4ca40b771bd2cba65f81ac58fdf013a7230defd7f0f4b9cdf775e962f9a2b"
+   },
+   "PACE-Greedy": {
+    "n_selected": 43,
+    "cost": 43,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "f1041bc14ff3c5df571a62c6ef7772739be795129d35bcf92d084cb60fd4f08f"
+   },
+   "Port-Split": {
+    "n_selected": 28,
+    "cost": 28,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "a118882f913a0ac5d377f130dfc59a5612a63ecad671caf50d7f4af4d01fee32"
+   }
+  },
+  "1_Amsterdam_Unif_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 51,
+    "cost": 51,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "8c5f46b93a705467f0937aeb204bee0cbc05534d3d3e4ca8bd4f5cecebaa1dc4"
+   },
+   "OD-Freq": {
+    "n_selected": 23,
+    "cost": 23,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "428b1ecbb0fafc62bfadea44c67bd8e1e282dbd3574e88756a7b749a83a9417f"
+   },
+   "PACE-Greedy": {
+    "n_selected": 35,
+    "cost": 35,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "b2931cc929091cb005c1036222fdd9b23e82c6ddf45aed75df898763c2fa0f18"
+   },
+   "Port-Split": {
+    "n_selected": 25,
+    "cost": 25,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "5b36e62635e133fcbbc2f89d52cf453be34cec7c9cda46dcd3051f9d7abf7eb0"
+   }
+  },
+  "1_Amsterdam_Unif_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 42,
+    "cost": 42,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "48ab3b1d562dabc39f9f3d0ed605480df5942285661fd83296f30991cab44468"
+   },
+   "OD-Freq": {
+    "n_selected": 31,
+    "cost": 31,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "cce764b424133c20954efa166b194be577c13a06b9e30d50bda39c0a5b10db95"
+   },
+   "PACE-Greedy": {
+    "n_selected": 22,
+    "cost": 22,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "ece70433e22a87236b52a8568d244b0e25b029732a16f17680ef3b60ef2fcd80"
+   },
+   "Port-Split": {
+    "n_selected": 24,
+    "cost": 24,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "04551d303e855c9ef48c3a4fb87865b62eb93607af8fd56ea7d08056aeff433c"
+   }
+  },
+  "1_Amsterdam_Esc_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 24,
+    "cost": 24,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "1c50a01208ce2280311f1bdfebbeb2c609230527a748f7d5a5711c137451765c"
+   },
+   "OD-Freq": {
+    "n_selected": 8,
+    "cost": 8,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "dc35f8ca61489555140718cab38b45d9b97bf13016f8f330c0348350fd6be92d"
+   },
+   "PACE-Greedy": {
+    "n_selected": 9,
+    "cost": 9,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "0da4bfb3da8704ddd5ee8361dd4b921accd3fe8718a24eadaae60c79d8701ad0"
+   },
+   "Port-Split": {
+    "n_selected": 8,
+    "cost": 8,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "0374334d824fa2f4437901bf956fa395003d3dd67f1ce1ae8e5ad7cf857a8b34"
+   }
+  },
+  "1_Amsterdam_Esc_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 20,
+    "cost": 20,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "bdfe45da98a279d6115daca12446cc67685ca98db4c27ac41b776ee637e07512"
+   },
+   "OD-Freq": {
+    "n_selected": 6,
+    "cost": 6,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "94b75e3c6f3426e4970f44301aa7f287afa1128b79f7ae126ea72e1f3e1678a7"
+   },
+   "PACE-Greedy": {
+    "n_selected": 8,
+    "cost": 8,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "9fe13f44b8c6831f6749d81e9348cf6f6102666d9bd5f579f0f81849ac5f98ed"
+   },
+   "Port-Split": {
+    "n_selected": 16,
+    "cost": 16,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "0e2af96d497a0529316bbe8e03bc7ede8d8aa7ea5591f80028b4de5e0ae0b4cd"
+   }
+  },
+  "1_Amsterdam_Esc_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 22,
+    "cost": 22,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "8eb9bcd7729ec9bca6343340a090d5e64e118a716a3c408558100ba420e6d29e"
+   },
+   "OD-Freq": {
+    "n_selected": 4,
+    "cost": 4,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "59fa9deaac395165b58d295e22f05abeeab569b31e5a8808599843e6f01227c1"
+   },
+   "PACE-Greedy": {
+    "n_selected": 7,
+    "cost": 7,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "85e1e90956ce487f1d4e89167a97006fda3075daf62d1701c3537e25868c3156"
+   },
+   "Port-Split": {
+    "n_selected": 15,
+    "cost": 15,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "3132ef19b9c97f0640444bd68adb9293abbcf461841fbda2bd06b57c2808c8a0"
+   }
+  },
+  "1_Amsterdam_Prox_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 50,
+    "cost": 50,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "f745a467b732ba704f90c91dfde999c0d279960c8a64198b4caa2a8bb51a36f7"
+   },
+   "OD-Freq": {
+    "n_selected": 30,
+    "cost": 30,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "5ea0dc16eb345dd1e1ff1a61d63016e57ddce4ac2e4eb996a87d477345d8a944"
+   },
+   "PACE-Greedy": {
+    "n_selected": 45,
+    "cost": 45,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "12079ef4402017569e2abfe6c17a8c0b3fe14a9816fe444075c16713f88963b7"
+   },
+   "Port-Split": {
+    "n_selected": 26,
+    "cost": 26,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "c4202d8eaaa19b64580aa33eeae464edc8d266b6d705d3fc1037f90b13ba8ba6"
+   }
+  },
+  "1_Amsterdam_Prox_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 43,
+    "cost": 43,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "67b1ffe48c9964adea1f5b4b68209de9457baf28c0668f89ca451477a22a6b30"
+   },
+   "OD-Freq": {
+    "n_selected": 38,
+    "cost": 38,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "6688e75ad1e15b4dd2c7648953e95e88ee0e86e790847b5e9275fa937ef3ba9b"
+   },
+   "PACE-Greedy": {
+    "n_selected": 35,
+    "cost": 35,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c00e7190abbda762db344192ddd49f9eddefed08e099a9331965a933c7071bd4"
+   },
+   "Port-Split": {
+    "n_selected": 30,
+    "cost": 30,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "a659695483ef77231739caab22fa321634fcb392225f289bbf275043f784e236"
+   }
+  },
+  "1_Amsterdam_Prox_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 44,
+    "cost": 44,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "a88caff5e02ce950ecec6653682aa9549a2af80cf4438014cb4f5317d58ac720"
+   },
+   "OD-Freq": {
+    "n_selected": 47,
+    "cost": 47,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "cb238a17e0ea036579684c8cef013b1ea08bddcdf79ad0609996bacfe7e41ec9"
+   },
+   "PACE-Greedy": {
+    "n_selected": 64,
+    "cost": 64,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "6c51725a7ef81a11eefabe23336bb4ce58ef62d4b5f54020f2b91be2a2ae9a53"
+   },
+   "Port-Split": {
+    "n_selected": 28,
+    "cost": 28,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "8c1371d7b9966cb1476c56ba661693d67d8f86d75abd09387e26ed4442495f96"
+   }
+  },
+  "1_Amsterdam_Esc_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 34,
+    "cost": 35,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "b7ef2c8f17d0e148fb77924fab0d4b67a49b6fc9acbb2273ef574c84dfee468d"
+   },
+   "OD-Freq": {
+    "n_selected": 10,
+    "cost": 15,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "7e6f927750e05f8e78c92943295ed30f1234e708c3c42d976c1fa284f401ca16"
+   },
+   "PACE-Greedy": {
+    "n_selected": 26,
+    "cost": 26,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "dd962710efc265205908ed791799cc7e50cc6e8ef71560007286f84870334760"
+   },
+   "Port-Split": {
+    "n_selected": 20,
+    "cost": 29,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "43d47bfc07b584ae0676317d3a5b1f02c6d578639a4f217ebe62fc5f89235a55"
+   }
+  },
+  "1_Amsterdam_Esc_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 43,
+    "cost": 43,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "b75de8a7b0233f5e62ece26bf4434357e5df99766997f1a67aae0fbed7fe3b18"
+   },
+   "OD-Freq": {
+    "n_selected": 7,
+    "cost": 11,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "a3a25fc3bed8181808213e4164d1ff88e499c30529bebccf3ff7db96f763d070"
+   },
+   "PACE-Greedy": {
+    "n_selected": 19,
+    "cost": 19,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "89453d16e3982c88c65225adebd22318eba3ab27ccf9c85e57ec77364b393dd4"
+   },
+   "Port-Split": {
+    "n_selected": 6,
+    "cost": 7,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "d1d7cb34560de57bf4c73bb410387e8da1fc5ddbc0717fb6dbb97d749b01d440"
+   }
+  },
+  "1_Amsterdam_Esc_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 7,
+    "cost": 7,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "0076851d761b9e12ac20b979e79649ce5f4b67eb43fea71ef0cc2eb49033988f"
+   },
+   "OD-Freq": {
+    "n_selected": 5,
+    "cost": 7,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "33ee3049a674e7e153c658d3502b37510103a7f7fb9b0fd23d9f166fda1c71dc"
+   },
+   "PACE-Greedy": {
+    "n_selected": 5,
+    "cost": 5,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "dbb3f9c65b7a46b8fa4acc8458e8911f4ffbccad6771801f5c75c6b44ae043e1"
+   },
+   "Port-Split": {
+    "n_selected": 5,
+    "cost": 5,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "ddc248a5b89181e456ddd9362c6b4a78741c44b7c0f5feeb64c0f301372d4d50"
+   }
+  },
+  "1_Amsterdam_Prox_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 40,
+    "cost": 47,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "9c02a120b332b3cb37abaf649e89988565c8bff4abf45448aab8735ac04320c2"
+   },
+   "OD-Freq": {
+    "n_selected": 50,
+    "cost": 70,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "5e0de2fc42c0114202ef078a3305ab188efee33749e627901b79ca52425ff731"
+   },
+   "PACE-Greedy": {
+    "n_selected": 61,
+    "cost": 69,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "7c67f579022348b9ce591d49a66cf17a810835e4233067d1ebe54f3199fee03c"
+   },
+   "Port-Split": {
+    "n_selected": 33,
+    "cost": 43,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "c700da502cbf4ba6783fe0e4ea5198844055fcffbd6baae7c3b37330077a7d7f"
+   }
+  },
+  "1_Amsterdam_Prox_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 66,
+    "cost": 92,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "a7a2a923883d3838e0073908cd40bf8eef16895a88b11b8f9a57a33efabd0333"
+   },
+   "OD-Freq": {
+    "n_selected": 39,
+    "cost": 71,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "61d0d944bf818ea58faa34bf4bd798493d6e56af5277bfd0d9ea8486054a1237"
+   },
+   "PACE-Greedy": {
+    "n_selected": 70,
+    "cost": 88,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "e7bf1821261a8f233256e05faf4a2c97db81d56989d839bbdc6f0109f1748868"
+   },
+   "Port-Split": {
+    "n_selected": 35,
+    "cost": 59,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "95b492ad539c65e09e1446c07becf7b7b578f88d47ca657871b43182c4bc37bf"
+   }
+  },
+  "1_Amsterdam_Prox_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 51,
+    "cost": 60,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "dd7748d0927760b21bbdea2277b1979ac7fcac7b9d8e4bd3e8cc1b90fb91f35f"
+   },
+   "OD-Freq": {
+    "n_selected": 39,
+    "cost": 55,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "021dca8093a691ca5eb95c50413afc8843b28bb4b91a43083c07a2277bb180c8"
+   },
+   "PACE-Greedy": {
+    "n_selected": 40,
+    "cost": 50,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "84b926bb8656cd76596404d52115cd418b00c0e2abecaca081f3f6769f368491"
+   },
+   "Port-Split": {
+    "n_selected": 31,
+    "cost": 44,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "0e980bc11c736e571dda3dc694bc25106677a7cff4b680276b7dd77da13310ce"
+   }
+  },
+  "1_Amsterdam_Esc_Port_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 12,
+    "cost": 35,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "a2f10f0eaa2e81ef76b5548d70488d0c021bce2320e1fc3fba7af0f14a35ab77"
+   },
+   "OD-Freq": {
+    "n_selected": 7,
+    "cost": 17,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "5ab84f2ee0cef0974c5c95724acda5ea89c50ac234bb51fcc37d85eca1713d16"
+   },
+   "PACE-Greedy": {
+    "n_selected": 21,
+    "cost": 44,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "a78bdcf722bfce02ad0975c378e7529ea884e3e32859bf337e00a3660a4959a7"
+   },
+   "Port-Split": {
+    "n_selected": 9,
+    "cost": 19,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "612cf1c699e0296bcec4a724c026dd7e9360bc69081a4b2f53ec8860211152d1"
+   }
+  },
+  "1_Amsterdam_Esc_Port_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 8,
+    "cost": 26,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "efe0cc46cee895cfe0783142e20a22265c4fcc0df6bb1cf1e4ac656666307148"
+   },
+   "OD-Freq": {
+    "n_selected": 6,
+    "cost": 13,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c49b0ce64f836300ff6cd67613df15d98d924bf5c8b0522725586470fe9c7da1"
+   },
+   "PACE-Greedy": {
+    "n_selected": 7,
+    "cost": 15,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "874fbeaa01b8d9db786601f7587dcc672e3e44c6fee6d0be88ead59985aff926"
+   },
+   "Port-Split": {
+    "n_selected": 6,
+    "cost": 13,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "0d33bccc6489669dd3465fbc9ca63b89ba9431960486c951a75f1ab5962673e2"
+   }
+  },
+  "1_Amsterdam_Esc_Port_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 9,
+    "cost": 21,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "81624f51c33548d939c06bce4a4fec3e974cbdb0ca7c62b419db29ab7c3cc7ba"
+   },
+   "OD-Freq": {
+    "n_selected": 5,
+    "cost": 10,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "73e36381aeeb345dbaacc4134024ddd30d32352e5883d078f3911340724a9442"
+   },
+   "PACE-Greedy": {
+    "n_selected": 4,
+    "cost": 9,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "4d461ba85d4ca2f9f87be893287483f2af0ff22afe0a5e48987af44e65172e7b"
+   },
+   "Port-Split": {
+    "n_selected": 12,
+    "cost": 25,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "54745edc987b087c7dbd7a408791dc5c8388bcdadbef223f086d0b531633397c"
+   }
+  },
+  "1_Utrecht_Unif_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 46,
+    "cost": 46,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "a329863c3d70cb2fc6627b201ff8b1e4a7e026860a792f87547ac3f3954678fd"
+   },
+   "OD-Freq": {
+    "n_selected": 36,
+    "cost": 36,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "0b8b53eee5523bd6b399df3cde088f82d1a519f5e24dea84affbad1fffd94731"
+   },
+   "PACE-Greedy": {
+    "n_selected": 28,
+    "cost": 28,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "4b326476a7fd720588a7b3ba77b11488695324ed7b4480fb911cfe9240b1344b"
+   },
+   "Port-Split": {
+    "n_selected": 29,
+    "cost": 29,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "5358792e8ade3ae20e94134de48a5dd94add6da59a63bcf0361b46078fcd0f1f"
+   }
+  },
+  "1_Utrecht_Unif_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 50,
+    "cost": 50,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "fe6352da96ccb211df14983d6614711c7f8a350138420ebc9b32890dbed187fd"
+   },
+   "OD-Freq": {
+    "n_selected": 33,
+    "cost": 33,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "8a88f0d11c6ff2cc06706e441716c36e9fbfce8ddebad3b5ad1aa218e8c69494"
+   },
+   "PACE-Greedy": {
+    "n_selected": 53,
+    "cost": 53,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "3d8a9215fb09132b2d4083e7548e39c14a2e50555d391f198e1dbc4e177ad434"
+   },
+   "Port-Split": {
+    "n_selected": 34,
+    "cost": 34,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "f2a4db54379a7e53f9a454ad99d9357099a59a38007348baa6a320d257677fa2"
+   }
+  },
+  "1_Utrecht_Unif_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 62,
+    "cost": 62,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c007eb429f64db0c6b41d4ecb642ecd97c06647c8057b059282b43d9080d32b7"
+   },
+   "OD-Freq": {
+    "n_selected": 53,
+    "cost": 53,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "6c16c6e49cbca8d7457669a65597e9cb219c3a472c587044a0f614323453aaf6"
+   },
+   "PACE-Greedy": {
+    "n_selected": 51,
+    "cost": 51,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "e05ed846a1a9fc4c8b4d174422af43377fd36f0c44030e6284f6325e9dd83fed"
+   },
+   "Port-Split": {
+    "n_selected": 29,
+    "cost": 29,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "38cade26fe19a434fcb57eeefa4381190da95411ac9cc9ff387431ceea072875"
+   }
+  },
+  "1_Utrecht_Esc_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 13,
+    "cost": 13,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "e8a6dc0c13301a0afcb782a783a3c88e34ad7b668efd31e06b7befab3475d7b5"
+   },
+   "OD-Freq": {
+    "n_selected": 12,
+    "cost": 12,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "a387dfd3150f07b0708ae222e8c5a4fedac76face3cb07e1a537502c425178b6"
+   },
+   "PACE-Greedy": {
+    "n_selected": 13,
+    "cost": 13,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "15b24bdf0317d7f18d1fa261332d7acb3f27812fc8616d6a34fb06f7c64d9fb9"
+   },
+   "Port-Split": {
+    "n_selected": 11,
+    "cost": 11,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "819727f8106677f79c84444bcf9bb5498d058f7fde42cea33f925cc264582a0e"
+   }
+  },
+  "1_Utrecht_Esc_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 30,
+    "cost": 30,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "69d8351fb7dd83685ade2fea7941287a8e4daeb9b6418fdc984affc4bf830d8e"
+   },
+   "OD-Freq": {
+    "n_selected": 15,
+    "cost": 15,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "6880900f3c3b10521e3c02a320adb4d354495b1d3667d0162923078a3fae3b7f"
+   },
+   "PACE-Greedy": {
+    "n_selected": 16,
+    "cost": 16,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "67c7b356bb914c1bb6b46ad0e00bebbe7a8cd42fb16190e36e584936103f1a96"
+   },
+   "Port-Split": {
+    "n_selected": 14,
+    "cost": 14,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "e168b78ff0d4bfa3cc199cf8c3425e05f2f53662c14f567129c2df6f5a239e47"
+   }
+  },
+  "1_Utrecht_Esc_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 27,
+    "cost": 27,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "06b70fd790d0aa7fa4c5aeed295366e4d167ad52bc35e1361515a20999f7ff4b"
+   },
+   "OD-Freq": {
+    "n_selected": 20,
+    "cost": 20,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "72b61aacf54d03e00b65841e45f918521047d31aa03c1720baf4557cafb92b8d"
+   },
+   "PACE-Greedy": {
+    "n_selected": 18,
+    "cost": 18,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "ca5bd16c5fd9f0722e5af6599dae00a7a00dc4232fe10f5c4322cae932e10bea"
+   },
+   "Port-Split": {
+    "n_selected": 20,
+    "cost": 20,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "104b989c33318a8fda55a74550e95f5cc431b8958027d821feb71d547975ed2a"
+   }
+  },
+  "1_Utrecht_Prox_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 73,
+    "cost": 73,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "39867cb6c19887dd23ef63a0d7db03ee6922422b44fb67a7ac569ba10ebf1590"
+   },
+   "OD-Freq": {
+    "n_selected": 73,
+    "cost": 73,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "219081c5da26dfd7a05be3bd7efc60e53711d4c0a5688d02b8c21b7cc6c0a3cd"
+   },
+   "PACE-Greedy": {
+    "n_selected": 71,
+    "cost": 71,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "fe71b83558f81b85bd8b29d977bb50866b665a571f29826266b61b86e19d3209"
+   },
+   "Port-Split": {
+    "n_selected": 32,
+    "cost": 32,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "11269272b404f6358dbf2bd1f5039f5bb7d65d9c69238c6a651844bf85a6c26f"
+   }
+  },
+  "1_Utrecht_Prox_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 70,
+    "cost": 70,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "212f32e1ce9c82ae18ea7dda6eb0bf7eb6e68767df33d42797834e08d2c38bd7"
+   },
+   "OD-Freq": {
+    "n_selected": 78,
+    "cost": 78,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "0685fab440fc5c4be2a542f8e7e386b198037ba455fb6b6460fd8c7cf18288a1"
+   },
+   "PACE-Greedy": {
+    "n_selected": 64,
+    "cost": 64,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "00def6e9807a2768a3e657b11960914d5f2c1648c2fd2727277e35f9571c4f1b"
+   },
+   "Port-Split": {
+    "n_selected": 33,
+    "cost": 33,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "dd6485817a4f6345e1db1da18240c69e463180f287586cafbbc2f344c6f9da34"
+   }
+  },
+  "1_Utrecht_Prox_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 70,
+    "cost": 70,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "e91d67feacc26c9776cba05b5a9bb04df10ad460c0c7aed99399ea44d9843601"
+   },
+   "OD-Freq": {
+    "n_selected": 90,
+    "cost": 90,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "f29498291863b1f821189dc7c2098bbf348eb5938eb26d461d853b254001588f"
+   },
+   "PACE-Greedy": {
+    "n_selected": 52,
+    "cost": 52,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "384b7758dcd3eb4fa3ffcf49e3fd83ccdfb2fe3c1ce6eb4eae51bd3df9e563bb"
+   },
+   "Port-Split": {
+    "n_selected": 35,
+    "cost": 35,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "63c32f705d093b8e7ea393f5c28b6bd5f96e5cf52e4efae9fdf791b9e33768a0"
+   }
+  },
+  "1_Utrecht_Esc_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 27,
+    "cost": 29,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c77e320f3ec01043f26f366d922248276c11c2b578428fb1c01a0d3cb3b640e2"
+   },
+   "OD-Freq": {
+    "n_selected": 13,
+    "cost": 17,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "d1719e7fd97b5a6db592306532f08c2a101526b82eaa1b5df0a8047bd7b3e2ce"
+   },
+   "PACE-Greedy": {
+    "n_selected": 28,
+    "cost": 29,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "dd9db4044063df8a6662a5096ed51302212315b585f7e6fd4c1256e2685f9bd5"
+   },
+   "Port-Split": {
+    "n_selected": 10,
+    "cost": 13,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "8a82961a59e0d5a945fe072e889a706cd049ee1e6a2b8cc961b6b5e8219894de"
+   }
+  },
+  "1_Utrecht_Esc_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 19,
+    "cost": 22,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c4ec32447c352747e0ba03ee2d4dd215c1c07131a5617f74dca9ff13a5cff6d6"
+   },
+   "OD-Freq": {
+    "n_selected": 14,
+    "cost": 25,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "82a7d3876d0f40e6721f3e32db3c7f30b16e19ac5ec28b652a0a8a02f9060d1f"
+   },
+   "PACE-Greedy": {
+    "n_selected": 34,
+    "cost": 39,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "2da7eb7373a759ba3a2e65cf8626fac2168b5880513f221f2743932348f12597"
+   },
+   "Port-Split": {
+    "n_selected": 12,
+    "cost": 20,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "7443d99bda1f1aa9dbc919a69ec35b8549cd0ac3b84529ca691086e0f6e1d3ea"
+   }
+  },
+  "1_Utrecht_Esc_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 23,
+    "cost": 28,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "51c6501ded7e938e0be35f5670968a38c6ed7e31814fc2c0c784a8ac0f14f69d"
+   },
+   "OD-Freq": {
+    "n_selected": 15,
+    "cost": 28,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "9ebf87f32b899355ea03ed3f5f2810664caf241133de0db6073a41eccd19f343"
+   },
+   "PACE-Greedy": {
+    "n_selected": 30,
+    "cost": 41,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "53a3c685cbeefe15afa7eef487b6998eb378018e49bf1c314affc6196a8d26a0"
+   },
+   "Port-Split": {
+    "n_selected": 12,
+    "cost": 24,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "cace33a5ada9cfc151f24008266d27a61c8f5dc29d9d4e3cae911727ed37f8a3"
+   }
+  },
+  "1_Utrecht_Prox_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 85,
+    "cost": 101,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "9714dbc9402574a0db6f0599e4b52d8894407225652462213eaf26b885aa30fd"
+   },
+   "OD-Freq": {
+    "n_selected": 74,
+    "cost": 95,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c31fddd43aaafa53b65482b967c6385501a6d1ab0159e1a9266faca49896092e"
+   },
+   "PACE-Greedy": {
+    "n_selected": 78,
+    "cost": 92,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "b608b362515b657e9019a47cb52968abee210700913fb5065365a8f24fcc2e1d"
+   },
+   "Port-Split": {
+    "n_selected": 42,
+    "cost": 71,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "23daaf43d1746c290942d27894cbefca39beba9ee52401ddeffc585432ff9a9b"
+   }
+  },
+  "1_Utrecht_Prox_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 72,
+    "cost": 106,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "e56e419bd284dbdddf50b83c93289b65d79b8df086dec9f7cd7e9d84342f1e68"
+   },
+   "OD-Freq": {
+    "n_selected": 68,
+    "cost": 122,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "8dcf091fc0c46d9c1b49c2bd7e744adb12649f82be00c824e7dba3d7826568f5"
+   },
+   "PACE-Greedy": {
+    "n_selected": 69,
+    "cost": 94,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "759c892569db66ae82b10d038f6956a4650ad35f2ce312ec85042c23fa9bb29e"
+   },
+   "Port-Split": {
+    "n_selected": 36,
+    "cost": 74,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "3ed6836479b8820ebf35471dfbaf04c944967335c0755b4e1bc53ce6d0718634"
+   }
+  },
+  "1_Utrecht_Prox_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 68,
+    "cost": 91,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "a535db18f44185bb2f27f83d4ff925ad3ba146199aec4a09bea9c3efaba7c1d3"
+   },
+   "OD-Freq": {
+    "n_selected": 70,
+    "cost": 99,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "918106a96138d940b783f37cf8b92c7df2d2a81faafdc6befa1019cd82f6cece"
+   },
+   "PACE-Greedy": {
+    "n_selected": 65,
+    "cost": 80,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "77e53fbb9a043972b43b0b3c8bd6c6ec8fa0410e7ab21e1a64c9e957987953d0"
+   },
+   "Port-Split": {
+    "n_selected": 43,
+    "cost": 66,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "9cfc229445fee20290d922f01c3b0eeb2187c2a03c8b06d6a6aa5ace642fef28"
+   }
+  },
+  "1_Utrecht_Esc_Port_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 51,
+    "cost": 110,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "f4e2442c6167190235bf54d8fee2d22b69c0032abb1c0295355a6d9bb4ec4f13"
+   },
+   "OD-Freq": {
+    "n_selected": 8,
+    "cost": 18,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "72e5f2d80d2333a9d526a4ec5b9ea4b83cc687a589dd996afb424ca546b9cfc9"
+   },
+   "PACE-Greedy": {
+    "n_selected": 11,
+    "cost": 23,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "1e4d26ca6dfa6b643b8d69aea47e0f6b695623e7812b2cebe50e25b2612cf65a"
+   },
+   "Port-Split": {
+    "n_selected": 11,
+    "cost": 25,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "8b266182fecdb2aaa070d5985761dbf0598583f5a0b2831715fcf4a193e7f945"
+   }
+  },
+  "1_Utrecht_Esc_Port_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 73,
+    "cost": 160,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "cfb9e5e7a9de019329a74511a543e8fe069966ec766c5c77c7da61f6c8ffd48d"
+   },
+   "OD-Freq": {
+    "n_selected": 8,
+    "cost": 16,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "acc682a9ca6f4dc5e4a9a89de1fdf259a1a0dec7ba9b69d0538151a4485c1397"
+   },
+   "PACE-Greedy": {
+    "n_selected": 30,
+    "cost": 60,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "228b52a70a5fc37906b0ea23b1d615e929e0ead1b1cf9957a5a634a61004e905"
+   },
+   "Port-Split": {
+    "n_selected": 16,
+    "cost": 34,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "f0d52bfdcac53e527da8275e980ce8ead19277fac87fe4e910e0625467919241"
+   }
+  },
+  "1_Utrecht_Esc_Port_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 76,
+    "cost": 166,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c2ee028792d3d1cde555e7ab94defeb4960a29eb6c331e38a45afffda8e68b62"
+   },
+   "OD-Freq": {
+    "n_selected": 32,
+    "cost": 70,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "f6c2fbe504c3854445457cd0be13bbd6476327fc9a1456f762c9feb2eaf542f3"
+   },
+   "PACE-Greedy": {
+    "n_selected": 20,
+    "cost": 41,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "0d7c3736b20a514e06f08300a86bf08f8b8ced2b5ad142bf95a0272a97645cd3"
+   },
+   "Port-Split": {
+    "n_selected": 19,
+    "cost": 39,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "adad16cbaeb9205adb4a82f07ad7771740c730cf469368d882129a71d6456cc0"
+   }
+  },
+  "1_Rotterdam_Unif_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 61,
+    "cost": 61,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "fdce9288cce8982527a20e288a504991402756b9489a319bc0daca483449384c"
+   },
+   "OD-Freq": {
+    "n_selected": 61,
+    "cost": 61,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "ebca7e307cc8482b86afc87f14f0d100858e893f8c7d2995f5a171169e67f2be"
+   },
+   "PACE-Greedy": {
+    "n_selected": 70,
+    "cost": 70,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "81596ff5b179ca18c0d9b245cf09ce665309d36871c59442b3cb7bce1c412a87"
+   },
+   "Port-Split": {
+    "n_selected": 32,
+    "cost": 32,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "eea5585a4fb9c0802ab69be3077be9863ab10517854b81107e0772dfcd28b8af"
+   }
+  },
+  "1_Rotterdam_Unif_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 55,
+    "cost": 55,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "f15b5944c18a03ecb556b5eee7f22fd826ad38a4c1fbd79d4922501ce8468df8"
+   },
+   "OD-Freq": {
+    "n_selected": 38,
+    "cost": 38,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "355627b9117421a9f86d849a616dea9111695387aa0b1e24f74e291c805ceb87"
+   },
+   "PACE-Greedy": {
+    "n_selected": 56,
+    "cost": 56,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "da652765ffa85ac63b7cadc52030a30b6314d31f80d06ec2a50cec4062caa8a5"
+   },
+   "Port-Split": {
+    "n_selected": 33,
+    "cost": 33,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "637d0b318787ad094653330e8e6c81b37cc4a775072dc3c47676c678a777a36a"
+   }
+  },
+  "1_Rotterdam_Unif_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 81,
+    "cost": 81,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "25f9e53b8c0b4fb9a5698026fb877967e18ef05f757780d5613a59a48da85407"
+   },
+   "OD-Freq": {
+    "n_selected": 44,
+    "cost": 44,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "f83bf51cc90b0ae06f91efd10af8f64145c503755fc8fa2889b1c456649cf9b7"
+   },
+   "PACE-Greedy": {
+    "n_selected": 61,
+    "cost": 61,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "09d7631a29b8bc4672832b570438549b065923cf788f02e735e2fa7e9f613dbc"
+   },
+   "Port-Split": {
+    "n_selected": 31,
+    "cost": 31,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "c20cdbd3da8ebecf10bccc0d98de187d3eeda016b1d1b9233e17ebb789e87da7"
+   }
+  },
+  "1_Rotterdam_Esc_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 23,
+    "cost": 23,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "4b4378ffbb2f6aaf23ef88e81ea764af3e4c74f566c061a2d7aff15dba9457ed"
+   },
+   "OD-Freq": {
+    "n_selected": 10,
+    "cost": 10,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "1160c5eb3f60bbadb09b526a53d237848b24ff2c05cc29ae56ab1ae52e41bc9f"
+   },
+   "PACE-Greedy": {
+    "n_selected": 8,
+    "cost": 8,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "8b0fe9ed6032b81f3c40b3257d95ccf22295f552f5a66f5c6ec957ef9f223c79"
+   },
+   "Port-Split": {
+    "n_selected": 7,
+    "cost": 7,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "084017b5f1850dcf214b3674886383065de89c41ff3636b247f62e94397a461a"
+   }
+  },
+  "1_Rotterdam_Esc_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 8,
+    "cost": 8,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "94973c61bc8a6b520dc7c4ddb2ec659ddc45df87f0b66201652fd3103fb0bf3c"
+   },
+   "OD-Freq": {
+    "n_selected": 3,
+    "cost": 3,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "b4f900b60b225a0fe0a045ffc5ba794b0dbde63d320bfe840641eaf59999f68c"
+   },
+   "PACE-Greedy": {
+    "n_selected": 3,
+    "cost": 3,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "e4da8cbbe17c024092ff6db40472c67d1f226f174669e578e49584a0827f7a48"
+   },
+   "Port-Split": {
+    "n_selected": 3,
+    "cost": 3,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "947c8e28ce7f7adcc29b78533fd005451ec33cf515507dab0528427e718a872f"
+   }
+  },
+  "1_Rotterdam_Esc_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 28,
+    "cost": 28,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "69eb5b826735be8084f083588aa7bfdcb2ae991534a82e9c24a0481d84472c66"
+   },
+   "OD-Freq": {
+    "n_selected": 7,
+    "cost": 7,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c320d3ec729542e4a23223250a73574e48e154a6730b23a839f2c27284f91a7a"
+   },
+   "PACE-Greedy": {
+    "n_selected": 6,
+    "cost": 6,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "73ae0d290f490bf98634ec71723dd3810836079c4cb82b36618da73ee49fbe5a"
+   },
+   "Port-Split": {
+    "n_selected": 11,
+    "cost": 11,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "2491ef3491aa92b8a40160cb2696cfde2b08d64d5d0b1731d03a2281c5a42206"
+   }
+  },
+  "1_Rotterdam_Prox_Unit_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 80,
+    "cost": 80,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "2df7ea6c528842fcaf6d2829e9ce50c9414a925f64c12a6158a018128b05d1ad"
+   },
+   "OD-Freq": {
+    "n_selected": 93,
+    "cost": 93,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "56203ec1b20f442fd7bebac719d7b400d8172bb7e5503070ee1d5054e778cb4d"
+   },
+   "PACE-Greedy": {
+    "n_selected": 75,
+    "cost": 75,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "126db95eceed998cc8f2d6322a27dc945b8d2e68febdc183e08fc5f29f9a52ef"
+   },
+   "Port-Split": {
+    "n_selected": 37,
+    "cost": 37,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "510ee1514c6d0ac1f4decbe002cb2b1d8658b1f67a7459c28bc50ae2685e9b90"
+   }
+  },
+  "1_Rotterdam_Prox_Unit_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 80,
+    "cost": 80,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "d85355acfb49d1fcf7bb39dfc60f0bb229db7162e37cf3bfbaceee3646143ea0"
+   },
+   "OD-Freq": {
+    "n_selected": 66,
+    "cost": 66,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "ef72e9aa29ead7a14ef6cfeb6a5f1c181132535702a643447c55fc0ae7765e09"
+   },
+   "PACE-Greedy": {
+    "n_selected": 111,
+    "cost": 111,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "2ec296dd949768e8380d3e2376825db85363ea7b72e1bdfd1e7543d1fa999002"
+   },
+   "Port-Split": {
+    "n_selected": 38,
+    "cost": 38,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "6f8ea6bfbfa7341adcf02561fe200faad27d4012fb3a81ed16f34b12d5b8c73c"
+   }
+  },
+  "1_Rotterdam_Prox_Unit_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 95,
+    "cost": 95,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "416e1646de6fcb9f9b45448ba9217111f3c9bb0ef5b85025f13f459f348f0437"
+   },
+   "OD-Freq": {
+    "n_selected": 74,
+    "cost": 74,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "f58c10b3869402ce49b8f98419e2d277f41286a29794797a9ef7335646acfe4e"
+   },
+   "PACE-Greedy": {
+    "n_selected": 102,
+    "cost": 102,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "a285643ce529dc03de697b8e28e938bdaed2b51e2e776211e8c2b0e6b864a008"
+   },
+   "Port-Split": {
+    "n_selected": 35,
+    "cost": 35,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "82efa42663908c8f056fee446aa8ff1c0409fabd526bbed2d082b908c81fba37"
+   }
+  },
+  "1_Rotterdam_Esc_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 30,
+    "cost": 31,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "8702ee3adbbd9bcde46ae233badbc1431aa4b93cb47ad5950fe5a829fc874af3"
+   },
+   "OD-Freq": {
+    "n_selected": 9,
+    "cost": 14,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "1658b7ae06b6be4bff5506fa109a88721b32b78e73d9b4c79ec87c597eb8e153"
+   },
+   "PACE-Greedy": {
+    "n_selected": 9,
+    "cost": 10,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "74f0d40095bd8ffb7225dcb223f5e43f02ac2975709d3bc940ee7b6737b016e3"
+   },
+   "Port-Split": {
+    "n_selected": 8,
+    "cost": 10,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "925b334fb42a343eba809ee3646be9b0ff66388661582293587a22403ba0d0f0"
+   }
+  },
+  "1_Rotterdam_Esc_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 6,
+    "cost": 8,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "8fed7c267a21c94b6b27a7945c3990318642c2a9ff5f98926d31b83d986bec43"
+   },
+   "OD-Freq": {
+    "n_selected": 3,
+    "cost": 4,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "aef15ef5f33a78b2a47353246b7d140d302385888586745fdc805066ee54f6a9"
+   },
+   "PACE-Greedy": {
+    "n_selected": 7,
+    "cost": 7,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "22a12db0ed421da05e1efd56108764a5b2de1ed7c529b751596fdf684c5451c1"
+   },
+   "Port-Split": {
+    "n_selected": 5,
+    "cost": 6,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "54d18c38282f88731729f4e6b114e28e4e64591cd5053bb2a8f850030f3b7430"
+   }
+  },
+  "1_Rotterdam_Esc_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 24,
+    "cost": 24,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "7efd26563e5c8d12a36370e0c4dac52ccd5d90b7ff4a43ac8483c1a838f7d1b7"
+   },
+   "OD-Freq": {
+    "n_selected": 11,
+    "cost": 13,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "8287d974b89395c6dc99aeacbcdd93a6d53d512f454d749e774a0de5901b5d8a"
+   },
+   "PACE-Greedy": {
+    "n_selected": 6,
+    "cost": 8,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "a301acd080c34ebcfdd1e4be82e4bc1df03ee34d67375423909c1edd9d046c1e"
+   },
+   "Port-Split": {
+    "n_selected": 6,
+    "cost": 8,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "a301acd080c34ebcfdd1e4be82e4bc1df03ee34d67375423909c1edd9d046c1e"
+   }
+  },
+  "1_Rotterdam_Prox_Hetero_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 106,
+    "cost": 132,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "3fa99bcb3736c2310ac57d046287b929450dc1b0d82596f134c78804c5c99bb4"
+   },
+   "OD-Freq": {
+    "n_selected": 81,
+    "cost": 132,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "2ebf9c53632bd5196de2311d297ae708ea6d5d44ba6cefad2fca374e29b846c2"
+   },
+   "PACE-Greedy": {
+    "n_selected": 111,
+    "cost": 136,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "4a67bbcc61b5ef8f1a97928c4608955b2407ec7b05b8ebabe8f9e88a0b70fda4"
+   },
+   "Port-Split": {
+    "n_selected": 51,
+    "cost": 95,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "4cdf058822d378053af65769ba0ba58649d43f3f2a8951e0c0f8e2ac4c600387"
+   }
+  },
+  "1_Rotterdam_Prox_Hetero_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 111,
+    "cost": 136,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "47838e6bf6b458eecf0580fd92167c7d207df89e3988a2b8db9314d08c85a2b9"
+   },
+   "OD-Freq": {
+    "n_selected": 94,
+    "cost": 175,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "2b7e5929c23d2f4c85c5c083642a43e41272952b64c1d281422ad6a47eeca0c3"
+   },
+   "PACE-Greedy": {
+    "n_selected": 98,
+    "cost": 118,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "37bef0f6f54d4d305ed32d6bfa4930a3a2f34f42250accb987b2dd9e39c2ac71"
+   },
+   "Port-Split": {
+    "n_selected": 63,
+    "cost": 107,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "21c075a815c1238db39aaf960ead1bc75fb4d1c4fe8ad74c7d55afe20b7afada"
+   }
+  },
+  "1_Rotterdam_Prox_Hetero_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 111,
+    "cost": 131,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "d7185a6732942c607657e8eb0ec069d4550044f6a757bc505d9c69e8320fbdcc"
+   },
+   "OD-Freq": {
+    "n_selected": 80,
+    "cost": 155,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "e7d99acd3a2ea99b024b23ee4257f8425cc02b73211bbc0c349ecc4f8400718f"
+   },
+   "PACE-Greedy": {
+    "n_selected": 106,
+    "cost": 129,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "1a3012c24ba689748cce5014147a91f213c1fdc9a123d92826eaa6b1ada2e436"
+   },
+   "Port-Split": {
+    "n_selected": 53,
+    "cost": 87,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "3718b603b896dd89e552e942d3a2ebe1a93a4f24c16e7f8edeb6a6532684045d"
+   }
+  },
+  "1_Rotterdam_Esc_Port_20261130_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 81,
+    "cost": 197,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "c6994890fa88fffe4f969d75ab664ba501d24f40c2e78b772cf0e91207f52a02"
+   },
+   "OD-Freq": {
+    "n_selected": 12,
+    "cost": 36,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "fea696c147ca5fffd80cd58854691cf71506f2c0bbd93df7c8ea492cfc2b8e58"
+   },
+   "PACE-Greedy": {
+    "n_selected": 13,
+    "cost": 28,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "a75d9d14d9f9b6a3e5e4ad888cd77d2e680e2bd40c61fecbcd9752373a810967"
+   },
+   "Port-Split": {
+    "n_selected": 9,
+    "cost": 20,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "e72a15bea56e0568af72adb86aaaf3e5ae5e4b5aaa47cf3fffe7303be234c326"
+   }
+  },
+  "1_Rotterdam_Esc_Port_20261131_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 46,
+    "cost": 118,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "276dd1ba633ae84109e0eb051029fe1345bb391d04bb4d83ef35ab75b7e3436b"
+   },
+   "OD-Freq": {
+    "n_selected": 5,
+    "cost": 13,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "bb2ec45e01ff73434ec6cf8edd0aa95e9e7cd32df9b854564b88a540a2ea0017"
+   },
+   "PACE-Greedy": {
+    "n_selected": 16,
+    "cost": 33,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "5ae1c42728efe849263fec4cd84d66ddb1b064eafa61d66efd1c5e8634d177bd"
+   },
+   "Port-Split": {
+    "n_selected": 4,
+    "cost": 9,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "61faf07356fc76edcd0241a0b9d5a55c488751a8c09055f064f965a8e6614172"
+   }
+  },
+  "1_Rotterdam_Esc_Port_20261132_20_25_0.5_None_None_None": {
+   "Degree": {
+    "n_selected": 75,
+    "cost": 185,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "ec759ecbd4a8006ea83437d11efd481049af40044cc5516dd3f3dfc8b5380619"
+   },
+   "OD-Freq": {
+    "n_selected": 8,
+    "cost": 17,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "4d55c97e1add760b9590df903925a499d5a1f3b7e54690efaaf8dc6a883b37fd"
+   },
+   "PACE-Greedy": {
+    "n_selected": 8,
+    "cost": 18,
+    "covered": 25,
+    "coverage": 25,
+    "queries": 25,
+    "plan_sha256": "7dcbeb00170579ccb5a19328b198212b46b73ad845c728ca2ed62703671bb123"
+   },
+   "Port-Split": {
+    "n_selected": 6,
+    "cost": 14,
+    "queries": 25,
+    "covered": 25,
+    "coverage": 25,
+    "plan_sha256": "422bc7661fa0ce3ae89478401205b71652fd67abbc76c13250d37217370fd107"
+   }
+  }
+ },
+ "consolidation_clusters": {
+  "Amsterdam_15": 2404,
+  "Amsterdam_20": 2141,
+  "Amsterdam_30": 1795,
+  "Amsterdam_50": 1455,
+  "Manhattan_15": 2386,
+  "Manhattan_20": 2251,
+  "Manhattan_30": 2106,
+  "Manhattan_50": 1865,
+  "Rotterdam_15": 5938,
+  "Rotterdam_20": 5467,
+  "Rotterdam_30": 4811,
+  "Rotterdam_50": 3406,
+  "Utrecht_15": 3971,
+  "Utrecht_20": 3684,
+  "Utrecht_30": 3185,
+  "Utrecht_50": 2110,
+  "Winterswijk_15": 1729,
+  "Winterswijk_20": 1624,
+  "Winterswijk_30": 1408,
+  "Winterswijk_50": 910
+ }
+}

@@ -1,0 +1,149 @@
+{
+  "case": "4_Manhattan_Unif_Unit_20261131_20_25_0.5_None_None_None",
+  "mode": "cuts",
+  "kind": "screen",
+  "cap_s": 4.0,
+  "solve_start": 3001573.438261148,
+  "state": "hard_limit",
+  "result": {
+    "mwu": {
+      "dual_lb": 5.0,
+      "rounds": 10,
+      "seed_rows": 30,
+      "median_round_ms": 1.3870825059711933,
+      "init_ms": 15.27665602043271,
+      "wall_s": 0.02707500383257866
+    },
+    "init_primal_s": 0.29767156206071377,
+    "root": [
+      {
+        "build_s": 0.07302349293604493,
+        "write_mps_s": 0.055959898978471756,
+        "read_solution_s": 0.005974001716822386,
+        "launch_s": 0.0010119914077222347,
+        "wait_s": 0.045759320724755526,
+        "wall_s": 0.19060514820739627,
+        "nodes": null,
+        "simplex_iterations": 237.0,
+        "cbc_wall_s": null,
+        "cbc_cpu_s": 0.03,
+        "integer": false,
+        "cols": 2046,
+        "optimal": true
+      },
+      {
+        "build_s": 0.11413100594654679,
+        "write_mps_s": 0.08012634655460715,
+        "read_solution_s": 0.007322361227124929,
+        "launch_s": 0.0007821093313395977,
+        "wait_s": 0.06326979212462902,
+        "wall_s": 0.2763604372739792,
+        "nodes": null,
+        "simplex_iterations": 316.0,
+        "cbc_wall_s": null,
+        "cbc_cpu_s": 0.05,
+        "integer": false,
+        "cols": 3367,
+        "optimal": true
+      },
+      {
+        "build_s": 0.09558868501335382,
+        "write_mps_s": 0.06810780195519328,
+        "read_solution_s": 0.00747751584276557,
+        "launch_s": 0.0007901531644165516,
+        "wait_s": 0.07486685086041689,
+        "wall_s": 0.2578287008218467,
+        "nodes": null,
+        "simplex_iterations": 370.0,
+        "cbc_wall_s": null,
+        "cbc_cpu_s": 0.06,
+        "integer": false,
+        "cols": 3672,
+        "optimal": true
+      },
+      {
+        "build_s": 0.1056973971426487,
+        "write_mps_s": 0.07712312694638968,
+        "read_solution_s": 0.00680573470890522,
+        "launch_s": 0.0017607291229069233,
+        "wait_s": 0.11735398136079311,
+        "wall_s": 0.3206347352825105,
+        "nodes": null,
+        "simplex_iterations": 614.0,
+        "cbc_wall_s": null,
+        "cbc_cpu_s": 0.11,
+        "integer": false,
+        "cols": 3865,
+        "optimal": true
+      }
+    ],
+    "master": [],
+    "cut_passes": [
+      {
+        "tight": 0,
+        "conflict_edges": 0,
+        "odd_sources": 0,
+        "odd_complete": true,
+        "clique_complete": true,
+        "triples_examined": 0,
+        "connected_triples_complete": true,
+        "new_cuts": 0,
+        "pre_objective": 20.799496639
+      },
+      {
+        "tight": 0,
+        "conflict_edges": 0,
+        "odd_sources": 0,
+        "odd_complete": true,
+        "clique_complete": true,
+        "triples_examined": 0,
+        "connected_triples_complete": true,
+        "new_cuts": 0,
+        "pre_objective": 21.340374034
+      },
+      {
+        "tight": 0,
+        "conflict_edges": 0,
+        "odd_sources": 0,
+        "odd_complete": true,
+        "clique_complete": true,
+        "triples_examined": 0,
+        "connected_triples_complete": true,
+        "new_cuts": 0,
+        "pre_objective": 22.9003200264
+      },
+      {
+        "tight": 0,
+        "conflict_edges": 0,
+        "odd_sources": 0,
+        "odd_complete": true,
+        "clique_complete": true,
+        "triples_examined": 0,
+        "connected_triples_complete": true,
+        "new_cuts": 0,
+        "pre_objective": 23.6889045917
+      }
+    ],
+    "misses": {
+      "fractional_queries": 75,
+      "positive_occurrence_discounts": 0,
+      "oracle_violated": 0,
+      "oracle_clear": 0,
+      "oracle_unknown": 0,
+      "additive_hit": 25,
+      "v2_pricing_miss_witness": 0,
+      "unperturbed_miss_witness": 0
+    },
+    "raw_exact": null,
+    "raw_lower": 23.688897575788435,
+    "strengthened_lower": null,
+    "exact_root_rational": null,
+    "upper": 86,
+    "lower": 23.688897575788435,
+    "status": "time_limit",
+    "wall_s": 1.649195603094995,
+    "path_rows": 369,
+    "extra_by_family": {}
+  },
+  "observed_s": 4.032941994722933
+}

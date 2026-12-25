@@ -1,0 +1,43 @@
+{
+  "case": "4_Utrecht_Unif_Unit_20261132_20_25_0.5_None_None_None",
+  "mode": "cuts",
+  "kind": "screen",
+  "cap_s": 4.0,
+  "solve_start": 3001675.905432026,
+  "state": "hard_limit",
+  "result": {
+    "mwu": {
+      "dual_lb": 5.0,
+      "rounds": 10,
+      "seed_rows": 29,
+      "median_round_ms": 2.043207176029682,
+      "init_ms": 22.849462926387787,
+      "wall_s": 0.04157737921923399
+    },
+    "init_primal_s": 0.28573560109362006,
+    "root": [],
+    "master": [],
+    "cut_passes": [],
+    "misses": {
+      "fractional_queries": 0,
+      "positive_occurrence_discounts": 0,
+      "oracle_violated": 0,
+      "oracle_clear": 0,
+      "oracle_unknown": 0,
+      "additive_hit": 0,
+      "v2_pricing_miss_witness": 0,
+      "unperturbed_miss_witness": 0
+    },
+    "raw_exact": null,
+    "raw_lower": 5.0,
+    "strengthened_lower": null,
+    "exact_root_rational": null,
+    "upper": 41,
+    "lower": 5.0,
+    "status": "time_limit",
+    "wall_s": 0.3418290689587593,
+    "path_rows": 184,
+    "extra_by_family": {}
+  },
+  "observed_s": 4.024478113278747
+}

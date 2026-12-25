@@ -1,0 +1,100 @@
+% Independent scales have the same x positions above and below each operation.
+\board{210}
+\input{plans}
+\node[sheet] at (0,8.8) {(a)\enspace Before repair};
+\pgfplotsset{panelTA/.style={
+ scale only axis,anchor=south west,hide axis,clip=false,scaled ticks=false},
+ priceTA/.style={panelTA,at={(31bp,-63bp)},width=374bp,height=38bp,
+ xmin=0,xmax=374,ymin=0,ymax=2.5},
+ missTA/.style={panelTA,at={(31bp,-109bp)},width=374bp,height=38.5bp,
+ xmin=0,xmax=374,ymin=0,ymax=25,y dir=reverse},
+ tieTA/.style={panelTA,at={(71bp,-206bp)},width=334bp,height=35.6bp,
+ xmin=.5,xmax=9.5,ymin=-6,ymax=4}}
+\node[anchor=base,font=\labfont\bfseries] at (112,8.8) {Absorption};
+\node[anchor=base west,font=\subfont] at (0,21.2) {Cost / $z_P$};
+\foreach \l/\u/\cc/\operation/\n/\col/\sty in \groupsTA{
+ \ifnum\sty<3
+   \node[anchor=base,text=\col,font=\subfont] at (31+\cc,20.2) {\operation};
+ \else
+   \node[anchor=base,font=\labfont\bfseries] at (31+\cc,15.35) {\operation};
+ \fi
+ \draw[\col,line width=.68bp] (31+\l+.35,112.4)--(31+\u-.35,112.4);
+ \node[anchor=base,text=\col,font=\labfont\bfseries] at (31+\cc,122.25) {\n};
+}
+\draw[lead,line width=.48bp] (31.1,15.3)--(31.1,12.35)--(192.85,12.35)--(192.85,15.3);
+\fill[pale!49!white] (99.85,23.8) rectangle (193,111.3);
+\foreach \x in {71.5,99.85}{\draw[roadgrey,densely dashed,line width=.4bp] (\x,23.8)--(\x,111);}
+\foreach \v/\y in {2/32.6,1/47.8,0.5/55.4}{\node[anchor=east,font=\subfont] at (27.2,\y) {$\v$};}
+\begin{axis}[priceTA]
+\pgfplotsextra{
+ \foreach \l/\u in {0/162,172/212.5,222.5/263,273/374}{
+  \draw[rulegrey,line width=.37bp](axis cs:\l,.5)--(axis cs:\u,.5);
+  \draw[rulegrey,line width=.39bp](axis cs:\l,2)--(axis cs:\u,2);
+  \draw[lead,line width=.62bp](axis cs:\l,1)--(axis cs:\u,1);
+ }
+ \foreach \x/\y/\m/\col/\k in \priceTA{
+   \draw[\col,line width=.88bp] (axis cs:\x,1)--(axis cs:\x,\y);
+   \ifnum\m>0
+     \fill[\col] (axis cs:\x,\y) circle[radius=1.39bp];
+   \else
+     \ifnum\k=5
+       \draw[\col,fill=white,line width=.53bp] (axis cs:\x,\y) circle[radius=.86bp];
+     \else
+       \draw[\col,fill=white,line width=.7bp] (axis cs:\x,\y) circle[radius=1.375bp];
+     \fi
+   \fi
+ }
+}
+\end{axis}
+\node[anchor=base west,font=\subfont] at (0,65.8) {Misses};
+\foreach \v in {0,10,20,25}{\node[anchor=east,font=\subfont] at (27.2,70.5+\v*1.54){$\v$};}
+\begin{axis}[missTA]
+\pgfplotsextra{
+ \foreach \l/\u in {0/162,172/212.5,222.5/263,273/374}{
+  \foreach \v in {10,20,25}{\draw[rulegrey,line width=.39bp] (axis cs:\l,\v)--(axis cs:\u,\v);}
+  \draw[lead,line width=.62bp] (axis cs:\l,0)--(axis cs:\u,0);
+ }
+ \foreach \x/\y/\m/\col/\k in \priceTA{
+   \ifnum\m>0
+    \draw[\col,line cap=butt,line width=2.47bp](axis cs:\x,0)--(axis cs:\x,\m);
+   \else
+    \ifnum\k=5
+      \draw[\col,fill=white,line width=.53bp] (axis cs:\x,0) circle[radius=.86bp];
+    \else
+      \draw[\col,fill=white,line width=.7bp] (axis cs:\x,0) circle[radius=1.375bp];
+    \fi
+   \fi
+ }
+}
+\end{axis}
+\node[font=\subfont,anchor=base west] at (0,122.25) {Any miss};
+\node[sheet] at (0,138.7) {(b)\enspace Tied initial prices};
+\node[plateinfo] at (406,138.7) {Final cost differs for 9 of 30 pairs};
+\node[anchor=base west,font=\subfont] at (0,151.6) {City, trip, rule};
+\node[anchor=base west,font=\subfont] at (0,163.2) {Misses, S2 to S4};
+\node[anchor=base west] at (0,183.8) {Final cost};
+\node[anchor=base west] at (0,194.3) {S4 minus S2};
+\begin{axis}[tieTA]
+\pgfplotsextra{
+ \foreach \v/\s in {-6/-6,0/0,4/+4}{
+  \draw[rulegrey,line width=.38bp] (axis cs:.5,\v)--(axis cs:9.5,\v);
+  \node[anchor=east,font=\subfont] at ([xshift=-4bp]axis cs:.5,\v) {$\s$};}
+ \foreach \v in {-5,-4,-3,-2,-1,1,2,3}{
+   \draw[lead,line width=.51bp] (axis cs:.5,\v)--([xshift=2.8bp]axis cs:.5,\v);
+   \draw[lead,line width=.51bp] (axis cs:9.5,\v)--([xshift=-2.8bp]axis cs:9.5,\v);
+ }
+ \draw[line width=.43bp,lead] (axis cs:.5,4)--(axis cs:.5,-6) (axis cs:9.5,4)--(axis cs:9.5,-6);
+ \draw[line width=.58bp,lead] (axis cs:.5,0)--(axis cs:9.5,0);
+ \foreach \i/\name/\a/\b/\c/\d/\dif/\col in \tiedTA{
+   \node[anchor=base,font=\subfont\bfseries] at ([yshift=18.8bp]axis cs:\i,4) {\name};
+   \ifnum\a=\b
+    \node[anchor=base,font=\subfont,text=lead] at ([yshift=7.2bp]axis cs:\i,4) {$\a=\b$};
+   \else
+    \node[anchor=base,font=\subfont] at ([yshift=7.2bp]axis cs:\i,4) {$\a\!\to\!\b$};
+   \fi
+   \draw[\col,line cap=butt,line width=6bp] (axis cs:\i,0)--(axis cs:\i,\dif);
+   \node[anchor=west,font=\subfont,text=ink,fill=white,inner sep=.38bp] at ([xshift=4.4bp]axis cs:\i,\dif) {$\ifnum\dif>0 +\fi\dif$};
+ }
+}
+\end{axis}
+\finishboard

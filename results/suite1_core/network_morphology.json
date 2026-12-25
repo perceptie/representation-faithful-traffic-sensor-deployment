@@ -1,0 +1,386 @@
+{
+ "definitions": {
+  "road_arcs": "Count original GraphML directed multiedges including loops and parallel edges. A one-way arc has no reverse raw arc between its endpoints.",
+  "segment_length": "Per-arc GraphML length in metres, counting each directed multiedge once.",
+  "density": "Convex hull of UTM road-vertex coordinates, including enclosed water/open space; geographic network extracts, no administrative boundary.",
+  "ports": "All protected full-road sites at footprint radius r=20 m, NumPy linear p95. Each port in a site belongs to a distinct physical segment.",
+  "global_non_mutual": "Primary proxy: fraction of all sites with ports on distinct segments in different strongly connected components of raw P.",
+  "private_non_mutual": "Complementary local proxy: fraction of sites whose ports cannot all reach one another in both directions after excluding ports of other sites. Geometric orientation and median barriers are unclassified.",
+  "consolidation": "Transitive connected components of the undirected UTM road-vertex proximity graph with pair distance <= R. Ratios supplied in both directions and as fractional vertex reduction."
+ },
+ "rows": [
+  {
+   "city": "Winterswijk",
+   "graphml_sha256": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+   "crs_utm": "EPSG:32632",
+   "road_vertices": 1926,
+   "directed_road_arcs": 4624,
+   "one_way_arcs": 300,
+   "one_way_arc_fraction": 0.06487889273356401,
+   "unique_physical_roads": 2467,
+   "directed_segment_length_m": {
+    "mean": 146.7930322231834,
+    "median": 63.876999999999995
+   },
+   "spatial_density": {
+    "hull_area_km2": 215.88934449305276,
+    "vertices_per_km2": 8.921236962957094,
+    "directed_arcs_per_km2": 21.41837991521994,
+    "directed_road_km_per_km2": 3.1440689330632647,
+    "physical_centerline_km_per_km2": 1.630309863055618,
+    "sites_per_km2": 11.31598229517351
+   },
+   "sites_at_20m": 2443,
+   "ports_at_20m": 3474,
+   "ports_per_site": {
+    "mean": 1.422022103970528,
+    "median": 1,
+    "p95": 3.0,
+    "max": 7,
+    "share_ge2": 0.28448628735161685,
+    "share_ge4": 0.02251330331559558,
+    "frequency": {
+     "1": 1748,
+     "2": 455,
+     "3": 185,
+     "4": 32,
+     "5": 9,
+     "6": 10,
+     "7": 4
+    }
+   },
+   "parallel_divided_proxy": {
+    "global_non_mutual_sites": 1,
+    "global_non_mutual_share": 0.00040933278755628325,
+    "private_non_mutual_sites": 450,
+    "private_non_mutual_share": 0.18419975440032746
+   },
+   "intersection_consolidation": {
+    "15": {
+     "clusters": 1729,
+     "clusters_per_vertex": 0.8977154724818276,
+     "vertex_reduction_fraction": 0.10228452751817241,
+     "vertices_per_cluster": 1.1139386928860613
+    },
+    "20": {
+     "clusters": 1624,
+     "clusters_per_vertex": 0.8431983385254413,
+     "vertex_reduction_fraction": 0.15680166147455865,
+     "vertices_per_cluster": 1.185960591133005
+    },
+    "30": {
+     "clusters": 1408,
+     "clusters_per_vertex": 0.731048805815161,
+     "vertex_reduction_fraction": 0.26895119418483904,
+     "vertices_per_cluster": 1.3678977272727273
+    },
+    "50": {
+     "clusters": 910,
+     "clusters_per_vertex": 0.4724818276220145,
+     "vertex_reduction_fraction": 0.5275181723779855,
+     "vertices_per_cluster": 2.1164835164835165
+    }
+   }
+  },
+  {
+   "city": "Manhattan",
+   "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+   "crs_utm": "EPSG:32618",
+   "road_vertices": 2533,
+   "directed_road_arcs": 5164,
+   "one_way_arcs": 3828,
+   "one_way_arc_fraction": 0.7412858249419055,
+   "unique_physical_roads": 4502,
+   "directed_segment_length_m": {
+    "mean": 124.54220526723469,
+    "median": 81.577
+   },
+   "spatial_density": {
+    "hull_area_km2": 55.52877914992876,
+    "vertices_per_km2": 45.61598577848888,
+    "directed_arcs_per_km2": 92.99682217138435,
+    "directed_road_km_per_km2": 11.582029316069073,
+    "physical_centerline_km_per_km2": 10.270264640220455,
+    "sites_per_km2": 81.02105014505388
+   },
+   "sites_at_20m": 4499,
+   "ports_at_20m": 6783,
+   "ports_per_site": {
+    "mean": 1.5076683707490552,
+    "median": 1,
+    "p95": 4.0,
+    "max": 7,
+    "share_ge2": 0.29539897755056677,
+    "share_ge4": 0.05178928650811292,
+    "frequency": {
+     "1": 3170,
+     "2": 713,
+     "3": 383,
+     "4": 150,
+     "5": 62,
+     "6": 19,
+     "7": 2
+    }
+   },
+   "parallel_divided_proxy": {
+    "global_non_mutual_sites": 247,
+    "global_non_mutual_share": 0.054901089130917985,
+    "private_non_mutual_sites": 1318,
+    "private_non_mutual_share": 0.2929539897755057
+   },
+   "intersection_consolidation": {
+    "15": {
+     "clusters": 2386,
+     "clusters_per_vertex": 0.9419660481642321,
+     "vertex_reduction_fraction": 0.05803395183576787,
+     "vertices_per_cluster": 1.061609388097234
+    },
+    "20": {
+     "clusters": 2251,
+     "clusters_per_vertex": 0.8886695617844453,
+     "vertex_reduction_fraction": 0.11133043821555466,
+     "vertices_per_cluster": 1.125277654375833
+    },
+    "30": {
+     "clusters": 2106,
+     "clusters_per_vertex": 0.8314251875246743,
+     "vertex_reduction_fraction": 0.16857481247532569,
+     "vertices_per_cluster": 1.2027540360873694
+    },
+    "50": {
+     "clusters": 1865,
+     "clusters_per_vertex": 0.7362810896170549,
+     "vertex_reduction_fraction": 0.26371891038294515,
+     "vertices_per_cluster": 1.358176943699732
+    }
+   }
+  },
+  {
+   "city": "Amsterdam",
+   "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+   "crs_utm": "EPSG:32631",
+   "road_vertices": 3241,
+   "directed_road_arcs": 5372,
+   "one_way_arcs": 4311,
+   "one_way_arc_fraction": 0.802494415487714,
+   "unique_physical_roads": 4963,
+   "directed_segment_length_m": {
+    "mean": 315.11760052122116,
+    "median": 90.174
+   },
+   "spatial_density": {
+    "hull_area_km2": 1039.6395823111598,
+    "vertices_per_km2": 3.1174265150573905,
+    "directed_arcs_per_km2": 5.1671753282592725,
+    "directed_road_km_per_km2": 1.6282678909135153,
+    "physical_centerline_km_per_km2": 1.4111239055478952,
+    "sites_per_km2": 4.770884145228219
+   },
+   "sites_at_20m": 4960,
+   "ports_at_20m": 12613,
+   "ports_per_site": {
+    "mean": 2.542943548387097,
+    "median": 2.0,
+    "p95": 5.0,
+    "max": 10,
+    "share_ge2": 0.7848790322580645,
+    "share_ge4": 0.21794354838709679,
+    "frequency": {
+     "1": 1067,
+     "2": 1861,
+     "3": 951,
+     "4": 652,
+     "5": 291,
+     "6": 93,
+     "7": 23,
+     "8": 12,
+     "9": 7,
+     "10": 3
+    }
+   },
+   "parallel_divided_proxy": {
+    "global_non_mutual_sites": 274,
+    "global_non_mutual_share": 0.05524193548387097,
+    "private_non_mutual_sites": 3892,
+    "private_non_mutual_share": 0.7846774193548387
+   },
+   "intersection_consolidation": {
+    "15": {
+     "clusters": 2404,
+     "clusters_per_vertex": 0.7417463745757482,
+     "vertex_reduction_fraction": 0.2582536254242518,
+     "vertices_per_cluster": 1.348169717138103
+    },
+    "20": {
+     "clusters": 2141,
+     "clusters_per_vertex": 0.6605985806849738,
+     "vertex_reduction_fraction": 0.3394014193150262,
+     "vertices_per_cluster": 1.5137786081270435
+    },
+    "30": {
+     "clusters": 1795,
+     "clusters_per_vertex": 0.5538414069731564,
+     "vertex_reduction_fraction": 0.4461585930268436,
+     "vertices_per_cluster": 1.8055710306406685
+    },
+    "50": {
+     "clusters": 1455,
+     "clusters_per_vertex": 0.44893551373033014,
+     "vertex_reduction_fraction": 0.5510644862696699,
+     "vertices_per_cluster": 2.227491408934708
+    }
+   }
+  },
+  {
+   "city": "Utrecht",
+   "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+   "crs_utm": "EPSG:32631",
+   "road_vertices": 4557,
+   "directed_road_arcs": 10113,
+   "one_way_arcs": 2923,
+   "one_way_arc_fraction": 0.2890339167408286,
+   "unique_physical_roads": 6540,
+   "directed_segment_length_m": {
+    "mean": 103.0155379214872,
+    "median": 62.93
+   },
+   "spatial_density": {
+    "hull_area_km2": 96.02263524617658,
+    "vertices_per_km2": 47.45756027541902,
+    "directed_arcs_per_km2": 105.31891750390884,
+    "directed_road_km_per_km2": 10.849484939973904,
+    "physical_centerline_km_per_km2": 7.711202086630119,
+    "sites_per_km2": 67.86941415731968
+   },
+   "sites_at_20m": 6517,
+   "ports_at_20m": 10793,
+   "ports_per_site": {
+    "mean": 1.656130121221421,
+    "median": 1,
+    "p95": 4.0,
+    "max": 9,
+    "share_ge2": 0.38790854687739756,
+    "share_ge4": 0.060610710449593375,
+    "frequency": {
+     "1": 3989,
+     "2": 1401,
+     "3": 732,
+     "4": 253,
+     "5": 89,
+     "6": 33,
+     "7": 11,
+     "8": 7,
+     "9": 2
+    }
+   },
+   "parallel_divided_proxy": {
+    "global_non_mutual_sites": 191,
+    "global_non_mutual_share": 0.029307963787018568,
+    "private_non_mutual_sites": 2208,
+    "private_non_mutual_share": 0.33880619917139787
+   },
+   "intersection_consolidation": {
+    "15": {
+     "clusters": 3971,
+     "clusters_per_vertex": 0.8714066271669958,
+     "vertex_reduction_fraction": 0.1285933728330042,
+     "vertices_per_cluster": 1.1475698816419038
+    },
+    "20": {
+     "clusters": 3684,
+     "clusters_per_vertex": 0.8084265964450297,
+     "vertex_reduction_fraction": 0.19157340355497032,
+     "vertices_per_cluster": 1.236970684039088
+    },
+    "30": {
+     "clusters": 3185,
+     "clusters_per_vertex": 0.6989247311827957,
+     "vertex_reduction_fraction": 0.30107526881720426,
+     "vertices_per_cluster": 1.4307692307692308
+    },
+    "50": {
+     "clusters": 2110,
+     "clusters_per_vertex": 0.4630239192451174,
+     "vertex_reduction_fraction": 0.5369760807548827,
+     "vertices_per_cluster": 2.1597156398104267
+    }
+   }
+  },
+  {
+   "city": "Rotterdam",
+   "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+   "crs_utm": "EPSG:32631",
+   "road_vertices": 7108,
+   "directed_road_arcs": 14991,
+   "one_way_arcs": 5813,
+   "one_way_arc_fraction": 0.3877659929290908,
+   "unique_physical_roads": 10481,
+   "directed_segment_length_m": {
+    "mean": 104.50690694416649,
+    "median": 64.951
+   },
+   "spatial_density": {
+    "hull_area_km2": 143.13877450693604,
+    "vertices_per_km2": 49.658102945792436,
+    "directed_arcs_per_km2": 104.7305319724781,
+    "directed_road_km_per_km2": 10.945063959060823,
+    "physical_centerline_km_per_km2": 8.327962091990988,
+    "sites_per_km2": 72.8314185720155
+   },
+   "sites_at_20m": 10425,
+   "ports_at_20m": 18935,
+   "ports_per_site": {
+    "mean": 1.8163069544364507,
+    "median": 1,
+    "p95": 4.0,
+    "max": 10,
+    "share_ge2": 0.4624460431654676,
+    "share_ge4": 0.09083932853717026,
+    "frequency": {
+     "1": 5604,
+     "2": 2500,
+     "3": 1374,
+     "4": 665,
+     "5": 190,
+     "6": 61,
+     "7": 20,
+     "8": 7,
+     "9": 3,
+     "10": 1
+    }
+   },
+   "parallel_divided_proxy": {
+    "global_non_mutual_sites": 232,
+    "global_non_mutual_share": 0.022254196642685853,
+    "private_non_mutual_sites": 4539,
+    "private_non_mutual_share": 0.4353956834532374
+   },
+   "intersection_consolidation": {
+    "15": {
+     "clusters": 5938,
+     "clusters_per_vertex": 0.8353967360720315,
+     "vertex_reduction_fraction": 0.16460326392796854,
+     "vertices_per_cluster": 1.197036039070394
+    },
+    "20": {
+     "clusters": 5467,
+     "clusters_per_vertex": 0.7691333708497468,
+     "vertex_reduction_fraction": 0.23086662915025324,
+     "vertices_per_cluster": 1.300164624108286
+    },
+    "30": {
+     "clusters": 4811,
+     "clusters_per_vertex": 0.6768429938097917,
+     "vertex_reduction_fraction": 0.32315700619020826,
+     "vertices_per_cluster": 1.4774475161089171
+    },
+    "50": {
+     "clusters": 3406,
+     "clusters_per_vertex": 0.4791783905458638,
+     "vertex_reduction_fraction": 0.5208216094541362,
+     "vertices_per_cluster": 2.0869054609512623
+    }
+   }
+  }
+ ]
+}

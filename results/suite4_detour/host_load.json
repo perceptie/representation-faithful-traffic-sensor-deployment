@@ -1,0 +1,1073 @@
+{
+  "cbc_binary_sha256": "2e17077752aa52b06385ad248c9e90bb4f1ce34038c34c94e1012ca6adea5cc7",
+  "compile_flags": "-std=c11 -O3 -Wall -Wextra -Werror -fPIC -shared",
+  "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0",
+  "core": {
+    "cap_s": 180,
+    "cbc_threads": 1,
+    "finish_utc": "2026-12-06T08:05:24.744627+00:00",
+    "logical_cpu": 112,
+    "pulp": "3.3.2",
+    "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+    "samples": [
+      {
+        "completed_cells": 0,
+        "load": [
+          25.150390625,
+          10.310546875,
+          4.2880859375
+        ],
+        "pending_or_running": 50,
+        "utc": "2026-12-06T07:57:38.325528+00:00"
+      },
+      {
+        "completed_cells": 44,
+        "load": [
+          31.07421875,
+          12.62353515625,
+          5.177734375
+        ],
+        "pending_or_running": 50,
+        "utc": "2026-12-06T07:57:58.328060+00:00"
+      },
+      {
+        "completed_cells": 45,
+        "load": [
+          31.07421875,
+          12.62353515625,
+          5.177734375
+        ],
+        "pending_or_running": 49,
+        "utc": "2026-12-06T07:57:59.474259+00:00"
+      },
+      {
+        "completed_cells": 52,
+        "load": [
+          32.109375,
+          13.14453125,
+          5.38671875
+        ],
+        "pending_or_running": 48,
+        "utc": "2026-12-06T07:58:03.485711+00:00"
+      },
+      {
+        "completed_cells": 59,
+        "load": [
+          33.8642578125,
+          14.14501953125,
+          5.79541015625
+        ],
+        "pending_or_running": 47,
+        "utc": "2026-12-06T07:58:10.084127+00:00"
+      },
+      {
+        "completed_cells": 61,
+        "load": [
+          33.8642578125,
+          14.14501953125,
+          5.79541015625
+        ],
+        "pending_or_running": 46,
+        "utc": "2026-12-06T07:58:11.353305+00:00"
+      },
+      {
+        "completed_cells": 63,
+        "load": [
+          33.8642578125,
+          14.14501953125,
+          5.79541015625
+        ],
+        "pending_or_running": 45,
+        "utc": "2026-12-06T07:58:11.730410+00:00"
+      },
+      {
+        "completed_cells": 66,
+        "load": [
+          33.8642578125,
+          14.14501953125,
+          5.79541015625
+        ],
+        "pending_or_running": 44,
+        "utc": "2026-12-06T07:58:12.455815+00:00"
+      },
+      {
+        "completed_cells": 69,
+        "load": [
+          33.8642578125,
+          14.14501953125,
+          5.79541015625
+        ],
+        "pending_or_running": 43,
+        "utc": "2026-12-06T07:58:14.195073+00:00"
+      },
+      {
+        "completed_cells": 83,
+        "load": [
+          35.15673828125,
+          14.74072265625,
+          6.033203125
+        ],
+        "pending_or_running": 42,
+        "utc": "2026-12-06T07:58:17.042058+00:00"
+      },
+      {
+        "completed_cells": 90,
+        "load": [
+          35.15673828125,
+          14.74072265625,
+          6.033203125
+        ],
+        "pending_or_running": 41,
+        "utc": "2026-12-06T07:58:19.263436+00:00"
+      },
+      {
+        "completed_cells": 103,
+        "load": [
+          36.265625,
+          15.3095703125,
+          6.26416015625
+        ],
+        "pending_or_running": 40,
+        "utc": "2026-12-06T07:58:23.098570+00:00"
+      },
+      {
+        "completed_cells": 118,
+        "load": [
+          37.60595703125,
+          15.935546875,
+          6.515625
+        ],
+        "pending_or_running": 39,
+        "utc": "2026-12-06T07:58:28.239810+00:00"
+      },
+      {
+        "completed_cells": 121,
+        "load": [
+          39.3193359375,
+          16.65087890625,
+          6.7978515625
+        ],
+        "pending_or_running": 38,
+        "utc": "2026-12-06T07:58:29.971781+00:00"
+      },
+      {
+        "completed_cells": 128,
+        "load": [
+          39.3193359375,
+          16.65087890625,
+          6.7978515625
+        ],
+        "pending_or_running": 37,
+        "utc": "2026-12-06T07:58:33.127126+00:00"
+      },
+      {
+        "completed_cells": 129,
+        "load": [
+          39.3193359375,
+          16.65087890625,
+          6.7978515625
+        ],
+        "pending_or_running": 36,
+        "utc": "2026-12-06T07:58:33.543054+00:00"
+      },
+      {
+        "completed_cells": 131,
+        "load": [
+          39.3193359375,
+          16.65087890625,
+          6.7978515625
+        ],
+        "pending_or_running": 35,
+        "utc": "2026-12-06T07:58:34.123552+00:00"
+      },
+      {
+        "completed_cells": 135,
+        "load": [
+          41.1357421875,
+          17.40380859375,
+          7.0947265625
+        ],
+        "pending_or_running": 34,
+        "utc": "2026-12-06T07:58:35.901025+00:00"
+      },
+      {
+        "completed_cells": 145,
+        "load": [
+          42.806640625,
+          18.14453125,
+          7.3896484375
+        ],
+        "pending_or_running": 33,
+        "utc": "2026-12-06T07:58:39.724740+00:00"
+      },
+      {
+        "completed_cells": 146,
+        "load": [
+          42.806640625,
+          18.14453125,
+          7.3896484375
+        ],
+        "pending_or_running": 32,
+        "utc": "2026-12-06T07:58:39.759661+00:00"
+      },
+      {
+        "completed_cells": 150,
+        "load": [
+          42.806640625,
+          18.14453125,
+          7.3896484375
+        ],
+        "pending_or_running": 31,
+        "utc": "2026-12-06T07:58:40.623733+00:00"
+      },
+      {
+        "completed_cells": 153,
+        "load": [
+          42.806640625,
+          18.14453125,
+          7.3896484375
+        ],
+        "pending_or_running": 30,
+        "utc": "2026-12-06T07:58:41.070179+00:00"
+      },
+      {
+        "completed_cells": 159,
+        "load": [
+          42.806640625,
+          18.14453125,
+          7.3896484375
+        ],
+        "pending_or_running": 29,
+        "utc": "2026-12-06T07:58:42.752088+00:00"
+      },
+      {
+        "completed_cells": 176,
+        "load": [
+          44.263671875,
+          18.8564453125,
+          7.677734375
+        ],
+        "pending_or_running": 28,
+        "utc": "2026-12-06T07:58:47.803068+00:00"
+      },
+      {
+        "completed_cells": 181,
+        "load": [
+          45.28369140625,
+          19.48974609375,
+          7.94287109375
+        ],
+        "pending_or_running": 27,
+        "utc": "2026-12-06T07:58:50.932824+00:00"
+      },
+      {
+        "completed_cells": 187,
+        "load": [
+          46.06201171875,
+          20.07958984375,
+          8.19580078125
+        ],
+        "pending_or_running": 26,
+        "utc": "2026-12-06T07:58:54.828564+00:00"
+      },
+      {
+        "completed_cells": 194,
+        "load": [
+          46.85791015625,
+          20.67626953125,
+          8.45263671875
+        ],
+        "pending_or_running": 25,
+        "utc": "2026-12-06T07:59:00.477455+00:00"
+      },
+      {
+        "completed_cells": 202,
+        "load": [
+          47.43017578125,
+          21.22998046875,
+          8.69775390625
+        ],
+        "pending_or_running": 24,
+        "utc": "2026-12-06T07:59:06.519336+00:00"
+      },
+      {
+        "completed_cells": 209,
+        "load": [
+          47.79638671875,
+          21.7412109375,
+          8.9306640625
+        ],
+        "pending_or_running": 23,
+        "utc": "2026-12-06T07:59:10.866432+00:00"
+      },
+      {
+        "completed_cells": 215,
+        "load": [
+          47.79638671875,
+          21.7412109375,
+          8.9306640625
+        ],
+        "pending_or_running": 22,
+        "utc": "2026-12-06T07:59:14.054510+00:00"
+      },
+      {
+        "completed_cells": 220,
+        "load": [
+          48.05322265625,
+          22.22705078125,
+          9.15673828125
+        ],
+        "pending_or_running": 21,
+        "utc": "2026-12-06T07:59:16.838135+00:00"
+      },
+      {
+        "completed_cells": 230,
+        "load": [
+          48.27294921875,
+          23.12548828125,
+          9.58935546875
+        ],
+        "pending_or_running": 20,
+        "utc": "2026-12-06T07:59:27.771079+00:00"
+      },
+      {
+        "completed_cells": 237,
+        "load": [
+          48.05810546875,
+          24.3115234375,
+          10.1953125
+        ],
+        "pending_or_running": 19,
+        "utc": "2026-12-06T07:59:41.467081+00:00"
+      },
+      {
+        "completed_cells": 244,
+        "load": [
+          48.33056640625,
+          25.912109375,
+          11.02294921875
+        ],
+        "pending_or_running": 19,
+        "utc": "2026-12-06T08:00:01.471409+00:00"
+      },
+      {
+        "completed_cells": 245,
+        "load": [
+          48.38427734375,
+          26.29541015625,
+          11.22705078125
+        ],
+        "pending_or_running": 18,
+        "utc": "2026-12-06T08:00:05.716389+00:00"
+      },
+      {
+        "completed_cells": 255,
+        "load": [
+          47.85546875,
+          27.2607421875,
+          11.78515625
+        ],
+        "pending_or_running": 17,
+        "utc": "2026-12-06T08:00:21.725651+00:00"
+      },
+      {
+        "completed_cells": 259,
+        "load": [
+          47.78662109375,
+          27.5888671875,
+          11.974609375
+        ],
+        "pending_or_running": 16,
+        "utc": "2026-12-06T08:00:27.343917+00:00"
+      },
+      {
+        "completed_cells": 261,
+        "load": [
+          47.56298828125,
+          27.8779296875,
+          12.15234375
+        ],
+        "pending_or_running": 15,
+        "utc": "2026-12-06T08:00:30.131126+00:00"
+      },
+      {
+        "completed_cells": 265,
+        "load": [
+          47.4375,
+          28.17919921875,
+          12.33447265625
+        ],
+        "pending_or_running": 14,
+        "utc": "2026-12-06T08:00:35.919381+00:00"
+      },
+      {
+        "completed_cells": 271,
+        "load": [
+          47.20361328125,
+          28.765625,
+          12.69580078125
+        ],
+        "pending_or_running": 13,
+        "utc": "2026-12-06T08:00:45.063509+00:00"
+      },
+      {
+        "completed_cells": 273,
+        "load": [
+          46.94677734375,
+          29.0185546875,
+          12.8642578125
+        ],
+        "pending_or_running": 12,
+        "utc": "2026-12-06T08:00:49.882206+00:00"
+      },
+      {
+        "completed_cells": 276,
+        "load": [
+          46.94677734375,
+          29.0185546875,
+          12.8642578125
+        ],
+        "pending_or_running": 11,
+        "utc": "2026-12-06T08:00:53.039607+00:00"
+      },
+      {
+        "completed_cells": 278,
+        "load": [
+          46.71044921875,
+          29.267578125,
+          13.03173828125
+        ],
+        "pending_or_running": 10,
+        "utc": "2026-12-06T08:00:56.199353+00:00"
+      },
+      {
+        "completed_cells": 279,
+        "load": [
+          46.71044921875,
+          29.267578125,
+          13.03173828125
+        ],
+        "pending_or_running": 9,
+        "utc": "2026-12-06T08:00:59.628214+00:00"
+      },
+      {
+        "completed_cells": 280,
+        "load": [
+          46.0595703125,
+          29.70361328125,
+          13.34765625
+        ],
+        "pending_or_running": 8,
+        "utc": "2026-12-06T08:01:07.679466+00:00"
+      },
+      {
+        "completed_cells": 282,
+        "load": [
+          44.71728515625,
+          30.208984375,
+          13.77587890625
+        ],
+        "pending_or_running": 7,
+        "utc": "2026-12-06T08:01:19.696046+00:00"
+      },
+      {
+        "completed_cells": 283,
+        "load": [
+          43.84423828125,
+          30.4990234375,
+          14.046875
+        ],
+        "pending_or_running": 6,
+        "utc": "2026-12-06T08:01:30.632484+00:00"
+      },
+      {
+        "completed_cells": 284,
+        "load": [
+          43.84423828125,
+          30.4990234375,
+          14.046875
+        ],
+        "pending_or_running": 5,
+        "utc": "2026-12-06T08:01:32.216000+00:00"
+      },
+      {
+        "completed_cells": 285,
+        "load": [
+          42.95166015625,
+          30.7470703125,
+          14.30419921875
+        ],
+        "pending_or_running": 4,
+        "utc": "2026-12-06T08:01:41.158315+00:00"
+      },
+      {
+        "completed_cells": 285,
+        "load": [
+          41.09521484375,
+          31.1201171875,
+          14.77783203125
+        ],
+        "pending_or_running": 4,
+        "utc": "2026-12-06T08:02:01.165140+00:00"
+      },
+      {
+        "completed_cells": 285,
+        "load": [
+          39.14306640625,
+          31.3232421875,
+          15.19384765625
+        ],
+        "pending_or_running": 4,
+        "utc": "2026-12-06T08:02:21.170577+00:00"
+      },
+      {
+        "completed_cells": 287,
+        "load": [
+          37.7822265625,
+          31.40576171875,
+          15.4794921875
+        ],
+        "pending_or_running": 3,
+        "utc": "2026-12-06T08:02:37.583899+00:00"
+      },
+      {
+        "completed_cells": 288,
+        "load": [
+          36.3466796875,
+          31.40185546875,
+          15.73388671875
+        ],
+        "pending_or_running": 2,
+        "utc": "2026-12-06T08:02:52.480766+00:00"
+      },
+      {
+        "completed_cells": 288,
+        "load": [
+          34.60791015625,
+          31.326171875,
+          16.0439453125
+        ],
+        "pending_or_running": 2,
+        "utc": "2026-12-06T08:03:12.486424+00:00"
+      },
+      {
+        "completed_cells": 289,
+        "load": [
+          34.052734375,
+          31.31494140625,
+          16.20458984375
+        ],
+        "pending_or_running": 1,
+        "utc": "2026-12-06T08:03:20.682258+00:00"
+      },
+      {
+        "completed_cells": 289,
+        "load": [
+          32.1181640625,
+          31.05029296875,
+          16.44091796875
+        ],
+        "pending_or_running": 1,
+        "utc": "2026-12-06T08:03:40.690371+00:00"
+      },
+      {
+        "completed_cells": 289,
+        "load": [
+          30.6640625,
+          30.787109375,
+          16.6669921875
+        ],
+        "pending_or_running": 1,
+        "utc": "2026-12-06T08:04:00.697387+00:00"
+      },
+      {
+        "completed_cells": 289,
+        "load": [
+          29.64111328125,
+          30.5419921875,
+          16.88818359375
+        ],
+        "pending_or_running": 1,
+        "utc": "2026-12-06T08:04:20.705878+00:00"
+      },
+      {
+        "completed_cells": 289,
+        "load": [
+          29.23095703125,
+          30.39208984375,
+          17.13134765625
+        ],
+        "pending_or_running": 1,
+        "utc": "2026-12-06T08:04:40.712407+00:00"
+      },
+      {
+        "completed_cells": 289,
+        "load": [
+          28.51708984375,
+          30.15478515625,
+          17.3369140625
+        ],
+        "pending_or_running": 1,
+        "utc": "2026-12-06T08:05:00.718413+00:00"
+      },
+      {
+        "completed_cells": 289,
+        "load": [
+          27.9267578125,
+          29.916015625,
+          17.533203125
+        ],
+        "pending_or_running": 1,
+        "utc": "2026-12-06T08:05:20.724200+00:00"
+      }
+    ],
+    "start_utc": "2026-12-06T07:57:38.298577+00:00",
+    "thread_env": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "workers": 14
+  },
+  "core_parallel_limit": 14,
+  "maximum_combined_workers": 20,
+  "native_dijkstra_sha256": "35cd97366b9c4a8d064b7a3aa73a794e875ad007e0938eeffa610b0d5763841b",
+  "numpy": "1.26.4",
+  "reliability": {
+    "cap_s": 180,
+    "cbc_threads": 1,
+    "finish_utc": "2026-12-06T08:01:11.750913+00:00",
+    "logical_cpu": 112,
+    "pulp": "3.3.2",
+    "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+    "samples": [
+      {
+        "completed_cells": 59,
+        "load": [
+          33.8642578125,
+          14.14501953125,
+          5.79541015625
+        ],
+        "pending_or_running": 10,
+        "utc": "2026-12-06T07:58:10.926799+00:00"
+      },
+      {
+        "completed_cells": 91,
+        "load": [
+          36.265625,
+          15.3095703125,
+          6.26416015625
+        ],
+        "pending_or_running": 9,
+        "utc": "2026-12-06T07:58:19.636770+00:00"
+      },
+      {
+        "completed_cells": 124,
+        "load": [
+          39.3193359375,
+          16.65087890625,
+          6.7978515625
+        ],
+        "pending_or_running": 8,
+        "utc": "2026-12-06T07:58:30.955592+00:00"
+      },
+      {
+        "completed_cells": 126,
+        "load": [
+          39.3193359375,
+          16.65087890625,
+          6.7978515625
+        ],
+        "pending_or_running": 7,
+        "utc": "2026-12-06T07:58:32.692275+00:00"
+      },
+      {
+        "completed_cells": 139,
+        "load": [
+          41.1357421875,
+          17.40380859375,
+          7.0947265625
+        ],
+        "pending_or_running": 6,
+        "utc": "2026-12-06T07:58:38.210666+00:00"
+      },
+      {
+        "completed_cells": 165,
+        "load": [
+          42.806640625,
+          18.14453125,
+          7.3896484375
+        ],
+        "pending_or_running": 5,
+        "utc": "2026-12-06T07:58:43.831184+00:00"
+      },
+      {
+        "completed_cells": 197,
+        "load": [
+          46.85791015625,
+          20.67626953125,
+          8.45263671875
+        ],
+        "pending_or_running": 5,
+        "utc": "2026-12-06T07:59:03.832937+00:00"
+      },
+      {
+        "completed_cells": 207,
+        "load": [
+          47.43017578125,
+          21.22998046875,
+          8.69775390625
+        ],
+        "pending_or_running": 4,
+        "utc": "2026-12-06T07:59:09.412417+00:00"
+      },
+      {
+        "completed_cells": 227,
+        "load": [
+          48.20947265625,
+          22.6884765625,
+          9.37646484375
+        ],
+        "pending_or_running": 3,
+        "utc": "2026-12-06T07:59:23.110456+00:00"
+      },
+      {
+        "completed_cells": 231,
+        "load": [
+          48.27294921875,
+          23.12548828125,
+          9.58935546875
+        ],
+        "pending_or_running": 2,
+        "utc": "2026-12-06T07:59:27.923267+00:00"
+      },
+      {
+        "completed_cells": 240,
+        "load": [
+          48.05322265625,
+          24.705078125,
+          10.3984375
+        ],
+        "pending_or_running": 2,
+        "utc": "2026-12-06T07:59:47.926316+00:00"
+      },
+      {
+        "completed_cells": 245,
+        "load": [
+          48.38427734375,
+          26.29541015625,
+          11.22705078125
+        ],
+        "pending_or_running": 2,
+        "utc": "2026-12-06T08:00:07.929707+00:00"
+      },
+      {
+        "completed_cells": 246,
+        "load": [
+          48.38427734375,
+          26.29541015625,
+          11.22705078125
+        ],
+        "pending_or_running": 1,
+        "utc": "2026-12-06T08:00:08.481586+00:00"
+      },
+      {
+        "completed_cells": 260,
+        "load": [
+          47.78662109375,
+          27.5888671875,
+          11.974609375
+        ],
+        "pending_or_running": 1,
+        "utc": "2026-12-06T08:00:28.485508+00:00"
+      },
+      {
+        "completed_cells": 271,
+        "load": [
+          47.20361328125,
+          28.765625,
+          12.69580078125
+        ],
+        "pending_or_running": 1,
+        "utc": "2026-12-06T08:00:48.488341+00:00"
+      },
+      {
+        "completed_cells": 280,
+        "load": [
+          46.0595703125,
+          29.70361328125,
+          13.34765625
+        ],
+        "pending_or_running": 1,
+        "utc": "2026-12-06T08:01:08.493239+00:00"
+      }
+    ],
+    "start_utc": "2026-12-06T07:58:10.908457+00:00",
+    "thread_env": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "workers": 6
+  },
+  "reliability_parallel_limit": 6,
+  "source_sha256": {
+    "assemble.py": "65f197911b219aa9b27f0886a4f9d9042510694ad888e04b9f017f95a9683b9d",
+    "certify.py": "b0f481e1b41c67d6726495bae24ed282ed5c71af7c60c33e30eb376a8f7ea65c",
+    "finite.py": "5816669684e3ce272a27dd41d70393a090fdbec6a9aed75f4111dfc80806983c",
+    "fractional.py": "7a1137d7b0a284dedf2783fdf405de4649b0531e17a954d652be08d4629ac3cc",
+    "graph.py": "2437f846207df996e433cd1de2001fad48f9fc922a592bf5483cc55e1f0d2bd0",
+    "hub.py": "4cb3e9af2e13a47284b99915088b789af621d70b2db9924c22f6a33f0b09e198",
+    "inputs.py": "952c192501f44854bfab3d6ceaca0ad23917584c1392e862f666e5009d250dea",
+    "lengths.c": "26e68ee5e3244d0115d11e64f58a4ccff1ace7485b9e7312354a9695aff78a9c",
+    "neighborhood.py": "02d3daa7a61c37b1685b85081ad98d087ca5fc18fde32845011303c30e96e97e",
+    "optimization.py": "d8fc41a6de61002d66ddd9f12784a9b7b554ea2b50c46e836e590705833321ec",
+    "refine.py": "f1c7fe00c19dbcc76396cd45eed4c546c7b6ef37662fe96bb6c2a1dc84d166d1",
+    "replay.py": "817385cbdc405b98e9cd00d126d775e20d0f5891327bd0e988e80d256343985d",
+    "run.py": "85a15e1f400b1db8815a8cdbf7cefb8d0b2842e058172581e31cd1a2971a8800",
+    "seal.py": "dfe3dea7357c3fe23f4ce41ebb0052ab203ae3c82de97ebd9a0e1c9bb008a1f4",
+    "unrestricted.py": "476342d51f577830cc8b5c3aac8f15739155b833beed99f8c6e00895497ce8f6"
+  },
+  "supplementary_certificates": [
+    {
+      "city": "Winterswijk",
+      "final": {
+        "cap_s": 180,
+        "engine": "frozen topological PACE at infinity; millimetre and independent Python replay",
+        "lower_bound": 71,
+        "objective": 71,
+        "optimal": 71,
+        "seconds": 7.745912211001269,
+        "status": "optimal"
+      },
+      "primary": {
+        "cap_s": 180,
+        "cuts": 620,
+        "integer_master_rounds": 22,
+        "lower_bound": 71,
+        "objective": 174,
+        "optimal": null,
+        "seconds": 180.1138979080024,
+        "separation_calls": 8586,
+        "status": "time_limit"
+      },
+      "representation": "P",
+      "theta": "inf",
+      "workload": "Prox-Hetero"
+    },
+    {
+      "city": "Winterswijk",
+      "final": {
+        "cap_s": 180,
+        "engine": "frozen topological PACE at infinity; millimetre and independent Python replay",
+        "lower_bound": 78,
+        "objective": 78,
+        "optimal": 78,
+        "seconds": 9.174303482999676,
+        "status": "optimal"
+      },
+      "primary": {
+        "cap_s": 180,
+        "cuts": 608,
+        "integer_master_rounds": 18,
+        "lower_bound": 77,
+        "objective": 209,
+        "optimal": null,
+        "seconds": 180.12535554699934,
+        "separation_calls": 8538,
+        "status": "time_limit"
+      },
+      "representation": "Q",
+      "theta": "inf",
+      "workload": "Prox-Hetero"
+    },
+    {
+      "city": "Winterswijk",
+      "final": {
+        "cap_s": 180,
+        "engine": "frozen topological PACE at infinity; millimetre and independent Python replay",
+        "lower_bound": 85,
+        "objective": 85,
+        "optimal": 85,
+        "seconds": 7.451673118001054,
+        "status": "optimal"
+      },
+      "primary": {
+        "cap_s": 180,
+        "cuts": 629,
+        "integer_master_rounds": 18,
+        "lower_bound": 84,
+        "objective": 207,
+        "optimal": null,
+        "seconds": 180.10439431099803,
+        "separation_calls": 9280,
+        "status": "time_limit"
+      },
+      "representation": "edge",
+      "theta": "inf",
+      "workload": "Prox-Hetero"
+    },
+    {
+      "city": "Manhattan",
+      "final": {
+        "LP_rounds": 36,
+        "cap_s": 180,
+        "cuts": 887,
+        "engine": "zero-length hub contraction, envelope-specific integer-layer fractional path pricing and decomposed master",
+        "integer_master_rounds": 3,
+        "lower_bound": 119,
+        "objective": 119,
+        "optimal": 119,
+        "seconds": 74.6951160719982,
+        "status": "optimal"
+      },
+      "primary": {
+        "cap_s": 180,
+        "cuts": 598,
+        "integer_master_rounds": 21,
+        "lower_bound": 119,
+        "objective": 184,
+        "optimal": null,
+        "seconds": 180.12835714899848,
+        "separation_calls": 8013,
+        "status": "time_limit"
+      },
+      "representation": "Q",
+      "theta": "2.00",
+      "workload": "Prox-Hetero"
+    },
+    {
+      "city": "Manhattan",
+      "final": {
+        "cap_s": 180,
+        "engine": "frozen topological PACE at infinity; millimetre and independent Python replay",
+        "lower_bound": 131,
+        "objective": 131,
+        "optimal": 131,
+        "seconds": 13.988970073998644,
+        "status": "optimal"
+      },
+      "primary": {
+        "cap_s": 180,
+        "cuts": 685,
+        "integer_master_rounds": 5,
+        "lower_bound": 125,
+        "objective": 187,
+        "optimal": null,
+        "seconds": 180.21366249499988,
+        "separation_calls": 7557,
+        "status": "time_limit"
+      },
+      "representation": "Q",
+      "theta": "inf",
+      "workload": "Prox-Hetero"
+    },
+    {
+      "city": "Utrecht",
+      "final": {
+        "cap_s": 180,
+        "engine": "frozen topological PACE at infinity; millimetre and independent Python replay",
+        "lower_bound": 75,
+        "objective": 75,
+        "optimal": 75,
+        "seconds": 16.18674939900302,
+        "status": "optimal"
+      },
+      "primary": {
+        "cap_s": 180,
+        "cuts": 535,
+        "integer_master_rounds": 31,
+        "lower_bound": 75,
+        "objective": 139,
+        "optimal": null,
+        "seconds": 180.09542930399766,
+        "separation_calls": 8020,
+        "status": "time_limit"
+      },
+      "representation": "Q",
+      "theta": "inf",
+      "workload": "Prox-Hetero"
+    },
+    {
+      "city": "Rotterdam",
+      "final": {
+        "cap_s": 180,
+        "engine": "frozen topological PACE at infinity; millimetre and independent Python replay",
+        "lower_bound": 105,
+        "objective": 105,
+        "optimal": 105,
+        "seconds": 31.524912663997384,
+        "status": "optimal"
+      },
+      "primary": {
+        "cap_s": 180,
+        "cuts": 739,
+        "integer_master_rounds": 22,
+        "lower_bound": 102,
+        "objective": 170,
+        "optimal": null,
+        "seconds": 180.13417174599817,
+        "separation_calls": 8103,
+        "status": "time_limit"
+      },
+      "representation": "Q",
+      "theta": "inf",
+      "workload": "Prox-Hetero"
+    },
+    {
+      "city": "Rotterdam",
+      "final": {
+        "cap_s": 180,
+        "engine": "frozen topological PACE at infinity; millimetre and independent Python replay",
+        "lower_bound": 101,
+        "objective": 101,
+        "optimal": 101,
+        "seconds": 29.921006313998078,
+        "status": "optimal"
+      },
+      "primary": {
+        "cap_s": 180,
+        "cuts": 659,
+        "integer_master_rounds": 15,
+        "lower_bound": 97,
+        "objective": 218,
+        "optimal": null,
+        "seconds": 180.14484791799987,
+        "separation_calls": 10384,
+        "status": "time_limit"
+      },
+      "representation": "edge",
+      "theta": "inf",
+      "workload": "Prox-Hetero"
+    },
+    {
+      "city": "Rotterdam",
+      "final": {
+        "cap_s": 180,
+        "certificate": "first-pass integer master lower bound meets independently replayed Suite 2 witness cost",
+        "lower_bound": 82,
+        "objective": 82,
+        "optimal": 82,
+        "seconds": 180.16528905000087,
+        "status": "optimal",
+        "witness_source_sha256": "2b2f502c92a6ecce3e50d15f7d24c055c16c223520e59617c85157f7fd7d8579"
+      },
+      "primary": {
+        "cap_s": 180,
+        "cuts": 693,
+        "integer_master_rounds": 27,
+        "lower_bound": 82,
+        "objective": 189,
+        "optimal": null,
+        "seconds": 180.16528905000087,
+        "separation_calls": 11901,
+        "status": "time_limit"
+      },
+      "representation": "absorb",
+      "theta": "inf",
+      "workload": "Prox-Hetero"
+    }
+  ]
+}

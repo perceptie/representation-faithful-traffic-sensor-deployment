@@ -1,0 +1,166 @@
+{
+  "finite": {
+    "graphs": 4096,
+    "weights": [
+      2,
+      5
+    ],
+    "selections": 4,
+    "ordered_pairs_excluding_diagonal": 12,
+    "counts": {
+      "separator_checks": 786432,
+      "separator_mismatches": 0,
+      "surviving_checks": 163840,
+      "selected_endpoint_checks": 229376
+    },
+    "global_confusion": {
+      "False": {
+        "safe=0,equal=0": 2496,
+        "safe=1,equal=1": 1600
+      },
+      "True": {
+        "safe=0,equal=0": 2496,
+        "safe=1,equal=1": 1600
+      }
+    },
+    "envelope": {
+      "port_safe_OD_checks": 41280,
+      "port_explicit_failures": 0,
+      "port_merge_failures": 192,
+      "site_safe_OD_checks": 41280,
+      "site_explicit_failures": 0,
+      "site_merge_failures": 0
+    }
+  },
+  "four_port_cycle": {
+    "physical": [
+      8,
+      2
+    ],
+    "charged_explicit_hub": [
+      6,
+      2
+    ],
+    "uncharged_transfer_hub": [
+      4,
+      2
+    ],
+    "merged": [
+      2,
+      2
+    ]
+  },
+  "distance_order": [
+    "per_port",
+    "distinct_site"
+  ],
+  "four_vertex_local_merge": {
+    "P": [
+      4,
+      2
+    ],
+    "Q": [
+      4,
+      2
+    ],
+    "M": [
+      2,
+      2
+    ]
+  },
+  "three_site_false_reliability": {
+    "costs": [
+      1,
+      2,
+      4
+    ],
+    "read_probability": [
+      "4/5",
+      "13/20",
+      "9/10"
+    ],
+    "site_sequence": [
+      "a",
+      "a",
+      "b",
+      "c"
+    ],
+    "certified_objectives": {
+      "port": 1,
+      "site": 5
+    },
+    "replay": {
+      "plan_sha256": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+      "selected_count": 1,
+      "cost": 1,
+      "queries": 1,
+      "port_leaks": 0,
+      "port_rational_leaks": 0,
+      "site_leaks": 1,
+      "site_rational_leaks": 1,
+      "worst_escape": {
+        "port": "1/25",
+        "site": "1/5",
+        "site_decimal": 0.2
+      },
+      "wall_s": 0.000709556999936467
+    }
+  },
+  "integer_encoding_checks": 648,
+  "engine_validation": {
+    "directed_graphs": 64,
+    "all_selections": 4,
+    "terminals_including_diagonal": 9,
+    "score_distance_comparisons": 9216,
+    "fractional_checks": 1152,
+    "exact_probability_comparisons": 512,
+    "enumerated_optimum_comparisons": 18,
+    "compact_optimum_comparisons": 6,
+    "discrepancies": 0,
+    "wall_s": 0.9997817190014757
+  },
+  "supplementary_checks": {
+    "surviving_diagonal_checks": 81920,
+    "single_threshold_equal_tests": 40,
+    "unequal_distances": 4,
+    "merge_witness": {
+      "P": [
+        4,
+        2
+      ],
+      "Q": [
+        4,
+        2
+      ],
+      "M": [
+        2,
+        2
+      ]
+    },
+    "heterogeneous_p95_recourse": {
+      "port": {
+        "P": 2,
+        "Q": 3,
+        "greedy": 2,
+        "subset": 2,
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      "site": {
+        "P": 2,
+        "Q": 3,
+        "greedy": 2,
+        "subset": 2,
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "fractional_potential_tests": 90
+  }
+}

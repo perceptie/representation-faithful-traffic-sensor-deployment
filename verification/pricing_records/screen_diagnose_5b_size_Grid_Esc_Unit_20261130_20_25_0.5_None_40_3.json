@@ -1,0 +1,43 @@
+{
+  "case": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_40_3",
+  "mode": "diagnose",
+  "kind": "screen",
+  "cap_s": 2.5,
+  "solve_start": 3001544.321224796,
+  "state": "hard_limit",
+  "result": {
+    "mwu": {
+      "dual_lb": 5.0,
+      "rounds": 10,
+      "seed_rows": 30,
+      "median_round_ms": 5.934418877586722,
+      "init_ms": 32.147277146577835,
+      "wall_s": 0.09287819731980562
+    },
+    "init_primal_s": 0.5424300120212138,
+    "root": [],
+    "master": [],
+    "cut_passes": [],
+    "misses": {
+      "fractional_queries": 0,
+      "positive_occurrence_discounts": 0,
+      "oracle_violated": 0,
+      "oracle_clear": 0,
+      "oracle_unknown": 0,
+      "additive_hit": 0,
+      "v2_pricing_miss_witness": 0,
+      "unperturbed_miss_witness": 0
+    },
+    "raw_exact": null,
+    "raw_lower": 5.0,
+    "strengthened_lower": null,
+    "exact_root_rational": null,
+    "upper": 59,
+    "lower": 5.0,
+    "status": "time_limit",
+    "wall_s": 0.6480248207226396,
+    "path_rows": 387,
+    "extra_by_family": {}
+  },
+  "observed_s": 2.5455479230731726
+}

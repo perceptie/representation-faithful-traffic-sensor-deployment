@@ -1,0 +1,62 @@
+{
+  "spoorlaan": {
+    "request": "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=2024_orthoHR&STYLES=&FORMAT=image/jpeg&CRS=EPSG:25831&WIDTH=1200&HEIGHT=900&BBOX=614614,5794045,614710,5794117",
+    "sha256": "e43a14ca33f08bb9c6eb660c79a11ff501d707142d3e7be6f88913d264296d1f",
+    "bbox": [
+      614614,
+      5794045,
+      614710,
+      5794117
+    ],
+    "crs": "EPSG:25831",
+    "size": [
+      1200,
+      900
+    ]
+  },
+  "junction": {
+    "request": "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=2024_orthoHR&STYLES=&FORMAT=image/jpeg&CRS=EPSG:25831&WIDTH=1200&HEIGHT=900&BBOX=613990,5793486,614086,5793558",
+    "sha256": "f143a0f4f9e13e68d39f2db57635a4efd9862e186bb6679e704037ce5c74a86a",
+    "bbox": [
+      613990,
+      5793486,
+      614086,
+      5793558
+    ],
+    "crs": "EPSG:25831",
+    "size": [
+      1200,
+      900
+    ]
+  },
+  "long": {
+    "request": "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=2024_orthoHR&STYLES=&FORMAT=image/jpeg&CRS=EPSG:25831&WIDTH=2000&HEIGHT=1000&BBOX=613275,5792086,620775,5795836",
+    "sha256": "c2ca71f58310af38aeec2c58e5d5cf8901221a3ad183960cc45ca1874e72afec",
+    "bbox": [
+      613275,
+      5792086,
+      620775,
+      5795836
+    ],
+    "crs": "EPSG:25831",
+    "size": [
+      2000,
+      1000
+    ]
+  },
+  "short": {
+    "request": "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=2024_orthoHR&STYLES=&FORMAT=image/jpeg&CRS=EPSG:25831&WIDTH=1400&HEIGHT=1274&BBOX=613833,5793289,614933,5794290",
+    "sha256": "bc3d181217faa264066e468937b998467edc1b22fdc277303a5d3c21878d250c",
+    "bbox": [
+      613833,
+      5793289,
+      614933,
+      5794290
+    ],
+    "crs": "EPSG:25831",
+    "size": [
+      1400,
+      1274
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "case": "4_Manhattan_Unif_Unit_20261130_20_25_0.5_None_None_None",
+  "mode": "cuts",
+  "kind": "screen",
+  "cap_s": 4.0,
+  "solve_start": 3001657.353149479,
+  "state": "hard_limit",
+  "result": {
+    "mwu": {
+      "dual_lb": 7.0,
+      "rounds": 10,
+      "seed_rows": 28,
+      "median_round_ms": 0.9229020215570927,
+      "init_ms": 9.287266992032528,
+      "wall_s": 0.01788145210593939
+    },
+    "init_primal_s": 0.2047354681417346,
+    "root": [],
+    "master": [],
+    "cut_passes": [],
+    "misses": {
+      "fractional_queries": 0,
+      "positive_occurrence_discounts": 0,
+      "oracle_violated": 0,
+      "oracle_clear": 0,
+      "oracle_unknown": 0,
+      "additive_hit": 0,
+      "v2_pricing_miss_witness": 0,
+      "unperturbed_miss_witness": 0
+    },
+    "raw_exact": null,
+    "raw_lower": 7.0,
+    "strengthened_lower": null,
+    "exact_root_rational": null,
+    "upper": 48,
+    "lower": 7.0,
+    "status": "time_limit",
+    "wall_s": 0.229615134652704,
+    "path_rows": 325,
+    "extra_by_family": {}
+  },
+  "observed_s": 4.003069114405662
+}

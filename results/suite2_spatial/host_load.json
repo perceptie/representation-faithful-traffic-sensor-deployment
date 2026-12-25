@@ -1,0 +1,2275 @@
+{
+  "audit_stage_seconds": {
+    "archived_Cpp_and_python_finite_rerun_wall": 5.717572565001319,
+    "c11_cpu_by_n": {
+      "4": 0.004057,
+      "5": 1.277877
+    },
+    "structure_wall": 58.276325327999075
+  },
+  "backoff_rule": "fixed concurrency; 20 single-thread solver workers",
+  "cap_s": 180,
+  "coarse_engine_sha256": {
+    "_fast_dijkstra.so": "8948554faf167d15bd4254e3467863c507d058d233f2b50ca871a1c5d2df888a",
+    "engine.py": "6a5eacb8fc85db296aa33591bcf5b7eb7823c2f60f4f09b517896af5815e3388",
+    "fast_dijkstra.c": "a0cae7317d7a9215c844e8cc282ea2db4355dda6e73d043538e57edbaded498a",
+    "master.py": "ab72a1a4c8eab937bde5efa0137a94a3ca34341fa475f9bef17b5cba56e8e817",
+    "native.py": "2476132e2b4e97d28d7668f15f0b0098f00dbbae65a8e690d68d5e1b461f8e1e",
+    "port_flow.c": "2d83882ccc22abd0bbd17ded64d99a5dc36ed98244719993ca967f72f03d46e5",
+    "primal.py": "244cbfc2a1f5c57258b2a6a19277538daa2be3bfbe82e19b55e92d20558af27c",
+    "quotient.py": "5f451d8880b0c94fb34b9da69436ea009d5168e6a84b65a13da5d7f814fd9913",
+    "root_budget.py": "48ff47bd07a2170181c261e73fb57e10d6d699025954ee6fbae6926b4ab97da1"
+  },
+  "completed": 100,
+  "concurrency_policy": "Up to 20 concurrently solving cases; the 300 s supplementary attempt runs one CBC thread. No host-load backoff on the primary batch.",
+  "environment_settings": {
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PROJ_NETWORK": "OFF",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "0"
+  },
+  "executable_versions": {
+    "cbc": [
+      "Welcome to the CBC MILP Solver ",
+      "Version: 2.10.3 ",
+      "Build Date: Dec 15 2019 ",
+      ""
+    ],
+    "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0",
+    "platform": "Linux-6.11.0-26-generic-x86_64-with-glibc2.39"
+  },
+  "finish_utc": "2026-12-06T07:57:11.841900+00:00",
+  "followup_attempts": [
+    {
+      "case": "Rotterdam_Prox_edge_50",
+      "first_solve": {
+        "cap_s": 180,
+        "cuts": 910,
+        "engine": "_run_method",
+        "iterations": 18,
+        "lower_bound": 174,
+        "optimal": null,
+        "raw_cost": 241,
+        "seconds": 180.00961199899757,
+        "status": "time_limit"
+      },
+      "followup_solve": {
+        "cap_s": 300,
+        "cuts": null,
+        "engine": "alternate",
+        "iterations": null,
+        "lower_bound": 174,
+        "optimal": null,
+        "raw_cost": 179,
+        "seconds": 300.1005503910019,
+        "status": "time_limit"
+      }
+    }
+  ],
+  "logical_cpus": 112,
+  "meta": {
+    "cbc_sha256": "2e17077752aa52b06385ad248c9e90bb4f1ce34038c34c94e1012ca6adea5cc7",
+    "cbc_threads": 1,
+    "frozen_inputs": {
+      "probe1": {
+        "SHA256SUMS": "7c616bedb4d683d44c48e651bae0cfcd58905fcd20f898b6aa9f88458e78a8c5",
+        "exhaustive.cpp": "b01cd4f694745640de6c9968a10629891b75c577a51592bd5f0fc8e5224f8438",
+        "json/environment.json": "8061a985bcc4becc175956757f0c0e8c381a2bc8501db9bfaa050af7144aac5b",
+        "json/exhaustive.json": "935677e0beee3f40b2921ce7fe02434de72b772f5ebe4c54c3bf971de51f34c7",
+        "json/spatial_Amsterdam_15_edge_Esc.json": "c130eb5d8b957da10c86e6e8c21e02cb5f6d791a57fea6197e5ce732e81ec948",
+        "json/spatial_Amsterdam_15_edge_Prox.json": "bd3bb9ce74afa879108664ab01ea7843e9c829c5cf2b88c2371f00717d98326b",
+        "json/spatial_Amsterdam_20_edge_Esc.json": "404e4d84a245b9ae048d261a1fd9ba0eef94b8f1c35b2159d42751f94af3dd14",
+        "json/spatial_Amsterdam_20_edge_Prox.json": "02e83170a61a3eb2e2e73cd47da2a7c869485b74c9a9414f3b13f7576b40274a",
+        "json/spatial_Amsterdam_30_edge_Esc.json": "2a433ced9822e5f579d88c76f9adc4d4726b519a74a3295f44151bd68f0582e0",
+        "json/spatial_Amsterdam_30_edge_Prox.json": "0083bdfca8ce00395a24a2f70d6d67c8139f0dd7da23ec93f31fcb7e65ca4106",
+        "json/spatial_Amsterdam_50_edge_Esc.json": "e393d7a6cd3426325a637875a5f51b2ddd69369758e9246e95d30c866ff6ead1",
+        "json/spatial_Amsterdam_50_edge_Prox.json": "05efc102b701abc1f399c8ec79a0629b8ea2797d523931f53f4d1f59985f7259",
+        "json/spatial_Manhattan_15_edge_Esc.json": "593c035f77280dbf5f3b5fa3a32606270ecdd2a29e2243279cd1b1a8106b1ae8",
+        "json/spatial_Manhattan_15_edge_Prox.json": "3c4f209d05aa7c5606c3d1d78fa24df6b38fd8831c3be221d4601ed87ee0c503",
+        "json/spatial_Manhattan_20_edge_Esc.json": "3695e103223978df26200b85ed53ffe47cbb4d32ef355d01a2fa1335f0a68d6c",
+        "json/spatial_Manhattan_20_edge_Prox.json": "c4fbb7ebdd5d309c34e49c52b106a3019675568ecc9d89670915e9b2d50ad700",
+        "json/spatial_Manhattan_30_edge_Esc.json": "375e7144317950504d738697ba9a256a9b173c4f4b38dba89fec4475f41d13f3",
+        "json/spatial_Manhattan_30_edge_Prox.json": "e89eb143dcac727bcf08dc8536e8866ce6ed232e4fda4bd2dc84f80fcf852a27",
+        "json/spatial_Manhattan_50_edge_Esc.json": "226781f50a43b9cc497429e0d879b2ffbc01d22d1401ebbaafa4b85d83e799ac",
+        "json/spatial_Manhattan_50_edge_Prox.json": "e9387e6832cc2cf48d73fcbd59ceefeddc1b062141ca7881066bb0a61ee8fc75",
+        "json/spatial_Rotterdam_15_edge_Esc.json": "07d16d1950fa3b5d432ed0ad3732fb9ca8f87ed8c128a9805faa7fed82dce9d2",
+        "json/spatial_Rotterdam_15_edge_Prox.json": "8e2b29d0e46d7244c9e68b0f95295279ad66f5cde0b4b43a10236ca191160ff6",
+        "json/spatial_Rotterdam_20_edge_Esc.json": "8fd275028ae480788813268fd6e4b182ed54f14ed2ee34d81801e717e1004152",
+        "json/spatial_Rotterdam_20_edge_Prox.json": "2c359367b697bf7c8509468231554796397ac7461e1ebd0e924a8d563aaa34c6",
+        "json/spatial_Rotterdam_30_edge_Esc.json": "6e3668e0fee07239bacda86eb2bf59f1d42b3e1f1468694b6687dd964ed920d6",
+        "json/spatial_Rotterdam_30_edge_Prox.json": "e4cdd8dd8eb5f98983ae25202efc5804bac236f31ae99371e87e5fdebd2ba130",
+        "json/spatial_Rotterdam_50_edge_Esc.json": "379b056fc66a93e7b483ce3bdddb59790882be0ead471794774ff15bebe51e60",
+        "json/spatial_Rotterdam_50_edge_Prox.json": "5ef5b75ffc6c8926c08148546069ffde0c7a5a23f579cfcda75845ed0b54381c",
+        "json/spatial_Utrecht_15_edge_Esc.json": "29f2ce25860d2cf7099131d844e090f3cefcf386f82328d7e7cd10b2057f42b0",
+        "json/spatial_Utrecht_15_edge_Prox.json": "b5d67550c703e41107712d59c1ea883175049b0d0f580f48fc1761516d5a5d76",
+        "json/spatial_Utrecht_20_edge_Esc.json": "be11e66079334c8787fd48a65de4b39bf1b0b6abdff93b9ad51642aad7285714",
+        "json/spatial_Utrecht_20_edge_Prox.json": "121a453944ee7ab925b0b81c9c0b7b6d31cb6c8fc64fdec10e6445cb9f1c32cb",
+        "json/spatial_Utrecht_30_edge_Esc.json": "3d86fd6c935b52d7e78522dd14e2b3e0955a41f801e7d767c0022f4089e2aef2",
+        "json/spatial_Utrecht_30_edge_Prox.json": "df9b6f78710b01562aee793c4d952b6385509b095aef6f7b03714cd9508e6654",
+        "json/spatial_Utrecht_50_edge_Esc.json": "80219b5e2c62b714e1fed09b6e7865f18a69403477dd9edabd05f8334d100ad0",
+        "json/spatial_Utrecht_50_edge_Prox.json": "092ab1dc63b0a78eb97930c321a0c171dbb7753443ddf7d513f660857a39ed93",
+        "json/spatial_Winterswijk_15_edge_Esc.json": "27654e2071994f3b822594029aa22494bb8a8d044f00a81b0c3fad96cfdbfa38",
+        "json/spatial_Winterswijk_15_edge_Prox.json": "f9784faeff6c9e96345938d21030cd9489dd899f7ef7064bf193cbd10ae94a37",
+        "json/spatial_Winterswijk_20_edge_Esc.json": "27f02c55e8dfc4bf3c8c8533fb1a540b18493365b2968795ddfb58e49045b0c8",
+        "json/spatial_Winterswijk_20_edge_Prox.json": "847b546bc00422e4b02a2fa428d23c396c770fe244433819648029d2c67c3ead",
+        "json/spatial_Winterswijk_30_edge_Esc.json": "968191b8b36d083f005a7a558b3639030aa1f133480d9dea378a000e54b37fb4",
+        "json/spatial_Winterswijk_30_edge_Prox.json": "dfdcdaa814d9873f7cb7c24ae0fea794e6990f862b62f379c9929d26b08c5256",
+        "json/spatial_Winterswijk_50_edge_Esc.json": "960d4aea073f41330adb3c2aab94e724f8df42dc3da35c57661daf30b8922eff",
+        "json/spatial_Winterswijk_50_edge_Prox.json": "680a2c5159fe685a7db5a2d5fc069e3dd7fa3d89094ecbd596b7e4d5fbc16d29",
+        "json/struct_Amsterdam_15.json": "7926e65275c9a13d3928b609fa6c3375b4de36e4341f49aeabb74eb7abf92587",
+        "json/struct_Amsterdam_20.json": "ca3ca8c9fc5b6b02cccb0d19e0c4d05f8a5a16776f0fd784c92595d8ec60052e",
+        "json/struct_Amsterdam_30.json": "5583b49250e3e2b169a1681b98c7ef1083c5b8daf3e9585cd6be7d9dbc286d60",
+        "json/struct_Amsterdam_50.json": "a408b6d3498dba66c42bfefa937d00530ebd313ffaaf26c68f66ad95cd1c54cd",
+        "json/struct_Manhattan_15.json": "d8ff932c69933867e42b484b34c0e9f2dfa556cd73fc75e225f6f0193256582f",
+        "json/struct_Manhattan_20.json": "801bf4b17f0d1358dda0b79a25a75aac85734888e43431757fdf8e59466aaa02",
+        "json/struct_Manhattan_30.json": "cea96773b52cbcfdf061cfeb649d7ab76f058454cb6ed6f50f5e449f19e5f62d",
+        "json/struct_Manhattan_50.json": "8a974cecd6962c64506f50d6ea789528a93cb5d91ed575ed9bc84cbc89576765",
+        "json/struct_Rotterdam_15.json": "afe076b5c4e97f06a170e3122511138356c17f542d55dbdb7973aba4a895c156",
+        "json/struct_Rotterdam_20.json": "d882e4cc2424150f8aa52934acd4ffd3194d3984852d3616be66889ae7890f0d",
+        "json/struct_Rotterdam_30.json": "ef75aa6d03a77275932801a804d7245203eb75818db4e34868eea4c76d87f4dc",
+        "json/struct_Rotterdam_50.json": "2b163c8c70c037b1f0b679917140b75cef01598fe7e1dbb16fa39a0f0c90b91c",
+        "json/struct_Utrecht_15.json": "d8fb9d0148856deed0213ae2517d0659949edc9db4886e82764a4986dbb76014",
+        "json/struct_Utrecht_20.json": "ae80b6665a1282c73b18351967f9445aaf63f8426e1fa188b7e525032a5de51c",
+        "json/struct_Utrecht_30.json": "9742e2abac90a96ef7a8a021b5ca9a367fbb3331b0e23f96c55628842242e653",
+        "json/struct_Utrecht_50.json": "b017caaff5c14d049947e6d33f6aea4da5514b3e6a107a18f2b8d04601e9a88b",
+        "json/struct_Winterswijk_15.json": "6d90c5fd4bb3d7df53a837aabae70d8b58d193c82d91d875073cfff111d5b97f",
+        "json/struct_Winterswijk_20.json": "2c27581e26e66c62a8493ec5c9847f3bed15292b4530cc786a103ae69c723111",
+        "json/struct_Winterswijk_30.json": "8a17152bdc2d269904bbe009fc90f7ed73ea077eb56528535b7aef94f94a1021",
+        "json/struct_Winterswijk_50.json": "72b7b217840e8e4d0025a38583306884a2324c434e1008d6f9986ab1eaae9e8f",
+        "json/validation.json": "ae791e2741e466191fe643dbc5a08f47198879466d850a7419774ab0547bc07c",
+        "probe_common.py": "770b5e5c9c4b934f1ee9672f1f12d3c0679cda25dea026f7a7128097d36769fc",
+        "run_matrix.py": "30d63ce33e46dec53af4534decec85c27a8f1d237427e07c8d1a102aa8847e33"
+      },
+      "round2": {
+        "SHA256SUMS": "0acd3fe9bdd18b54c04296e76239a2dee42a4ecc6be33299622136d209277ec1",
+        "fast_master.py": "4af94e4f4710a4dc3d333faf89f10dcaac9e91a8a479833d8a7773edfe03b35a",
+        "finite.cpp": "b2395c7807124017712176a410e3b1446a474f90046ec24b454ed01041b59d44",
+        "json/Amsterdam_Prox_absorb20.json": "dcab3fd3b12f5d6cc955457729bc9587066d075b03f75879a67551f02009836c",
+        "json/Amsterdam_Prox_nearest0.json": "1478a99d3a030b7feca5cd7c36a11f478a3ab78407a9c34f210e50500237ef27",
+        "json/finite.json": "816e2560b15c03b82cb0ca5f16e1203a31eb6562282eed0ab74340febd29f335",
+        "json/witness.json": "a5319d0ace802fac3bf6ffae82dd675cd354930de451c3dc421d9424f2d1ef27",
+        "spectrum.py": "6fdd58b2423f18dd1dcf26e8deb73a2c8f1030a7048500206e958214c352de97",
+        "witness_checks.py": "5717b613b8a15f8215c0e9fa60b3be1544f5c93f79cb5da49ce30c16d36a4179"
+      },
+      "v2": {
+        "data/cities/Amsterdam.graph.graphml": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+        "data/cities/Manhattan.graph.graphml": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+        "data/cities/Rotterdam.graph.graphml": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+        "data/cities/Utrecht.graph.graphml": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+        "data/cities/Winterswijk.graph.graphml": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+        "data/cities/manifest.json": "124671b0bd23bdf81466013bfadc9e9149303a51b54846918768ad713e7bab93",
+        "results/production/exp1_mincost.json": "e93984a807aef829653bc034d874c6c805c0ef2ba65bd2c1be6e438fc1552b81"
+      }
+    },
+    "native": true,
+    "networkx": "3.2.1",
+    "pulp": "3.3.2",
+    "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+    "python_path": "linux-compute-environment",
+    "source_sha256": "cd59d4b15ebbc466be7d6822c6575c12a41fa91d96427d0947b5cd13145df0c5",
+    "thread_env": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "post_primary_samples": [
+    {
+      "followup_workers": 1,
+      "load": [
+        36.265625,
+        15.3095703125,
+        6.26416015625
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T07:58:21.791906+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        39.3193359375,
+        16.65087890625,
+        6.7978515625
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T07:58:31.792436+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        42.806640625,
+        18.14453125,
+        7.3896484375
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T07:58:41.792798+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        45.28369140625,
+        19.48974609375,
+        7.94287109375
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T07:58:51.793174+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        46.85791015625,
+        20.67626953125,
+        8.45263671875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T07:59:01.793634+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        47.79638671875,
+        21.7412109375,
+        8.9306640625
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T07:59:11.794282+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        48.20947265625,
+        22.6884765625,
+        9.37646484375
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T07:59:21.794669+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        48.2509765625,
+        23.53857421875,
+        9.7958984375
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T07:59:31.795303+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        48.05810546875,
+        24.3115234375,
+        10.1953125
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T07:59:41.795777+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        48.12939453125,
+        25.10888671875,
+        10.60595703125
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T07:59:51.796184+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        48.33056640625,
+        25.912109375,
+        11.02294921875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:00:01.796501+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        48.19287109375,
+        26.62255859375,
+        11.4140625
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:00:11.797018+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        47.85546875,
+        27.2607421875,
+        11.78515625
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:00:21.797550+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        47.56298828125,
+        27.8779296875,
+        12.15234375
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:00:31.798138+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        47.48291015625,
+        28.50830078125,
+        12.5263671875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:00:41.798769+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        46.94677734375,
+        29.0185546875,
+        12.8642578125
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:00:51.799264+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        46.4130859375,
+        29.49560546875,
+        13.19287109375
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:01:01.799727+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        45.654296875,
+        29.8916015625,
+        13.49658203125
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:01:11.800319+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        44.71728515625,
+        30.208984375,
+        13.77587890625
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:01:21.800810+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        43.84423828125,
+        30.4990234375,
+        14.046875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:01:31.801356+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        42.95166015625,
+        30.7470703125,
+        14.30419921875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:01:41.801821+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        42.1162109375,
+        30.97021484375,
+        14.55322265625
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:01:51.802380+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        41.09521484375,
+        31.1201171875,
+        14.77783203125
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:02:01.802912+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        40.07763671875,
+        31.2314453125,
+        14.98974609375
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:02:11.803432+00:00"
+    },
+    {
+      "followup_workers": 1,
+      "load": [
+        39.14306640625,
+        31.3232421875,
+        15.19384765625
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:02:21.803938+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        38.11181640625,
+        31.36181640625,
+        15.37939453125
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:02:31.804665+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        37.31884765625,
+        31.416015625,
+        15.568359375
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:02:41.805313+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        36.3466796875,
+        31.40185546875,
+        15.73388671875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:02:51.805767+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        35.43798828125,
+        31.37158203125,
+        15.89208984375
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:03:01.806310+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        34.60791015625,
+        31.326171875,
+        16.0439453125
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:03:11.806775+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        34.052734375,
+        31.31494140625,
+        16.20458984375
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:03:21.807376+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        33.04833984375,
+        31.18896484375,
+        16.326171875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:03:31.807849+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        32.1181640625,
+        31.05029296875,
+        16.44091796875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:03:41.808396+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        31.33056640625,
+        30.91650390625,
+        16.5546875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:03:51.808920+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        30.6640625,
+        30.787109375,
+        16.6669921875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:04:01.809556+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        30.02685546875,
+        30.6455078125,
+        16.77294921875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:04:11.810031+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        29.64111328125,
+        30.5419921875,
+        16.88818359375
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:04:21.810564+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        29.5419921875,
+        30.49072265625,
+        17.0185546875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:04:31.811347+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        29.23095703125,
+        30.39208984375,
+        17.13134765625
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:04:41.811832+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        28.8876953125,
+        30.27978515625,
+        17.2373046875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:04:51.812402+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        28.51708984375,
+        30.15478515625,
+        17.3369140625
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:05:01.812921+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        28.27734375,
+        30.0498046875,
+        17.44091796875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:05:11.813462+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        27.9267578125,
+        29.916015625,
+        17.533203125
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:05:21.814097+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        27.63037109375,
+        29.78662109375,
+        17.62451171875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:05:31.814645+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        27.45947265625,
+        29.67822265625,
+        17.72021484375
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:05:41.815115+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        27.234375,
+        29.556640625,
+        17.8095703125
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:05:51.815601+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        27.0439453125,
+        29.439453125,
+        17.89794921875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:06:01.816181+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        26.80908203125,
+        29.3095703125,
+        17.97998046875
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:06:11.816747+00:00"
+    },
+    {
+      "followup_workers": 0,
+      "load": [
+        26.9248046875,
+        29.25,
+        18.08251953125
+      ],
+      "stage": "verification_and_followup",
+      "utc": "2026-12-06T08:06:21.817353+00:00"
+    }
+  ],
+  "requested_workers": 20,
+  "samples": [
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Rotterdam_Prox_edge_50",
+        "Rotterdam_Prox_edge_30",
+        "Rotterdam_Prox_edge_20",
+        "Rotterdam_Prox_edge_15",
+        "Rotterdam_Prox_absorb_20",
+        "Rotterdam_Prox_absorb_50",
+        "Rotterdam_Prox_absorb_30",
+        "Rotterdam_Prox_absorb_15",
+        "Rotterdam_Prox_nearest_0",
+        "Rotterdam_Prox_both_0",
+        "Rotterdam_Esc_edge_50",
+        "Rotterdam_Esc_edge_30",
+        "Rotterdam_Esc_edge_20",
+        "Rotterdam_Esc_edge_15",
+        "Rotterdam_Esc_absorb_20",
+        "Rotterdam_Esc_absorb_50",
+        "Rotterdam_Esc_absorb_30",
+        "Rotterdam_Esc_absorb_15",
+        "Rotterdam_Esc_nearest_0",
+        "Rotterdam_Esc_both_0"
+      ],
+      "load": [
+        0.3759765625,
+        0.1572265625,
+        0.45458984375
+      ],
+      "utc": "2026-12-06T07:54:08.177659+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        3.06884765625,
+        0.71923828125,
+        0.634765625
+      ],
+      "utc": "2026-12-06T07:54:13.179449+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Prox_edge_50"
+      ],
+      "load": [
+        3.06884765625,
+        0.71923828125,
+        0.634765625
+      ],
+      "utc": "2026-12-06T07:54:13.519115+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Prox_edge_30"
+      ],
+      "load": [
+        3.06884765625,
+        0.71923828125,
+        0.634765625
+      ],
+      "utc": "2026-12-06T07:54:13.701897+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Prox_edge_20"
+      ],
+      "load": [
+        3.06884765625,
+        0.71923828125,
+        0.634765625
+      ],
+      "utc": "2026-12-06T07:54:13.976949+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Prox_edge_15"
+      ],
+      "load": [
+        3.06884765625,
+        0.71923828125,
+        0.634765625
+      ],
+      "utc": "2026-12-06T07:54:14.076682+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Prox_absorb_20"
+      ],
+      "load": [
+        3.06884765625,
+        0.71923828125,
+        0.634765625
+      ],
+      "utc": "2026-12-06T07:54:14.178332+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Prox_absorb_50"
+      ],
+      "load": [
+        4.5048828125,
+        1.05615234375,
+        0.74462890625
+      ],
+      "utc": "2026-12-06T07:54:14.671312+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Prox_absorb_30"
+      ],
+      "load": [
+        4.5048828125,
+        1.05615234375,
+        0.74462890625
+      ],
+      "utc": "2026-12-06T07:54:15.077448+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Prox_absorb_15"
+      ],
+      "load": [
+        4.5048828125,
+        1.05615234375,
+        0.74462890625
+      ],
+      "utc": "2026-12-06T07:54:16.053198+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Prox_nearest_0"
+      ],
+      "load": [
+        4.5048828125,
+        1.05615234375,
+        0.74462890625
+      ],
+      "utc": "2026-12-06T07:54:16.234831+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Prox_both_0"
+      ],
+      "load": [
+        4.5048828125,
+        1.05615234375,
+        0.74462890625
+      ],
+      "utc": "2026-12-06T07:54:16.367306+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Esc_edge_50"
+      ],
+      "load": [
+        4.5048828125,
+        1.05615234375,
+        0.74462890625
+      ],
+      "utc": "2026-12-06T07:54:18.089684+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Esc_edge_30"
+      ],
+      "load": [
+        4.5048828125,
+        1.05615234375,
+        0.74462890625
+      ],
+      "utc": "2026-12-06T07:54:18.871394+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Esc_edge_20"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:19.703326+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Esc_edge_15"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:20.019450+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Esc_absorb_20"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:20.204587+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Esc_absorb_50"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:20.572641+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Esc_absorb_30"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:20.967039+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Esc_absorb_15"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:22.080947+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Esc_nearest_0"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:22.615085+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Utrecht_Esc_both_0"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:22.895374+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Prox_edge_50"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:23.001818+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Prox_edge_30"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:23.526837+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Prox_edge_20"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:24.031344+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Prox_edge_15"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:24.148317+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Prox_absorb_20"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:24.161909+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Prox_absorb_50"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:24.345025+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Prox_absorb_30"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:24.382666+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Prox_absorb_15"
+      ],
+      "load": [
+        5.74609375,
+        1.37109375,
+        0.84814453125
+      ],
+      "utc": "2026-12-06T07:54:24.481802+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Prox_nearest_0"
+      ],
+      "load": [
+        7.0478515625,
+        1.7138671875,
+        0.9619140625
+      ],
+      "utc": "2026-12-06T07:54:24.619637+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Prox_both_0"
+      ],
+      "load": [
+        7.0478515625,
+        1.7138671875,
+        0.9619140625
+      ],
+      "utc": "2026-12-06T07:54:25.652028+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Esc_edge_50"
+      ],
+      "load": [
+        7.0478515625,
+        1.7138671875,
+        0.9619140625
+      ],
+      "utc": "2026-12-06T07:54:25.973578+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Esc_edge_30"
+      ],
+      "load": [
+        7.0478515625,
+        1.7138671875,
+        0.9619140625
+      ],
+      "utc": "2026-12-06T07:54:26.425896+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Esc_edge_20"
+      ],
+      "load": [
+        7.0478515625,
+        1.7138671875,
+        0.9619140625
+      ],
+      "utc": "2026-12-06T07:54:26.612612+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Esc_edge_15"
+      ],
+      "load": [
+        7.0478515625,
+        1.7138671875,
+        0.9619140625
+      ],
+      "utc": "2026-12-06T07:54:27.618917+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Esc_absorb_20"
+      ],
+      "load": [
+        7.0478515625,
+        1.7138671875,
+        0.9619140625
+      ],
+      "utc": "2026-12-06T07:54:27.908223+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Esc_absorb_50"
+      ],
+      "load": [
+        7.0478515625,
+        1.7138671875,
+        0.9619140625
+      ],
+      "utc": "2026-12-06T07:54:28.266046+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Esc_absorb_30"
+      ],
+      "load": [
+        7.0478515625,
+        1.7138671875,
+        0.9619140625
+      ],
+      "utc": "2026-12-06T07:54:29.073221+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Esc_absorb_15"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:29.576787+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Esc_nearest_0"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:30.003938+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Amsterdam_Esc_both_0"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:30.039449+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Prox_edge_50"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:30.099638+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Prox_edge_30"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:30.112583+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Prox_edge_20"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:30.156708+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Prox_edge_15"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:30.165343+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Prox_absorb_20"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:30.200617+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Prox_absorb_50"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:30.478681+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Prox_absorb_30"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:31.017284+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Prox_absorb_15"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:31.260321+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Prox_nearest_0"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:31.402596+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Prox_both_0"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:31.492026+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Esc_edge_50"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:31.877222+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Esc_edge_30"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:31.914557+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Esc_edge_20"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:32.003853+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Esc_edge_15"
+      ],
+      "load": [
+        7.92529296875,
+        1.984375,
+        1.0537109375
+      ],
+      "utc": "2026-12-06T07:54:32.132227+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Esc_absorb_20"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:34.631854+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Esc_absorb_50"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:34.883982+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Esc_absorb_30"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:35.332603+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Esc_absorb_15"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:35.395930+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Esc_nearest_0"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:35.646226+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Manhattan_Esc_both_0"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:35.808977+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Prox_edge_50"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:36.307940+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Prox_edge_30"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:36.355992+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Prox_edge_20"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:36.748605+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Prox_edge_15"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:36.808864+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Prox_absorb_20"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:37.156361+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Prox_absorb_50"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:38.195597+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Prox_absorb_30"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:38.635386+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Prox_absorb_15"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:38.846699+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Prox_nearest_0"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:39.063254+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Prox_both_0"
+      ],
+      "load": [
+        8.732421875,
+        2.25048828125,
+        1.14501953125
+      ],
+      "utc": "2026-12-06T07:54:39.155732+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Esc_edge_50"
+      ],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:39.764346+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Esc_edge_30"
+      ],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:39.842307+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Esc_edge_20"
+      ],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:39.871760+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Esc_edge_15"
+      ],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:40.020719+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Esc_absorb_20"
+      ],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:40.645476+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Esc_absorb_50"
+      ],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:41.116862+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Esc_absorb_30"
+      ],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:41.493139+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Esc_absorb_15"
+      ],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:41.532283+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Esc_nearest_0"
+      ],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:41.790502+00:00"
+    },
+    {
+      "active": 20,
+      "admission_limit": 20,
+      "admitted": [
+        "Winterswijk_Esc_both_0"
+      ],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:41.832363+00:00"
+    },
+    {
+      "active": 19,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:42.125505+00:00"
+    },
+    {
+      "active": 18,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:42.239701+00:00"
+    },
+    {
+      "active": 17,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:42.340679+00:00"
+    },
+    {
+      "active": 16,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:42.510532+00:00"
+    },
+    {
+      "active": 15,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:42.561380+00:00"
+    },
+    {
+      "active": 14,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:42.602942+00:00"
+    },
+    {
+      "active": 13,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:42.635890+00:00"
+    },
+    {
+      "active": 12,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:42.900565+00:00"
+    },
+    {
+      "active": 11,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:43.193785+00:00"
+    },
+    {
+      "active": 10,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.474609375,
+        2.51220703125,
+        1.23583984375
+      ],
+      "utc": "2026-12-06T07:54:43.678567+00:00"
+    },
+    {
+      "active": 9,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.51708984375,
+        2.63671875,
+        1.283203125
+      ],
+      "utc": "2026-12-06T07:54:45.298272+00:00"
+    },
+    {
+      "active": 8,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.51708984375,
+        2.63671875,
+        1.283203125
+      ],
+      "utc": "2026-12-06T07:54:46.038472+00:00"
+    },
+    {
+      "active": 7,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.51708984375,
+        2.63671875,
+        1.283203125
+      ],
+      "utc": "2026-12-06T07:54:46.712880+00:00"
+    },
+    {
+      "active": 6,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.3154296875,
+        2.70947265625,
+        1.31396484375
+      ],
+      "utc": "2026-12-06T07:54:49.983793+00:00"
+    },
+    {
+      "active": 5,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.3154296875,
+        2.70947265625,
+        1.31396484375
+      ],
+      "utc": "2026-12-06T07:54:52.395624+00:00"
+    },
+    {
+      "active": 5,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        8.9697265625,
+        2.74755859375,
+        1.333984375
+      ],
+      "utc": "2026-12-06T07:54:57.400378+00:00"
+    },
+    {
+      "active": 5,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        8.6513671875,
+        2.78515625,
+        1.35400390625
+      ],
+      "utc": "2026-12-06T07:55:02.405304+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        8.6513671875,
+        2.78515625,
+        1.35400390625
+      ],
+      "utc": "2026-12-06T07:55:02.585740+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        8.27880859375,
+        2.8056640625,
+        1.36865234375
+      ],
+      "utc": "2026-12-06T07:55:07.590449+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        7.93603515625,
+        2.82568359375,
+        1.3828125
+      ],
+      "utc": "2026-12-06T07:55:12.595523+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        7.62060546875,
+        2.84521484375,
+        1.39697265625
+      ],
+      "utc": "2026-12-06T07:55:17.600925+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        7.33056640625,
+        2.86474609375,
+        1.4111328125
+      ],
+      "utc": "2026-12-06T07:55:22.605508+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        7.1435546875,
+        2.900390625,
+        1.4306640625
+      ],
+      "utc": "2026-12-06T07:55:27.611274+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        8.73388671875,
+        3.30078125,
+        1.568359375
+      ],
+      "utc": "2026-12-06T07:55:32.616780+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.23583984375,
+        3.4951171875,
+        1.640625
+      ],
+      "utc": "2026-12-06T07:55:37.624348+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        9.77783203125,
+        3.703125,
+        1.7177734375
+      ],
+      "utc": "2026-12-06T07:55:42.631614+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        10.1962890625,
+        3.89111328125,
+        1.78955078125
+      ],
+      "utc": "2026-12-06T07:55:47.638507+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        10.5810546875,
+        4.07568359375,
+        1.86083984375
+      ],
+      "utc": "2026-12-06T07:55:52.644607+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        10.85498046875,
+        4.24072265625,
+        1.92626953125
+      ],
+      "utc": "2026-12-06T07:55:57.651455+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        11.10693359375,
+        4.40283203125,
+        1.9912109375
+      ],
+      "utc": "2026-12-06T07:56:02.657430+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        11.3388671875,
+        4.5625,
+        2.05615234375
+      ],
+      "utc": "2026-12-06T07:56:07.663535+00:00"
+    },
+    {
+      "active": 4,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        11.55224609375,
+        4.71923828125,
+        2.12060546875
+      ],
+      "utc": "2026-12-06T07:56:12.669849+00:00"
+    },
+    {
+      "active": 3,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        11.74853515625,
+        4.87353515625,
+        2.1845703125
+      ],
+      "utc": "2026-12-06T07:56:16.286010+00:00"
+    },
+    {
+      "active": 3,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        11.92919921875,
+        5.025390625,
+        2.248046875
+      ],
+      "utc": "2026-12-06T07:56:21.291556+00:00"
+    },
+    {
+      "active": 3,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        12.01513671875,
+        5.158203125,
+        2.30615234375
+      ],
+      "utc": "2026-12-06T07:56:26.297473+00:00"
+    },
+    {
+      "active": 3,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        12.09423828125,
+        5.28857421875,
+        2.36376953125
+      ],
+      "utc": "2026-12-06T07:56:31.303624+00:00"
+    },
+    {
+      "active": 3,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        12.1669921875,
+        5.4169921875,
+        2.4208984375
+      ],
+      "utc": "2026-12-06T07:56:36.310038+00:00"
+    },
+    {
+      "active": 3,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        12.39404296875,
+        5.576171875,
+        2.48876953125
+      ],
+      "utc": "2026-12-06T07:56:41.316595+00:00"
+    },
+    {
+      "active": 3,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        14.12451171875,
+        6.04833984375,
+        2.658203125
+      ],
+      "utc": "2026-12-06T07:56:46.323204+00:00"
+    },
+    {
+      "active": 3,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        15.79638671875,
+        6.529296875,
+        2.83203125
+      ],
+      "utc": "2026-12-06T07:56:51.334813+00:00"
+    },
+    {
+      "active": 2,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        15.79638671875,
+        6.529296875,
+        2.83203125
+      ],
+      "utc": "2026-12-06T07:56:54.385132+00:00"
+    },
+    {
+      "active": 2,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        17.17431640625,
+        6.96923828125,
+        2.994140625
+      ],
+      "utc": "2026-12-06T07:56:59.390946+00:00"
+    },
+    {
+      "active": 2,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        18.44189453125,
+        7.40185546875,
+        3.15576171875
+      ],
+      "utc": "2026-12-06T07:57:04.397343+00:00"
+    },
+    {
+      "active": 2,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        19.76806640625,
+        7.8603515625,
+        3.3271484375
+      ],
+      "utc": "2026-12-06T07:57:09.403856+00:00"
+    },
+    {
+      "active": 1,
+      "admission_limit": 20,
+      "admitted": [],
+      "load": [
+        21.068359375,
+        8.32763671875,
+        3.5029296875
+      ],
+      "utc": "2026-12-06T07:57:11.743063+00:00"
+    }
+  ],
+  "source_sha256": {
+    "audit.c": "64d5c8027766b08da445df937b3f8e49db1cada6c12c47b37a97f9bd55300573",
+    "audit_refs.py": "90d348615493fe475d3202c005ceccf8877e6cd9f4712e50a8b4bbfe8658de4a",
+    "checks.py": "ca5cabaa5c47f0966fad8375178e4cb962bbf38403198067cc99ef7bcfe999b3",
+    "cluster.py": "df8354c0a03a51f9bddc4803ef496428383402a0029a45de3f43211917a09030",
+    "env.sh": "b348e8790dcfbc9ffbaa5630607772824371fd74e12f8fea932a499f9a16d336",
+    "figure.py": "5232ebef48ba70dccbd9541c60571f309970fac78b0368d82ff8fbc6099f5b31",
+    "figure_solve.py": "844bf48d67b15d16ba4b166c95082e69b0073a110c44ce0a8fd2c37ac88acd1d",
+    "finish.py": "62db05b89fa66bd88b92b9457425dff67a32e4edd06885f6a6c864b02d56e3ee",
+    "follow.py": "a82da98fae8490a38454b7251c89664a65365f91809ef2cae016754450b6316c",
+    "geometry.py": "9b4fc3528618a511262ea7c379655bf9aeafa6574fe3fc28fb6a80c46f6940c9",
+    "load_tail.py": "69cb5c2bdbe202fe6a5b2603b5bb909a4d4f67f51268ed95498294977ac6f2b1",
+    "pack.py": "61179493854266b5d88bfb9e03b7581337ffa108f68a583c9793716e22d59a88",
+    "reproduce.sh": "ff518490579f7c07354b0cdb8a631ccf24b21244e6b465bdb7014933051d9fef",
+    "run_matrix.py": "cd59d4b15ebbc466be7d6822c6575c12a41fa91d96427d0947b5cd13145df0c5",
+    "seed_engine.py": "d6f3f665c047c9c5f8cb65ea2da34d08a3313606d07d837cf54df9a0f687a2a9",
+    "skeleton.c": "e2b72f706ba0abb9bcdc9daf1c0851ec0384c55b6c5d6ae37964cd071ce23757",
+    "verify_delivery.py": "70e1d98776e0f1fb00e683cd510265e2bfa3e1efa0f916b95cc5ed421013a0e0"
+  },
+  "start_utc": "2026-12-06T07:54:08.152685+00:00",
+  "verification_sample_coverage": "Primary scheduler samples every admission/completion or 5 s. Additional snapshots below cover the later verification interval.",
+  "verification_utc": "2026-12-06T08:06:35.143647+00:00"
+}

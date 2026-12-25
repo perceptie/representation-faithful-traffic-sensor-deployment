@@ -1,0 +1,33 @@
+{
+  "description": "The numerical inputs and geographic layers are immutable. Keys refer to the root of the data supplement. The 16 entries in records.zip include the upstream licence.",
+  "archive_members": {
+    "LICENSE": "d30501c29354df58bc33ba4e84be605636dd2bfbf9f8a8ede46725b6c6437488",
+    "data/cities/Amsterdam.graph.graphml": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+    "data/cities/Manhattan.graph.graphml": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+    "data/cities/Rotterdam.graph.graphml": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+    "data/cities/Utrecht.graph.graphml": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+    "data/cities/Winterswijk.graph.graphml": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+    "data/cities/manifest.json": "061340602e73cd402e5ae1075dbffc2d04d36a5ab2a16efc1e4d61c9672465dc",
+    "results/suite1_core/exp1_mincost_v4.json": "13cf4ec12a983dc9e19b04968c462f9aa10d934a3a2c304c9eb43f6bbff168f6",
+    "results/suite1_core/exp2_maxcov_equal_v4.json": "8931c6ee90eb96effb7b39c2ea38da70e6488445f27caf527d7cac70d7b9fac4",
+    "results/suite1_core/exp2_maxcov_gravity_v4.json": "170a8b38128dc44aa9aecccb8b112ccdbc11356ad7abe611ca3fa1616273c1ca",
+    "results/suite2_spatial/pscc_five_cities_v4.json": "6b7194fbe838c6e925ef2260d1da3146479c90f5b5ee99960c4ad0e0ff625aec",
+    "results/suite3_reliability/reliability_matrix_v4.json": "2d83f153d00a96feead84270910b9edc8879de9bd737818dc62cfa5d1d7a0cb0",
+    "results/suite4_detour/detour_matrix_v4.json": "a9855c4c5fa590e9c27862f2290177addf7a2fbc44187bac7a24bc628e366209",
+    "results/suite4_detour/detour_reliability_v4.json": "8b47fb8a1a80cf2b896db0f77bb958660802796d2f8616258937e1fa7571cc51",
+    "results/suite5_engine/ablation_v4_30.json": "7ae42241b8a4a54c399e014562c118d0ffd37d591bb6e3084773a3e077254d43",
+    "results/suite5_engine/scaling_v4_33.json": "180317bd2c4ad84fe6d2959ed340e2f3a6e9009066cef0c6000913619a0ffe95"
+  },
+  "additional_records": {
+    "results/suite2_spatial/fig1_amsterdam_v4.json": "e5572d0d8bb1e69197d9560b51944fab0e53bb5396fbd9d0753aa7018b5ca87d",
+    "results/suite2_spatial/spatial_matrix_v4.json": "945f068dddbfcae1caff087be18636569dda325e25b79bfcd466f9a712dbb399",
+    "results/suite4_detour/detour_matrix_v4.json": "a9855c4c5fa590e9c27862f2290177addf7a2fbc44187bac7a24bc628e366209",
+    "verification/rotterdam_edge.json": "2e0d5a25758f6b386133968b47dc1aabfb635df1121039aced1ec342930c3849"
+  },
+  "exception": "One edge-drop case uses the separate optimality certificate.",
+  "derived_inputs": {
+    "plans.csv": "d26ae20e620fd89de700f55dbf2bf26ecef1ad3eadab5d50598bf7796ce4ca5d",
+    "ties.csv": "013efb391d82ae2a17f1fc7515f6366b9d9ebdd4c5cd9dc1b3def05bb0dee7b1",
+    "witness.json": "f4f4ded7e2121f6c23719a07a3633a8b4b4f471b166c021aca44e170664f918b"
+  }
+}

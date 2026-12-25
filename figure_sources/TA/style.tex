@@ -1,0 +1,37 @@
+\face{ink}{162639}
+\face{navy}{182C4C}
+\face{olive}{697E12}
+\face{lime}{D9F150}
+\face{pale}{E9EFCD}
+\face{lead}{43546B}
+\face{rulegrey}{BFCCD1}
+\face{roadgrey}{8899A8}
+\tikzset{
+ evade/.style={draw=lime,line width=1.95bp,preaction={draw=navy,line width=3.7bp}},
+ dirarrow/.style={fill=lime,draw=navy,line width=.65bp},
+ road/.style={draw=roadgrey,line width=1.35bp},
+ rim/.style={draw=white,line width=.79bp,preaction={draw=navy,line width=1.78bp}},
+ transfer/.style={draw=white,line width=1.48bp,dash pattern=on 2.1bp off 1.75bp,
+    preaction={draw=navy,solid,line width=3.47bp}},
+ extent/.style={draw=white,line width=.85bp,dash pattern=on 2.3bp off 2bp,
+     preaction={draw=navy,solid,line width=1.43bp}},
+ detail/.style={draw=white,line width=1.3bp,preaction={draw=navy,line width=2.58bp}},
+ sheet/.style={font=\headfont,anchor=base west},
+ plateinfo/.style={text=lead,anchor=base east,font=\labfont}
+}
+\def\portat(#1,#2){\path[draw=white,fill=olive,line width=2.08bp] (#1,#2) ++(-3.09,-3.09) rectangle ++(6.18,6.18);
+  \draw[navy,line width=.64bp] (#1,#2) ++(-3.09,-3.09) rectangle ++(6.18,6.18)}
+% Single-position print halo. All labels retain the manuscript's Type 1 text.
+\newcommand{\glow}[1]{\leavevmode\rlap{\pdfliteral{/Span << /ActualText () >> BDC 1 J 1 j 1.72 w 0.055 0.107 0.18 RG BT 1 Tr ET}#1\pdfliteral{BT 0 Tr ET EMC}}\textcolor{white}{#1}}
+\def\scalebar(#1,#2)#3#4{%
+ \draw[white,line width=1.48bp,preaction={draw=navy,line width=2.68bp}] (#1,#2)--++(#3,0);
+ \node[anchor=base,font=\subfont\bfseries] at ({#1+#3/2},{#2-3.48}) {\glow{#4}};}
+\def\compass#1{\path[draw=navy,fill=white,line width=.67bp] (#1) ++(0,-6)--++(3.1,9.3)--++(-3.1,-2)--++(-3.1,2)--cycle;
+ \node[font=\subfont\bfseries] at ($(#1)+(0,9.25)$) {\glow{N}};}
+\def\targetmark#1{\draw[fill=white,draw=navy,line width=1bp] (#1) ++(0,-3.48) -- ++(3.48,3.48)--++(-3.48,3.48)--++(-3.48,-3.48)--cycle;}
+\def\sourceMark#1{\draw[fill=white,draw=navy,line width=1bp] (#1) circle[radius=3.1bp];}
+\def\handoff#1{\filldraw[fill=white,draw=navy,line width=.66bp] (#1) circle[radius=1.92bp];\fill[navy] (#1) circle[radius=.88bp];}
+
+% For an opaque RGB photograph under a uniform color wash, PDF Decode is the
+% same componentwise affine map. No transparent object or JPEG recompression.
+\newcommand{\orthoRGB}[3]{\pdfximage width #1bp attr {/Decode [#3]} {#2}\pdfrefximage\pdflastximage}

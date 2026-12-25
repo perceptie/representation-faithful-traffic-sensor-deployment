@@ -1,0 +1,5968 @@
+{
+  "config": {
+    "seed": 20261130,
+    "queries": 25,
+    "cap_s": 180,
+    "cbc_threads": 1,
+    "workers": 20,
+    "radius_m": [
+      20,
+      50
+    ],
+    "root_lp_round_limit": 25,
+    "detection_rates": [
+      "13/20",
+      "4/5",
+      "9/10"
+    ],
+    "score": [
+      3,
+      5,
+      7
+    ],
+    "threshold_p95": 9,
+    "threshold_k2": 2,
+    "rate_assignment": "Big-endian SHA256(read:20261130:<site_id>) modulo 3",
+    "probability_for_k2": "Exact-fraction worst escape uses original heterogeneous rates. Leaks use look/site count."
+  },
+  "counts": {
+    "core": {
+      "workload_targets": 20,
+      "scheduled_model_cells": 60,
+      "certified_by_model": {
+        "P_port": 15,
+        "P_site": 14,
+        "Q_site": 14
+      },
+      "status_by_model": {
+        "P_port": {
+          "optimal": 15,
+          "time_limit": 5
+        },
+        "P_site": {
+          "certified_by_replay": 2,
+          "optimal": 12,
+          "time_limit": 6
+        },
+        "Q_site": {
+          "optimal": 14,
+          "time_limit": 6
+        }
+      },
+      "certified_cells": 43,
+      "price_pairs": 13,
+      "recourse_pairs": 13,
+      "model_gap_pairs": 13,
+      "audited_port_plans": 15,
+      "port_plans_with_site_leaks": 13,
+      "audited_od_target_occurrences": 375,
+      "total_site_leaks": 122
+    },
+    "dense": {
+      "workload_targets": 4,
+      "scheduled_model_cells": 12,
+      "certified_by_model": {
+        "P_port": 4,
+        "P_site": 4,
+        "Q_site": 4
+      },
+      "status_by_model": {
+        "P_port": {
+          "optimal": 4
+        },
+        "P_site": {
+          "optimal": 3,
+          "certified_by_replay": 1
+        },
+        "Q_site": {
+          "optimal": 4
+        }
+      },
+      "certified_cells": 12,
+      "price_pairs": 4,
+      "recourse_pairs": 4,
+      "model_gap_pairs": 4,
+      "audited_port_plans": 4,
+      "port_plans_with_site_leaks": 3,
+      "audited_od_target_occurrences": 100,
+      "total_site_leaks": 29
+    },
+    "all": {
+      "workload_targets": 24,
+      "scheduled_model_cells": 72,
+      "certified_by_model": {
+        "P_port": 19,
+        "P_site": 18,
+        "Q_site": 18
+      },
+      "status_by_model": {
+        "P_port": {
+          "optimal": 19,
+          "time_limit": 5
+        },
+        "P_site": {
+          "certified_by_replay": 3,
+          "optimal": 15,
+          "time_limit": 6
+        },
+        "Q_site": {
+          "optimal": 18,
+          "time_limit": 6
+        }
+      },
+      "certified_cells": 55,
+      "price_pairs": 17,
+      "recourse_pairs": 17,
+      "model_gap_pairs": 17,
+      "audited_port_plans": 19,
+      "port_plans_with_site_leaks": 16,
+      "audited_od_target_occurrences": 475,
+      "total_site_leaks": 151
+    }
+  },
+  "coverage_by_slice": {
+    "core_20m": {
+      "workload_targets": 20,
+      "scheduled_model_cells": 60,
+      "certified_by_model": {
+        "P_port": 15,
+        "P_site": 14,
+        "Q_site": 14
+      },
+      "status_by_model": {
+        "P_port": {
+          "optimal": 15,
+          "time_limit": 5
+        },
+        "P_site": {
+          "certified_by_replay": 2,
+          "optimal": 12,
+          "time_limit": 6
+        },
+        "Q_site": {
+          "optimal": 14,
+          "time_limit": 6
+        }
+      },
+      "certified_cells": 43,
+      "price_pairs": 13,
+      "recourse_pairs": 13,
+      "model_gap_pairs": 13,
+      "audited_port_plans": 15,
+      "port_plans_with_site_leaks": 13,
+      "audited_od_target_occurrences": 375,
+      "total_site_leaks": 122
+    },
+    "stress_50m": {
+      "workload_targets": 4,
+      "scheduled_model_cells": 12,
+      "certified_by_model": {
+        "P_port": 4,
+        "P_site": 4,
+        "Q_site": 4
+      },
+      "status_by_model": {
+        "P_port": {
+          "optimal": 4
+        },
+        "P_site": {
+          "optimal": 3,
+          "certified_by_replay": 1
+        },
+        "Q_site": {
+          "optimal": 4
+        }
+      },
+      "certified_cells": 12,
+      "price_pairs": 4,
+      "recourse_pairs": 4,
+      "model_gap_pairs": 4,
+      "audited_port_plans": 4,
+      "port_plans_with_site_leaks": 3,
+      "audited_od_target_occurrences": 100,
+      "total_site_leaks": 29
+    },
+    "combined": {
+      "workload_targets": 24,
+      "scheduled_model_cells": 72,
+      "certified_by_model": {
+        "P_port": 19,
+        "P_site": 18,
+        "Q_site": 18
+      },
+      "status_by_model": {
+        "P_port": {
+          "optimal": 19,
+          "time_limit": 5
+        },
+        "P_site": {
+          "certified_by_replay": 3,
+          "optimal": 15,
+          "time_limit": 6
+        },
+        "Q_site": {
+          "optimal": 18,
+          "time_limit": 6
+        }
+      },
+      "certified_cells": 55,
+      "price_pairs": 17,
+      "recourse_pairs": 17,
+      "model_gap_pairs": 17,
+      "audited_port_plans": 19,
+      "port_plans_with_site_leaks": 16,
+      "audited_od_target_occurrences": 475,
+      "total_site_leaks": 151
+    },
+    "20m_Esc_k2": {
+      "workload_targets": 5,
+      "scheduled_model_cells": 15,
+      "certified_by_model": {
+        "P_port": 5,
+        "P_site": 5,
+        "Q_site": 5
+      },
+      "status_by_model": {
+        "P_port": {
+          "optimal": 5
+        },
+        "P_site": {
+          "certified_by_replay": 1,
+          "optimal": 4
+        },
+        "Q_site": {
+          "optimal": 5
+        }
+      },
+      "certified_cells": 15,
+      "price_pairs": 5,
+      "recourse_pairs": 5,
+      "model_gap_pairs": 5,
+      "audited_port_plans": 5,
+      "port_plans_with_site_leaks": 4,
+      "audited_od_target_occurrences": 125,
+      "total_site_leaks": 53
+    },
+    "20m_Esc_p95": {
+      "workload_targets": 5,
+      "scheduled_model_cells": 15,
+      "certified_by_model": {
+        "P_port": 5,
+        "P_site": 5,
+        "Q_site": 4
+      },
+      "status_by_model": {
+        "P_port": {
+          "optimal": 5
+        },
+        "P_site": {
+          "certified_by_replay": 1,
+          "optimal": 4
+        },
+        "Q_site": {
+          "optimal": 4,
+          "time_limit": 1
+        }
+      },
+      "certified_cells": 14,
+      "price_pairs": 4,
+      "recourse_pairs": 4,
+      "model_gap_pairs": 5,
+      "audited_port_plans": 5,
+      "port_plans_with_site_leaks": 4,
+      "audited_od_target_occurrences": 125,
+      "total_site_leaks": 41
+    },
+    "20m_Prox_k2": {
+      "workload_targets": 5,
+      "scheduled_model_cells": 15,
+      "certified_by_model": {
+        "P_port": 4,
+        "P_site": 4,
+        "Q_site": 5
+      },
+      "status_by_model": {
+        "P_port": {
+          "optimal": 4,
+          "time_limit": 1
+        },
+        "P_site": {
+          "optimal": 4,
+          "time_limit": 1
+        },
+        "Q_site": {
+          "optimal": 5
+        }
+      },
+      "certified_cells": 13,
+      "price_pairs": 4,
+      "recourse_pairs": 4,
+      "model_gap_pairs": 3,
+      "audited_port_plans": 4,
+      "port_plans_with_site_leaks": 4,
+      "audited_od_target_occurrences": 100,
+      "total_site_leaks": 18
+    },
+    "20m_Prox_p95": {
+      "workload_targets": 5,
+      "scheduled_model_cells": 15,
+      "certified_by_model": {
+        "P_port": 1,
+        "P_site": 0,
+        "Q_site": 0
+      },
+      "status_by_model": {
+        "P_port": {
+          "time_limit": 4,
+          "optimal": 1
+        },
+        "P_site": {
+          "time_limit": 5
+        },
+        "Q_site": {
+          "time_limit": 5
+        }
+      },
+      "certified_cells": 1,
+      "price_pairs": 0,
+      "recourse_pairs": 0,
+      "model_gap_pairs": 0,
+      "audited_port_plans": 1,
+      "port_plans_with_site_leaks": 1,
+      "audited_od_target_occurrences": 25,
+      "total_site_leaks": 10
+    }
+  },
+  "v3_coverage_by_slice": {
+    "core_20m": {
+      "workload_targets": 20,
+      "scheduled_model_cells": 60,
+      "certified_by_model": {
+        "P_port": 12,
+        "P_site": 7,
+        "Q_site": 12
+      },
+      "status_by_model": {
+        "P_port": {
+          "optimal": 12,
+          "time_limit": 8
+        },
+        "P_site": {
+          "certified_by_replay": 2,
+          "time_limit": 13,
+          "optimal": 5
+        },
+        "Q_site": {
+          "optimal": 12,
+          "time_limit": 8
+        }
+      },
+      "certified_cells": 31,
+      "price_pairs": 7,
+      "recourse_pairs": 7,
+      "model_gap_pairs": 7,
+      "audited_port_plans": 12,
+      "port_plans_with_site_leaks": 10,
+      "audited_od_target_occurrences": 300,
+      "total_site_leaks": 109
+    },
+    "stress_50m": {
+      "workload_targets": 4,
+      "scheduled_model_cells": 12,
+      "certified_by_model": {
+        "P_port": 4,
+        "P_site": 2,
+        "Q_site": 4
+      },
+      "status_by_model": {
+        "P_port": {
+          "optimal": 4
+        },
+        "P_site": {
+          "optimal": 1,
+          "time_limit": 2,
+          "certified_by_replay": 1
+        },
+        "Q_site": {
+          "optimal": 4
+        }
+      },
+      "certified_cells": 10,
+      "price_pairs": 2,
+      "recourse_pairs": 2,
+      "model_gap_pairs": 2,
+      "audited_port_plans": 4,
+      "port_plans_with_site_leaks": 3,
+      "audited_od_target_occurrences": 100,
+      "total_site_leaks": 29
+    },
+    "combined": {
+      "workload_targets": 24,
+      "scheduled_model_cells": 72,
+      "certified_by_model": {
+        "P_port": 16,
+        "P_site": 9,
+        "Q_site": 16
+      },
+      "status_by_model": {
+        "P_port": {
+          "optimal": 16,
+          "time_limit": 8
+        },
+        "P_site": {
+          "certified_by_replay": 3,
+          "time_limit": 15,
+          "optimal": 6
+        },
+        "Q_site": {
+          "optimal": 16,
+          "time_limit": 8
+        }
+      },
+      "certified_cells": 41,
+      "price_pairs": 9,
+      "recourse_pairs": 9,
+      "model_gap_pairs": 9,
+      "audited_port_plans": 16,
+      "port_plans_with_site_leaks": 13,
+      "audited_od_target_occurrences": 400,
+      "total_site_leaks": 138
+    },
+    "20m_Esc_k2": {
+      "workload_targets": 5,
+      "scheduled_model_cells": 15,
+      "certified_by_model": {
+        "P_port": 5,
+        "P_site": 5,
+        "Q_site": 5
+      },
+      "status_by_model": {
+        "P_port": {
+          "optimal": 5
+        },
+        "P_site": {
+          "certified_by_replay": 1,
+          "optimal": 4
+        },
+        "Q_site": {
+          "optimal": 5
+        }
+      },
+      "certified_cells": 15,
+      "price_pairs": 5,
+      "recourse_pairs": 5,
+      "model_gap_pairs": 5,
+      "audited_port_plans": 5,
+      "port_plans_with_site_leaks": 4,
+      "audited_od_target_occurrences": 125,
+      "total_site_leaks": 53
+    },
+    "20m_Esc_p95": {
+      "workload_targets": 5,
+      "scheduled_model_cells": 15,
+      "certified_by_model": {
+        "P_port": 5,
+        "P_site": 2,
+        "Q_site": 4
+      },
+      "status_by_model": {
+        "P_port": {
+          "optimal": 5
+        },
+        "P_site": {
+          "certified_by_replay": 1,
+          "time_limit": 3,
+          "optimal": 1
+        },
+        "Q_site": {
+          "optimal": 4,
+          "time_limit": 1
+        }
+      },
+      "certified_cells": 11,
+      "price_pairs": 2,
+      "recourse_pairs": 2,
+      "model_gap_pairs": 2,
+      "audited_port_plans": 5,
+      "port_plans_with_site_leaks": 4,
+      "audited_od_target_occurrences": 125,
+      "total_site_leaks": 41
+    },
+    "20m_Prox_k2": {
+      "workload_targets": 5,
+      "scheduled_model_cells": 15,
+      "certified_by_model": {
+        "P_port": 1,
+        "P_site": 0,
+        "Q_site": 3
+      },
+      "status_by_model": {
+        "P_port": {
+          "time_limit": 4,
+          "optimal": 1
+        },
+        "P_site": {
+          "time_limit": 5
+        },
+        "Q_site": {
+          "optimal": 3,
+          "time_limit": 2
+        }
+      },
+      "certified_cells": 4,
+      "price_pairs": 0,
+      "recourse_pairs": 0,
+      "model_gap_pairs": 0,
+      "audited_port_plans": 1,
+      "port_plans_with_site_leaks": 1,
+      "audited_od_target_occurrences": 25,
+      "total_site_leaks": 4
+    },
+    "20m_Prox_p95": {
+      "workload_targets": 5,
+      "scheduled_model_cells": 15,
+      "certified_by_model": {
+        "P_port": 1,
+        "P_site": 0,
+        "Q_site": 0
+      },
+      "status_by_model": {
+        "P_port": {
+          "time_limit": 4,
+          "optimal": 1
+        },
+        "P_site": {
+          "time_limit": 5
+        },
+        "Q_site": {
+          "time_limit": 5
+        }
+      },
+      "certified_cells": 1,
+      "price_pairs": 0,
+      "recourse_pairs": 0,
+      "model_gap_pairs": 0,
+      "audited_port_plans": 1,
+      "port_plans_with_site_leaks": 1,
+      "audited_od_target_occurrences": 25,
+      "total_site_leaks": 11
+    }
+  },
+  "raw_replay_discrepancies": 0,
+  "v3_certified_checks": [
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_port",
+      "prior_objective": 11,
+      "v4_objective": 11,
+      "v4_bounds": [
+        11,
+        11
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_site",
+      "prior_objective": 11,
+      "v4_objective": 11,
+      "v4_bounds": [
+        11,
+        11
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "Q_site",
+      "prior_objective": 11,
+      "v4_objective": 11,
+      "v4_bounds": [
+        11,
+        11
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "P_port",
+      "prior_objective": 12,
+      "v4_objective": 12,
+      "v4_bounds": [
+        12,
+        12
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "P_site",
+      "prior_objective": 12,
+      "v4_objective": 12,
+      "v4_bounds": [
+        12,
+        12
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "Q_site",
+      "prior_objective": 12,
+      "v4_objective": 12,
+      "v4_bounds": [
+        12,
+        12
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "k2",
+      "model": "Q_site",
+      "prior_objective": 165,
+      "v4_objective": 165,
+      "v4_bounds": [
+        165,
+        165
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Manhattan",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_port",
+      "prior_objective": 9,
+      "v4_objective": 9,
+      "v4_bounds": [
+        9,
+        9
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Manhattan",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_site",
+      "prior_objective": 10,
+      "v4_objective": 10,
+      "v4_bounds": [
+        10,
+        10
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Manhattan",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "Q_site",
+      "prior_objective": 11,
+      "v4_objective": 11,
+      "v4_bounds": [
+        11,
+        11
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Manhattan",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "P_port",
+      "prior_objective": 10,
+      "v4_objective": 10,
+      "v4_bounds": [
+        10,
+        10
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Manhattan",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "k2",
+      "model": "Q_site",
+      "prior_objective": 296,
+      "v4_objective": 296,
+      "v4_bounds": [
+        296,
+        296
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_port",
+      "prior_objective": 11,
+      "v4_objective": 11,
+      "v4_bounds": [
+        11,
+        11
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_site",
+      "prior_objective": 12,
+      "v4_objective": 12,
+      "v4_bounds": [
+        12,
+        12
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "Q_site",
+      "prior_objective": 12,
+      "v4_objective": 12,
+      "v4_bounds": [
+        12,
+        12
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "P_port",
+      "prior_objective": 11,
+      "v4_objective": 11,
+      "v4_bounds": [
+        11,
+        11
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "P_site",
+      "prior_objective": 12,
+      "v4_objective": 12,
+      "v4_bounds": [
+        12,
+        12
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "Q_site",
+      "prior_objective": 12,
+      "v4_objective": 12,
+      "v4_bounds": [
+        12,
+        12
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "k2",
+      "model": "P_port",
+      "prior_objective": 97,
+      "v4_objective": 97,
+      "v4_bounds": [
+        97,
+        97
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "k2",
+      "model": "Q_site",
+      "prior_objective": 156,
+      "v4_objective": 156,
+      "v4_bounds": [
+        156,
+        156
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "p95",
+      "model": "P_port",
+      "prior_objective": 112,
+      "v4_objective": 112,
+      "v4_bounds": [
+        112,
+        112
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Utrecht",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_port",
+      "prior_objective": 13,
+      "v4_objective": 13,
+      "v4_bounds": [
+        13,
+        13
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Utrecht",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_site",
+      "prior_objective": 15,
+      "v4_objective": 15,
+      "v4_bounds": [
+        15,
+        15
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Utrecht",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "Q_site",
+      "prior_objective": 16,
+      "v4_objective": 16,
+      "v4_bounds": [
+        16,
+        16
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Utrecht",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "P_port",
+      "prior_objective": 15,
+      "v4_objective": 15,
+      "v4_bounds": [
+        15,
+        15
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Utrecht",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "Q_site",
+      "prior_objective": 17,
+      "v4_objective": 17,
+      "v4_bounds": [
+        17,
+        17
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_port",
+      "prior_objective": 11,
+      "v4_objective": 11,
+      "v4_bounds": [
+        11,
+        11
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_site",
+      "prior_objective": 12,
+      "v4_objective": 12,
+      "v4_bounds": [
+        12,
+        12
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "Q_site",
+      "prior_objective": 12,
+      "v4_objective": 12,
+      "v4_bounds": [
+        12,
+        12
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "P_port",
+      "prior_objective": 12,
+      "v4_objective": 12,
+      "v4_bounds": [
+        12,
+        12
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "Q_site",
+      "prior_objective": 14,
+      "v4_objective": 14,
+      "v4_bounds": [
+        14,
+        14
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 50,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_port",
+      "prior_objective": 10,
+      "v4_objective": 10,
+      "v4_bounds": [
+        10,
+        10
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 50,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_site",
+      "prior_objective": 11,
+      "v4_objective": 11,
+      "v4_bounds": [
+        11,
+        11
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 50,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "Q_site",
+      "prior_objective": 11,
+      "v4_objective": 11,
+      "v4_bounds": [
+        11,
+        11
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 50,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "P_port",
+      "prior_objective": 10,
+      "v4_objective": 10,
+      "v4_bounds": [
+        10,
+        10
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 50,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "Q_site",
+      "prior_objective": 12,
+      "v4_objective": 12,
+      "v4_bounds": [
+        12,
+        12
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 50,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_port",
+      "prior_objective": 10,
+      "v4_objective": 10,
+      "v4_bounds": [
+        10,
+        10
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 50,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_site",
+      "prior_objective": 10,
+      "v4_objective": 10,
+      "v4_bounds": [
+        10,
+        10
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 50,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "Q_site",
+      "prior_objective": 11,
+      "v4_objective": 11,
+      "v4_bounds": [
+        11,
+        11
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 50,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "P_port",
+      "prior_objective": 10,
+      "v4_objective": 10,
+      "v4_bounds": [
+        10,
+        10
+      ],
+      "v4_recertified": true
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 50,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "Q_site",
+      "prior_objective": 11,
+      "v4_objective": 11,
+      "v4_bounds": [
+        11,
+        11
+      ],
+      "v4_recertified": true
+    }
+  ],
+  "v3_conflicts": 0,
+  "v3_sha256": "82069a171fd0befbce98723892eccb8a7628463b01b9ef4246eba30e8dcdef95",
+  "round2_checks": [
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_port",
+      "round2": 11,
+      "production": 11,
+      "match": true
+    },
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_site",
+      "round2": 11,
+      "production": 11,
+      "match": true
+    },
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "Q_site",
+      "round2": 11,
+      "production": 11,
+      "match": true
+    },
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "P_port",
+      "round2": 12,
+      "production": 12,
+      "match": true
+    },
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "P_site",
+      "round2": 12,
+      "production": 12,
+      "match": true
+    },
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "Q_site",
+      "round2": 12,
+      "production": 12,
+      "match": true
+    },
+    {
+      "city": "Manhattan",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_port",
+      "round2": 9,
+      "production": 9,
+      "match": true
+    },
+    {
+      "city": "Manhattan",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_site",
+      "round2": 10,
+      "production": 10,
+      "match": true
+    },
+    {
+      "city": "Manhattan",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "Q_site",
+      "round2": 11,
+      "production": 11,
+      "match": true
+    },
+    {
+      "city": "Manhattan",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "model": "P_port",
+      "round2": 10,
+      "production": 10,
+      "match": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_site",
+      "round2": 12,
+      "production": 12,
+      "match": true
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "Q_site",
+      "round2": 12,
+      "production": 12,
+      "match": true
+    },
+    {
+      "city": "Utrecht",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "model": "P_port",
+      "round2": 13,
+      "production": 13,
+      "match": true
+    }
+  ],
+  "round2_sha256": "9574e9a30ef27ddc847d0c4bdaa6acad2578a59fd9dfcc6941e7e1679108ea3a",
+  "rows": [
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+        "OD_sha256": "43706435eabc3db7e8a90e12d3b342418ddb007b655c58fa036969a5ccfe7bc0",
+        "costs_sha256": "9a743d63e609ebb033b12fb3b854774f84494d2d411f22d45025b4503cb98309",
+        "score_sha256": "86dbfe0f460fd97f8cb12db7e29225b835b2ce1ae073c8970e0ed5677700bac3"
+      },
+      "frozen_k1": {
+        "P": 5,
+        "Q": 5,
+        "OD_sha256": "43706435eabc3db7e8a90e12d3b342418ddb007b655c58fa036969a5ccfe7bc0",
+        "costs_sha256": "9a743d63e609ebb033b12fb3b854774f84494d2d411f22d45025b4503cb98309",
+        "graphml_sha256": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+        "recourse": {
+          "v_P": 5,
+          "delta_greedy": 0,
+          "delta_synergy": 0,
+          "delta_subst": 0
+        },
+        "wall_s": {
+          "PACE-Opt": 2.163742308039218,
+          "Hub-Opt": 2.4324544300325215
+        },
+        "iterations": {
+          "PACE-Opt": 1,
+          "Hub-Opt": 1
+        }
+      },
+      "queries": 25,
+      "input_s": 0.9483853809979337,
+      "stage": "finished",
+      "elapsed_s": 183.9038177859984,
+      "model_I_started_utc": "2026-12-06T07:55:29.048810+00:00",
+      "model_I_returned_utc": "2026-12-06T07:55:29.364092+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 0.2716490339989832,
+        "root_rounds": 4,
+        "root_basis_restarts": 3,
+        "integer_rounds": 1,
+        "paths": 222,
+        "rows": 222,
+        "active_columns": 908,
+        "c_calls": 296,
+        "kernel": [
+          5400,
+          4855,
+          10821,
+          9792
+        ],
+        "preprocessing_s": 0.04179394699895056,
+        "total_s": 0.3146789620004711,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "4843594a4eaa6c550210dcd58ab2aa553738e2e99eba2362de508b5d61dcab00",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "port_leaks": 0,
+          "site_leaks": 0,
+          "worst_escape": {
+            "port": "49/400",
+            "site": "49/400",
+            "site_decimal": 0.1225
+          },
+          "wall_s": 0.4726388249982847
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 0.2716490339989832,
+        "root_rounds": 4,
+        "root_basis_restarts": 3,
+        "integer_rounds": 1,
+        "paths": 222,
+        "rows": 222,
+        "active_columns": 908,
+        "c_calls": 296,
+        "kernel": [
+          5400,
+          4855,
+          10821,
+          9792
+        ],
+        "preprocessing_s": 0.04179394699895056,
+        "total_s": 0.3146789620004711,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "certified_by_replay",
+        "certificate_source": "P_port",
+        "objective": 11,
+        "replay": {
+          "plan_sha256": "4843594a4eaa6c550210dcd58ab2aa553738e2e99eba2362de508b5d61dcab00",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "port_leaks": 0,
+          "site_leaks": 0,
+          "worst_escape": {
+            "port": "49/400",
+            "site": "49/400",
+            "site_decimal": 0.1225
+          },
+          "wall_s": 0.4726388249982847
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "4843594a4eaa6c550210dcd58ab2aa553738e2e99eba2362de508b5d61dcab00",
+        "selected_count": 11,
+        "cost": 11,
+        "queries": 25,
+        "site_leaks": 25,
+        "wall_s": 0.28633136300049955
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 0.14980339099929552,
+        "root_rounds": 1,
+        "root_basis_restarts": 0,
+        "integer_rounds": 1,
+        "paths": 297,
+        "rows": 297,
+        "active_columns": 913,
+        "c_calls": 125,
+        "kernel": [
+          4369,
+          3796,
+          9755,
+          8664
+        ],
+        "preprocessing_s": 0.05984690300101647,
+        "total_s": 0.21488332300214097,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "b1876309fc65a92c1aa82f1ca9b363c00ae999bee8a58470ed8871d9596078b8",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.09210911799891619
+        }
+      },
+      "model_gap": 0,
+      "price": "1",
+      "k1_price": "1",
+      "price_change": "0",
+      "recourse": {
+        "status": "certified_by_equal_optima",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "greedy": 11,
+        "subset": 11
+      },
+      "cost_bounds": {
+        "P_port": [
+          11,
+          11
+        ],
+        "P_site": [
+          11,
+          11
+        ],
+        "Q_site": [
+          11,
+          11
+        ]
+      }
+    },
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+        "OD_sha256": "43706435eabc3db7e8a90e12d3b342418ddb007b655c58fa036969a5ccfe7bc0",
+        "costs_sha256": "9a743d63e609ebb033b12fb3b854774f84494d2d411f22d45025b4503cb98309",
+        "score_sha256": "86dbfe0f460fd97f8cb12db7e29225b835b2ce1ae073c8970e0ed5677700bac3"
+      },
+      "frozen_k1": {
+        "P": 5,
+        "Q": 5,
+        "OD_sha256": "43706435eabc3db7e8a90e12d3b342418ddb007b655c58fa036969a5ccfe7bc0",
+        "costs_sha256": "9a743d63e609ebb033b12fb3b854774f84494d2d411f22d45025b4503cb98309",
+        "graphml_sha256": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+        "recourse": {
+          "v_P": 5,
+          "delta_greedy": 0,
+          "delta_synergy": 0,
+          "delta_subst": 0
+        },
+        "wall_s": {
+          "PACE-Opt": 2.163742308039218,
+          "Hub-Opt": 2.4324544300325215
+        },
+        "iterations": {
+          "PACE-Opt": 1,
+          "Hub-Opt": 1
+        }
+      },
+      "queries": 25,
+      "input_s": 0.6679335570006515,
+      "stage": "finished",
+      "elapsed_s": 186.6324061760024,
+      "model_I_started_utc": "2026-12-06T07:55:29.048601+00:00",
+      "model_I_returned_utc": "2026-12-06T07:55:31.486281+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 12,
+        "lower_bound": 12,
+        "wall_s": 2.3874948429984215,
+        "root_rounds": 17,
+        "root_basis_restarts": 16,
+        "integer_rounds": 2,
+        "paths": 306,
+        "rows": 661,
+        "active_columns": 940,
+        "c_calls": 649,
+        "kernel": [
+          5400,
+          4855,
+          10821,
+          9792
+        ],
+        "preprocessing_s": 0.04119166600139579,
+        "total_s": 2.4363486290021683,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "ec402412e5fcbaf38960e704769588c7614bd8abbb68e383947bded2d50a16a5",
+          "selected_count": 12,
+          "cost": 12,
+          "queries": 25,
+          "port_leaks": 0,
+          "port_rational_leaks": 0,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 0.6458395829977235
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 12,
+        "lower_bound": 12,
+        "wall_s": 2.3874948429984215,
+        "root_rounds": 17,
+        "root_basis_restarts": 16,
+        "integer_rounds": 2,
+        "paths": 306,
+        "rows": 661,
+        "active_columns": 940,
+        "c_calls": 649,
+        "kernel": [
+          5400,
+          4855,
+          10821,
+          9792
+        ],
+        "preprocessing_s": 0.04119166600139579,
+        "total_s": 2.4363486290021683,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "certified_by_replay",
+        "certificate_source": "P_port",
+        "objective": 12,
+        "replay": {
+          "plan_sha256": "ec402412e5fcbaf38960e704769588c7614bd8abbb68e383947bded2d50a16a5",
+          "selected_count": 12,
+          "cost": 12,
+          "queries": 25,
+          "port_leaks": 0,
+          "port_rational_leaks": 0,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 0.6458395829977235
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "ec402412e5fcbaf38960e704769588c7614bd8abbb68e383947bded2d50a16a5",
+        "selected_count": 12,
+        "cost": 12,
+        "queries": 25,
+        "site_leaks": 22,
+        "site_rational_leaks": 22,
+        "worst_escape": {
+          "port": "7/20",
+          "site": "7/20",
+          "site_decimal": 0.35
+        },
+        "wall_s": 0.6256702659993607
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 12,
+        "lower_bound": 12,
+        "wall_s": 1.2852998929993191,
+        "root_rounds": 3,
+        "root_basis_restarts": 2,
+        "integer_rounds": 1,
+        "paths": 387,
+        "rows": 1161,
+        "active_columns": 947,
+        "c_calls": 179,
+        "kernel": [
+          4369,
+          3796,
+          9755,
+          8664
+        ],
+        "preprocessing_s": 0.0382366230005573,
+        "total_s": 1.3690880530011782,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "7e010794d12ddbe561229249eccdb772d402c1a6cc234959f62a03c67dd6b59f",
+          "selected_count": 12,
+          "cost": 12,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 1.157401974000095
+        }
+      },
+      "model_gap": 0,
+      "price": "1",
+      "k1_price": "1",
+      "price_change": "0",
+      "recourse": {
+        "status": "certified_by_equal_optima",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "greedy": 12,
+        "subset": 12
+      },
+      "cost_bounds": {
+        "P_port": [
+          12,
+          12
+        ],
+        "P_site": [
+          12,
+          12
+        ],
+        "Q_site": [
+          12,
+          12
+        ]
+      }
+    },
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "k2",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+        "OD_sha256": "6e7f1781166710de2c7e5886a0bd81f134e6187fb8dfe319e7c1fef33772194a",
+        "costs_sha256": "26263bf8f7024be9cdb67d084b89900cd048e07ce47cceffdaabbf83c5e2cf3b",
+        "score_sha256": "86dbfe0f460fd97f8cb12db7e29225b835b2ce1ae073c8970e0ed5677700bac3"
+      },
+      "frozen_k1": {
+        "P": 71,
+        "Q": 78,
+        "OD_sha256": "6e7f1781166710de2c7e5886a0bd81f134e6187fb8dfe319e7c1fef33772194a",
+        "costs_sha256": "26263bf8f7024be9cdb67d084b89900cd048e07ce47cceffdaabbf83c5e2cf3b",
+        "graphml_sha256": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+        "recourse": {
+          "v_P": 74,
+          "delta_greedy": 4,
+          "delta_synergy": 0,
+          "delta_subst": 3
+        },
+        "wall_s": {
+          "PACE-Opt": 7.946017482783645,
+          "Hub-Opt": 6.744037996046245
+        },
+        "iterations": {
+          "PACE-Opt": 2,
+          "Hub-Opt": 1
+        }
+      },
+      "queries": 25,
+      "input_s": 0.7761244069988606,
+      "stage": "finished",
+      "elapsed_s": 162.02395927700127,
+      "model_I_started_utc": "2026-12-06T07:58:30.043065+00:00",
+      "model_I_returned_utc": "2026-12-06T08:00:54.528649+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 146,
+        "lower_bound": 146,
+        "wall_s": 144.45238714600055,
+        "root_rounds": 23,
+        "root_basis_restarts": 22,
+        "integer_rounds": 10,
+        "paths": 539,
+        "rows": 539,
+        "active_columns": 1421,
+        "c_calls": 1021,
+        "kernel": [
+          5400,
+          4846,
+          10821,
+          9778
+        ],
+        "preprocessing_s": 0.025462988000072073,
+        "total_s": 144.4830788190011,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "fff2a56fe13a3fabdb640311220aed0f37993077156f3f77dc932abf27ba4931",
+          "selected_count": 60,
+          "cost": 146,
+          "queries": 25,
+          "port_leaks": 0,
+          "site_leaks": 2,
+          "worst_escape": {
+            "port": "49/400",
+            "site": "1/5",
+            "site_decimal": 0.2
+          },
+          "wall_s": 0.39275340200038045
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 146,
+        "lower_bound": 146,
+        "wall_s": 144.45238714600055,
+        "root_rounds": 23,
+        "root_basis_restarts": 22,
+        "integer_rounds": 10,
+        "paths": 539,
+        "rows": 539,
+        "active_columns": 1421,
+        "c_calls": 1021,
+        "kernel": [
+          5400,
+          4846,
+          10821,
+          9778
+        ],
+        "preprocessing_s": 0.025462988000072073,
+        "total_s": 144.4830788190011,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 149,
+        "lower_bound": 149,
+        "wall_s": 7.255956938999589,
+        "root_rounds": 6,
+        "root_basis_restarts": 5,
+        "integer_rounds": 1,
+        "paths": 605,
+        "rows": 605,
+        "active_columns": 1439,
+        "c_calls": 288,
+        "kernel": [
+          5400,
+          4846,
+          10821,
+          9778
+        ],
+        "preprocessing_s": 0.09400446500148973,
+        "total_s": 7.353139078000822,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "7c8d866b3fe2c4aea0c61b83f5a229792d6b1c9a4c088f3b8e8451a572e68525",
+          "selected_count": 62,
+          "cost": 149,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.07644676600102684
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "7c8d866b3fe2c4aea0c61b83f5a229792d6b1c9a4c088f3b8e8451a572e68525",
+        "selected_count": 62,
+        "cost": 149,
+        "queries": 25,
+        "site_leaks": 21,
+        "wall_s": 0.4099838960028137
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 165,
+        "lower_bound": 165,
+        "wall_s": 7.011384680001356,
+        "root_rounds": 10,
+        "root_basis_restarts": 9,
+        "integer_rounds": 1,
+        "paths": 800,
+        "rows": 800,
+        "active_columns": 1503,
+        "c_calls": 438,
+        "kernel": [
+          4369,
+          3789,
+          9755,
+          8653
+        ],
+        "preprocessing_s": 0.06749290799780283,
+        "total_s": 7.097479030999239,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "f7c3a1e7b1a2bb9b73001902dee330c644d6b0e328428517683f1268d97b9748",
+          "selected_count": 64,
+          "cost": 165,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.2502754229972197
+        }
+      },
+      "model_gap": 3,
+      "price": "165/149",
+      "k1_price": "78/71",
+      "price_change": "93/10579",
+      "recourse": {
+        "greedy": 159,
+        "greedy_replay": {
+          "plan_sha256": "7d4b9037b83b622fcc53c11b9c69cbe4f148d9c1eedf6d7897308d4dee916e33",
+          "selected_count": 62,
+          "cost": 159,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.13782667200212018
+        },
+        "subset": 159,
+        "components": [
+          6,
+          0,
+          10
+        ],
+        "status": "optimal",
+        "restricted_solve": {
+          "status": "optimal",
+          "objective": 159,
+          "lower_bound": 159,
+          "wall_s": 0.10338125399721321,
+          "root_rounds": 2,
+          "root_basis_restarts": 1,
+          "integer_rounds": 1,
+          "paths": 92,
+          "rows": 92,
+          "active_columns": 64,
+          "c_calls": 153,
+          "kernel": [
+            145,
+            145,
+            2603,
+            2603
+          ],
+          "total_s": 0.10488566200001515
+        },
+        "subset_replay": {
+          "plan_sha256": "7d4b9037b83b622fcc53c11b9c69cbe4f148d9c1eedf6d7897308d4dee916e33",
+          "selected_count": 62,
+          "cost": 159,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.08921975100020063
+        }
+      },
+      "cost_bounds": {
+        "P_port": [
+          146,
+          146
+        ],
+        "P_site": [
+          149,
+          149
+        ],
+        "Q_site": [
+          165,
+          165
+        ]
+      }
+    },
+    {
+      "city": "Winterswijk",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "p95",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+        "OD_sha256": "6e7f1781166710de2c7e5886a0bd81f134e6187fb8dfe319e7c1fef33772194a",
+        "costs_sha256": "26263bf8f7024be9cdb67d084b89900cd048e07ce47cceffdaabbf83c5e2cf3b",
+        "score_sha256": "86dbfe0f460fd97f8cb12db7e29225b835b2ce1ae073c8970e0ed5677700bac3"
+      },
+      "frozen_k1": {
+        "P": 71,
+        "Q": 78,
+        "OD_sha256": "6e7f1781166710de2c7e5886a0bd81f134e6187fb8dfe319e7c1fef33772194a",
+        "costs_sha256": "26263bf8f7024be9cdb67d084b89900cd048e07ce47cceffdaabbf83c5e2cf3b",
+        "graphml_sha256": "7309864e76dd1560d3c5c5436223d8d50d845f94d10d5b9ff183fbce77ab0a28",
+        "recourse": {
+          "v_P": 74,
+          "delta_greedy": 4,
+          "delta_synergy": 0,
+          "delta_subst": 3
+        },
+        "wall_s": {
+          "PACE-Opt": 7.946017482783645,
+          "Hub-Opt": 6.744037996046245
+        },
+        "iterations": {
+          "PACE-Opt": 2,
+          "Hub-Opt": 1
+        }
+      },
+      "queries": 25,
+      "input_s": 0.7580695309989096,
+      "stage": "finished",
+      "elapsed_s": 541.0718245460012,
+      "model_I_started_utc": "2026-12-06T07:58:30.026946+00:00",
+      "model_I_returned_utc": "2026-12-06T08:01:30.094532+00:00",
+      "P_port": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 180.02970384599757,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 0,
+        "paths": 545,
+        "rows": 1290,
+        "active_columns": 1418,
+        "c_calls": 775,
+        "kernel": [
+          5400,
+          4846,
+          10821,
+          9778
+        ],
+        "preprocessing_s": 0.025041124001290882,
+        "total_s": 180.06608224100273,
+        "cap_s": 180
+      },
+      "benchmark_model_I": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 180.02970384599757,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 0,
+        "paths": 545,
+        "rows": 1290,
+        "active_columns": 1418,
+        "c_calls": 775,
+        "kernel": [
+          5400,
+          4846,
+          10821,
+          9778
+        ],
+        "preprocessing_s": 0.025041124001290882,
+        "total_s": 180.06608224100273,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 180.04532506599935,
+        "root_rounds": 9,
+        "root_basis_restarts": 8,
+        "integer_rounds": 0,
+        "paths": 675,
+        "rows": 2024,
+        "active_columns": 1482,
+        "c_calls": 360,
+        "kernel": [
+          5400,
+          4846,
+          10821,
+          9778
+        ],
+        "preprocessing_s": 0.07664052799736965,
+        "total_s": 180.1334069839977,
+        "cap_s": 180
+      },
+      "Q_site": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 180.0070705170001,
+        "root_rounds": 15,
+        "root_basis_restarts": 14,
+        "integer_rounds": 0,
+        "paths": 843,
+        "rows": 2528,
+        "active_columns": 1506,
+        "c_calls": 532,
+        "kernel": [
+          4369,
+          3789,
+          9755,
+          8653
+        ],
+        "preprocessing_s": 0.06204958799935412,
+        "total_s": 180.1012331359998,
+        "cap_s": 180
+      },
+      "cost_bounds": {
+        "P_port": [
+          71,
+          null
+        ],
+        "P_site": [
+          71,
+          null
+        ],
+        "Q_site": [
+          78,
+          null
+        ]
+      }
+    },
+    {
+      "city": "Manhattan",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+        "OD_sha256": "e41ba0122fbd5b2482869b1720fd0598a34082ce836230865b3f4c8759662f67",
+        "costs_sha256": "dd60f03689f080b4dba11b3c60d9b7145aa4415b608733a64add18c8a7cd8721",
+        "score_sha256": "cddaeed19a7353acb1d10f0d304079df8cdc1500e390c46a9022515c3562f81f"
+      },
+      "frozen_k1": {
+        "P": 5,
+        "Q": 5,
+        "OD_sha256": "e41ba0122fbd5b2482869b1720fd0598a34082ce836230865b3f4c8759662f67",
+        "costs_sha256": "dd60f03689f080b4dba11b3c60d9b7145aa4415b608733a64add18c8a7cd8721",
+        "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+        "recourse": {
+          "v_P": 5,
+          "delta_greedy": 0,
+          "delta_synergy": 0,
+          "delta_subst": 0
+        },
+        "wall_s": {
+          "PACE-Opt": 19.658990967087448,
+          "Hub-Opt": 16.427511111833155
+        },
+        "iterations": {
+          "PACE-Opt": 7,
+          "Hub-Opt": 1
+        }
+      },
+      "queries": 25,
+      "input_s": 1.0289575799979502,
+      "stage": "finished",
+      "elapsed_s": 200.9548002599986,
+      "model_I_started_utc": "2026-12-06T07:55:29.049010+00:00",
+      "model_I_returned_utc": "2026-12-06T07:55:30.441820+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 9,
+        "lower_bound": 9,
+        "wall_s": 1.3401310959998227,
+        "root_rounds": 11,
+        "root_basis_restarts": 10,
+        "integer_rounds": 4,
+        "paths": 575,
+        "rows": 575,
+        "active_columns": 1513,
+        "c_calls": 625,
+        "kernel": [
+          9316,
+          8627,
+          12681,
+          11931
+        ],
+        "preprocessing_s": 0.0475266460016428,
+        "total_s": 1.3912872380024055,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "d299615b59e5b2867b1743826b9de568e26fbbfaa6f87de71e1e22a841ca6fd7",
+          "selected_count": 9,
+          "cost": 9,
+          "queries": 25,
+          "port_leaks": 0,
+          "site_leaks": 25,
+          "worst_escape": {
+            "port": "49/400",
+            "site": "7/20",
+            "site_decimal": 0.35
+          },
+          "wall_s": 0.4143881279997004
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 9,
+        "lower_bound": 9,
+        "wall_s": 1.3401310959998227,
+        "root_rounds": 11,
+        "root_basis_restarts": 10,
+        "integer_rounds": 4,
+        "paths": 575,
+        "rows": 575,
+        "active_columns": 1513,
+        "c_calls": 625,
+        "kernel": [
+          9316,
+          8627,
+          12681,
+          11931
+        ],
+        "preprocessing_s": 0.0475266460016428,
+        "total_s": 1.3912872380024055,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 10,
+        "lower_bound": 10,
+        "wall_s": 11.217701669000235,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 4,
+        "paths": 1400,
+        "rows": 1400,
+        "active_columns": 1773,
+        "c_calls": 925,
+        "kernel": [
+          9316,
+          8627,
+          12681,
+          11931
+        ],
+        "preprocessing_s": 0.08872963699832326,
+        "total_s": 11.313397571997484,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "44997244e9cd54b3a16f96790b5ac87af8700ce2f1048ca58fadfb6ce396043b",
+          "selected_count": 10,
+          "cost": 10,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.15328596899780678
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "44997244e9cd54b3a16f96790b5ac87af8700ce2f1048ca58fadfb6ce396043b",
+        "selected_count": 10,
+        "cost": 10,
+        "queries": 25,
+        "site_leaks": 25,
+        "wall_s": 0.24495708699760144
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 5.113116598000488,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 1,
+        "paths": 1350,
+        "rows": 1350,
+        "active_columns": 1827,
+        "c_calls": 800,
+        "kernel": [
+          7032,
+          6170,
+          11689,
+          10564
+        ],
+        "preprocessing_s": 0.07131793799999286,
+        "total_s": 5.22945689900007,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "8b70967dc3d148c8ef64df1bcad0bf3f0b431d966a1f2cd4ec66c82759260714",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.2830627630028175
+        }
+      },
+      "model_gap": 1,
+      "price": "11/10",
+      "k1_price": "1",
+      "price_change": "1/10",
+      "recourse": {
+        "greedy": 11,
+        "greedy_replay": {
+          "plan_sha256": "8b70967dc3d148c8ef64df1bcad0bf3f0b431d966a1f2cd4ec66c82759260714",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.14468818600289524
+        },
+        "subset": 11,
+        "components": [
+          0,
+          0,
+          1
+        ],
+        "status": "optimal",
+        "restricted_solve": {
+          "status": "optimal",
+          "objective": 11,
+          "lower_bound": 11,
+          "wall_s": 0.033879049002280226,
+          "root_rounds": 2,
+          "root_basis_restarts": 1,
+          "integer_rounds": 1,
+          "paths": 9,
+          "rows": 9,
+          "active_columns": 11,
+          "c_calls": 175,
+          "kernel": [
+            65,
+            65,
+            2721,
+            2721
+          ],
+          "total_s": 0.034506382999097696
+        },
+        "subset_replay": {
+          "plan_sha256": "8b70967dc3d148c8ef64df1bcad0bf3f0b431d966a1f2cd4ec66c82759260714",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.14351601599992136
+        }
+      },
+      "cost_bounds": {
+        "P_port": [
+          9,
+          9
+        ],
+        "P_site": [
+          10,
+          10
+        ],
+        "Q_site": [
+          11,
+          11
+        ]
+      }
+    },
+    {
+      "city": "Manhattan",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+        "OD_sha256": "e41ba0122fbd5b2482869b1720fd0598a34082ce836230865b3f4c8759662f67",
+        "costs_sha256": "dd60f03689f080b4dba11b3c60d9b7145aa4415b608733a64add18c8a7cd8721",
+        "score_sha256": "cddaeed19a7353acb1d10f0d304079df8cdc1500e390c46a9022515c3562f81f"
+      },
+      "frozen_k1": {
+        "P": 5,
+        "Q": 5,
+        "OD_sha256": "e41ba0122fbd5b2482869b1720fd0598a34082ce836230865b3f4c8759662f67",
+        "costs_sha256": "dd60f03689f080b4dba11b3c60d9b7145aa4415b608733a64add18c8a7cd8721",
+        "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+        "recourse": {
+          "v_P": 5,
+          "delta_greedy": 0,
+          "delta_synergy": 0,
+          "delta_subst": 0
+        },
+        "wall_s": {
+          "PACE-Opt": 19.658990967087448,
+          "Hub-Opt": 16.427511111833155
+        },
+        "iterations": {
+          "PACE-Opt": 7,
+          "Hub-Opt": 1
+        }
+      },
+      "queries": 25,
+      "input_s": 1.0287378989996796,
+      "stage": "finished",
+      "elapsed_s": 448.32843291899917,
+      "model_I_started_utc": "2026-12-06T07:55:29.048846+00:00",
+      "model_I_returned_utc": "2026-12-06T07:55:42.165805+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 10,
+        "lower_bound": 10,
+        "wall_s": 13.049215487000765,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 2,
+        "paths": 825,
+        "rows": 2147,
+        "active_columns": 1562,
+        "c_calls": 850,
+        "kernel": [
+          9316,
+          8627,
+          12681,
+          11931
+        ],
+        "preprocessing_s": 0.04769440800009761,
+        "total_s": 13.115289399996982,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "800f7ec3e9bb0705e3435049c5e6f98285603ca326b8153f5653173facfda2d3",
+          "selected_count": 10,
+          "cost": 10,
+          "queries": 25,
+          "port_leaks": 0,
+          "port_rational_leaks": 0,
+          "site_leaks": 25,
+          "site_rational_leaks": 25,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/5",
+            "site_decimal": 0.2
+          },
+          "wall_s": 0.7922785699993256
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 10,
+        "lower_bound": 10,
+        "wall_s": 13.049215487000765,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 2,
+        "paths": 825,
+        "rows": 2147,
+        "active_columns": 1562,
+        "c_calls": 850,
+        "kernel": [
+          9316,
+          8627,
+          12681,
+          11931
+        ],
+        "preprocessing_s": 0.04769440800009761,
+        "total_s": 13.115289399996982,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 83.40166212799886,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 1,
+        "paths": 1525,
+        "rows": 4575,
+        "active_columns": 1693,
+        "c_calls": 800,
+        "kernel": [
+          9316,
+          8627,
+          12681,
+          11931
+        ],
+        "preprocessing_s": 0.06631749200096237,
+        "total_s": 83.5140641020007,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "c9d0a48bae143b5c67fc046f05ce490c90b9a4dee8e6dde27c61806adbe66825",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 0.4703233479995106
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "c9d0a48bae143b5c67fc046f05ce490c90b9a4dee8e6dde27c61806adbe66825",
+        "selected_count": 11,
+        "cost": 11,
+        "queries": 25,
+        "site_leaks": 25,
+        "site_rational_leaks": 25,
+        "worst_escape": {
+          "port": "1",
+          "site": "1",
+          "site_decimal": 1.0
+        },
+        "wall_s": 0.46710557699771016
+      },
+      "Q_site": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 180.05994570999974,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 0,
+        "paths": 1600,
+        "rows": 4800,
+        "active_columns": 1879,
+        "c_calls": 775,
+        "kernel": [
+          7032,
+          6170,
+          11689,
+          10564
+        ],
+        "preprocessing_s": 0.08301286200003233,
+        "total_s": 180.237729673001,
+        "cap_s": 180
+      },
+      "model_gap": 1,
+      "cost_bounds": {
+        "P_port": [
+          10,
+          10
+        ],
+        "P_site": [
+          11,
+          11
+        ],
+        "Q_site": [
+          11,
+          null
+        ]
+      }
+    },
+    {
+      "city": "Manhattan",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "k2",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+        "OD_sha256": "e11e06f430010f2de200897434bed9b149181009e4678bce491ff970403c42bc",
+        "costs_sha256": "d881e9d001a7ace3885e9dba0b495b95108d7dbfcbeeabb6f5ffced016656970",
+        "score_sha256": "cddaeed19a7353acb1d10f0d304079df8cdc1500e390c46a9022515c3562f81f"
+      },
+      "frozen_k1": {
+        "P": 112,
+        "Q": 131,
+        "OD_sha256": "e11e06f430010f2de200897434bed9b149181009e4678bce491ff970403c42bc",
+        "costs_sha256": "d881e9d001a7ace3885e9dba0b495b95108d7dbfcbeeabb6f5ffced016656970",
+        "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+        "recourse": {
+          "v_P": 128,
+          "delta_greedy": 3,
+          "delta_synergy": 0,
+          "delta_subst": 16
+        },
+        "wall_s": {
+          "PACE-Opt": 6.331586799118668,
+          "Hub-Opt": 14.5154754309915
+        },
+        "iterations": {
+          "PACE-Opt": 1,
+          "Hub-Opt": 1
+        }
+      },
+      "queries": 25,
+      "input_s": 1.9295164350005507,
+      "stage": "finished",
+      "elapsed_s": 237.4357703099995,
+      "model_I_started_utc": "2026-12-06T07:58:31.200525+00:00",
+      "model_I_returned_utc": "2026-12-06T08:01:31.241885+00:00",
+      "P_port": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 259,
+        "wall_s": 179.96442262900018,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 11,
+        "paths": 729,
+        "rows": 729,
+        "active_columns": 3149,
+        "c_calls": 1096,
+        "kernel": [
+          9316,
+          8627,
+          12681,
+          11927
+        ],
+        "preprocessing_s": 0.0679459909988509,
+        "total_s": 180.0380176889994,
+        "cap_s": 180
+      },
+      "benchmark_model_I": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 259,
+        "wall_s": 179.96442262900018,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 11,
+        "paths": 729,
+        "rows": 729,
+        "active_columns": 3149,
+        "c_calls": 1096,
+        "kernel": [
+          9316,
+          8627,
+          12681,
+          11927
+        ],
+        "preprocessing_s": 0.0679459909988509,
+        "total_s": 180.0380176889994,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 266,
+        "lower_bound": 266,
+        "wall_s": 25.745058160002372,
+        "root_rounds": 9,
+        "root_basis_restarts": 8,
+        "integer_rounds": 3,
+        "paths": 903,
+        "rows": 903,
+        "active_columns": 3390,
+        "c_calls": 444,
+        "kernel": [
+          9316,
+          8627,
+          12681,
+          11927
+        ],
+        "preprocessing_s": 0.14794141200036393,
+        "total_s": 25.897077417001128,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "a3157e01971144c1b3e1ca8452569608bd2e9dc64e4523e33cc22623d10e2417",
+          "selected_count": 120,
+          "cost": 266,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.6307244730014645
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "a3157e01971144c1b3e1ca8452569608bd2e9dc64e4523e33cc22623d10e2417",
+        "selected_count": 120,
+        "cost": 266,
+        "queries": 25,
+        "site_leaks": 21,
+        "wall_s": 2.62412142699759
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 296,
+        "lower_bound": 296,
+        "wall_s": 9.542463431000215,
+        "root_rounds": 8,
+        "root_basis_restarts": 7,
+        "integer_rounds": 2,
+        "paths": 1001,
+        "rows": 1001,
+        "active_columns": 3556,
+        "c_calls": 415,
+        "kernel": [
+          7032,
+          6169,
+          11689,
+          10557
+        ],
+        "preprocessing_s": 0.10266204299841775,
+        "total_s": 9.665802889998304,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "8e7f9ece7f38a479b11fb7f79c4533c22677ff68e3575c921088f78012b8b4e3",
+          "selected_count": 124,
+          "cost": 296,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 1.2741504709993023
+        }
+      },
+      "price": "148/133",
+      "k1_price": "131/112",
+      "price_change": "-121/2128",
+      "recourse": {
+        "greedy": 277,
+        "greedy_replay": {
+          "plan_sha256": "14e5825a14c6a623d7dcaee0a6c38a19b4aeffbefb6c1633d303065ebe157004",
+          "selected_count": 113,
+          "cost": 277,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.8197533389975433
+        },
+        "subset": 277,
+        "components": [
+          19,
+          0,
+          11
+        ],
+        "status": "optimal",
+        "restricted_solve": {
+          "status": "optimal",
+          "objective": 277,
+          "lower_bound": 277,
+          "wall_s": 1.5572335320030106,
+          "root_rounds": 6,
+          "root_basis_restarts": 5,
+          "integer_rounds": 1,
+          "paths": 151,
+          "rows": 151,
+          "active_columns": 115,
+          "c_calls": 295,
+          "kernel": [
+            261,
+            261,
+            22898,
+            22898
+          ],
+          "total_s": 1.5623440710005525
+        },
+        "subset_replay": {
+          "plan_sha256": "14e5825a14c6a623d7dcaee0a6c38a19b4aeffbefb6c1633d303065ebe157004",
+          "selected_count": 113,
+          "cost": 277,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.7630546419968596
+        }
+      },
+      "cost_bounds": {
+        "P_port": [
+          259,
+          266
+        ],
+        "P_site": [
+          266,
+          266
+        ],
+        "Q_site": [
+          296,
+          296
+        ]
+      }
+    },
+    {
+      "city": "Manhattan",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "p95",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+        "OD_sha256": "e11e06f430010f2de200897434bed9b149181009e4678bce491ff970403c42bc",
+        "costs_sha256": "d881e9d001a7ace3885e9dba0b495b95108d7dbfcbeeabb6f5ffced016656970",
+        "score_sha256": "cddaeed19a7353acb1d10f0d304079df8cdc1500e390c46a9022515c3562f81f"
+      },
+      "frozen_k1": {
+        "P": 112,
+        "Q": 131,
+        "OD_sha256": "e11e06f430010f2de200897434bed9b149181009e4678bce491ff970403c42bc",
+        "costs_sha256": "d881e9d001a7ace3885e9dba0b495b95108d7dbfcbeeabb6f5ffced016656970",
+        "graphml_sha256": "effcf3c64b7c79bb6978c58f0f4872a3b9fcd2708d88833f43396433f30ec340",
+        "recourse": {
+          "v_P": 128,
+          "delta_greedy": 3,
+          "delta_synergy": 0,
+          "delta_subst": 16
+        },
+        "wall_s": {
+          "PACE-Opt": 6.331586799118668,
+          "Hub-Opt": 14.5154754309915
+        },
+        "iterations": {
+          "PACE-Opt": 1,
+          "Hub-Opt": 1
+        }
+      },
+      "queries": 25,
+      "input_s": 1.550417018999724,
+      "stage": "finished",
+      "elapsed_s": 542.0393617629998,
+      "model_I_started_utc": "2026-12-06T07:58:30.823707+00:00",
+      "model_I_returned_utc": "2026-12-06T08:01:30.975297+00:00",
+      "P_port": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 180.07508860600137,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 0,
+        "paths": 672,
+        "rows": 1695,
+        "active_columns": 3235,
+        "c_calls": 771,
+        "kernel": [
+          9316,
+          8627,
+          12681,
+          11927
+        ],
+        "preprocessing_s": 0.06052140000247164,
+        "total_s": 180.1493007120007,
+        "cap_s": 180
+      },
+      "benchmark_model_I": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 180.07508860600137,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 0,
+        "paths": 672,
+        "rows": 1695,
+        "active_columns": 3235,
+        "c_calls": 771,
+        "kernel": [
+          9316,
+          8627,
+          12681,
+          11927
+        ],
+        "preprocessing_s": 0.06052140000247164,
+        "total_s": 180.1493007120007,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 179.98430273300255,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 0,
+        "paths": 1033,
+        "rows": 3097,
+        "active_columns": 3465,
+        "c_calls": 751,
+        "kernel": [
+          9316,
+          8627,
+          12681,
+          11927
+        ],
+        "preprocessing_s": 0.16942619800101966,
+        "total_s": 180.17753809900023,
+        "cap_s": 180
+      },
+      "Q_site": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 179.93714127299972,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 0,
+        "paths": 1263,
+        "rows": 3785,
+        "active_columns": 3743,
+        "c_calls": 773,
+        "kernel": [
+          7032,
+          6169,
+          11689,
+          10557
+        ],
+        "preprocessing_s": 0.15274233400123194,
+        "total_s": 180.14363520400002,
+        "cap_s": 180
+      },
+      "cost_bounds": {
+        "P_port": [
+          112,
+          null
+        ],
+        "P_site": [
+          112,
+          null
+        ],
+        "Q_site": [
+          131,
+          null
+        ]
+      }
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+        "OD_sha256": "0f716613566dec6be61642c17d2725feec2e53512cb9af97c485539fa5b3ef83",
+        "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+        "score_sha256": "54c241102591bde246b00274ace16f469ea302b19327d7152f29dfdfd4896bec"
+      },
+      "frozen_k1": {
+        "P": 6,
+        "Q": 6,
+        "OD_sha256": "0f716613566dec6be61642c17d2725feec2e53512cb9af97c485539fa5b3ef83",
+        "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+        "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+        "recourse": {
+          "v_P": 6,
+          "delta_greedy": 0,
+          "delta_synergy": 0,
+          "delta_subst": 0
+        },
+        "wall_s": {
+          "PACE-Opt": 4.620847670827061,
+          "Hub-Opt": 4.531479550991207
+        },
+        "iterations": {
+          "PACE-Opt": 3,
+          "Hub-Opt": 2
+        }
+      },
+      "queries": 25,
+      "input_s": 1.5459843770004227,
+      "stage": "finished",
+      "elapsed_s": 189.6230368059987,
+      "model_I_started_utc": "2026-12-06T07:55:29.048930+00:00",
+      "model_I_returned_utc": "2026-12-06T07:55:29.476416+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 0.3131541609982378,
+        "root_rounds": 2,
+        "root_basis_restarts": 1,
+        "integer_rounds": 1,
+        "paths": 147,
+        "rows": 147,
+        "active_columns": 2917,
+        "c_calls": 198,
+        "kernel": [
+          15854,
+          14018,
+          18467,
+          16601
+        ],
+        "preprocessing_s": 0.1099889399993117,
+        "total_s": 0.4252963450016978,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "bd421ae747c2b82888d1e43a1307a04fdafde03bd7b910470982b27b3d899baf",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "port_leaks": 0,
+          "site_leaks": 14,
+          "worst_escape": {
+            "port": "49/400",
+            "site": "49/400",
+            "site_decimal": 0.1225
+          },
+          "wall_s": 0.25771801299924846
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 0.3131541609982378,
+        "root_rounds": 2,
+        "root_basis_restarts": 1,
+        "integer_rounds": 1,
+        "paths": 147,
+        "rows": 147,
+        "active_columns": 2917,
+        "c_calls": 198,
+        "kernel": [
+          15854,
+          14018,
+          18467,
+          16601
+        ],
+        "preprocessing_s": 0.1099889399993117,
+        "total_s": 0.4252963450016978,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 12,
+        "lower_bound": 12,
+        "wall_s": 5.081793109999126,
+        "root_rounds": 1,
+        "root_basis_restarts": 0,
+        "integer_rounds": 1,
+        "paths": 147,
+        "rows": 147,
+        "active_columns": 2917,
+        "c_calls": 125,
+        "kernel": [
+          15854,
+          14018,
+          18467,
+          16601
+        ],
+        "preprocessing_s": 0.22058050199848367,
+        "total_s": 5.304127437000716,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "31c36c08554eabf86d6c5396128d7210be80b1fb8594cb0b1b38ab00626476bd",
+          "selected_count": 12,
+          "cost": 12,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.16134315599992988
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "31c36c08554eabf86d6c5396128d7210be80b1fb8594cb0b1b38ab00626476bd",
+        "selected_count": 12,
+        "cost": 12,
+        "queries": 25,
+        "site_leaks": 14,
+        "wall_s": 0.31392432899883715
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 12,
+        "lower_bound": 12,
+        "wall_s": 0.39123730000210344,
+        "root_rounds": 2,
+        "root_basis_restarts": 1,
+        "integer_rounds": 1,
+        "paths": 264,
+        "rows": 264,
+        "active_columns": 3144,
+        "c_calls": 178,
+        "kernel": [
+          8201,
+          6269,
+          15901,
+          13577
+        ],
+        "preprocessing_s": 0.11497064500144916,
+        "total_s": 0.5170446840020304,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "226b3d0272e171520d0936c31e351150826016868d626da45e2a40dc5d6ea418",
+          "selected_count": 12,
+          "cost": 12,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.2313364619985805
+        }
+      },
+      "model_gap": 1,
+      "price": "1",
+      "k1_price": "1",
+      "price_change": "0",
+      "recourse": {
+        "status": "certified_by_equal_optima",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "greedy": 12,
+        "subset": 12
+      },
+      "cost_bounds": {
+        "P_port": [
+          11,
+          11
+        ],
+        "P_site": [
+          12,
+          12
+        ],
+        "Q_site": [
+          12,
+          12
+        ]
+      }
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+        "OD_sha256": "0f716613566dec6be61642c17d2725feec2e53512cb9af97c485539fa5b3ef83",
+        "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+        "score_sha256": "54c241102591bde246b00274ace16f469ea302b19327d7152f29dfdfd4896bec"
+      },
+      "frozen_k1": {
+        "P": 6,
+        "Q": 6,
+        "OD_sha256": "0f716613566dec6be61642c17d2725feec2e53512cb9af97c485539fa5b3ef83",
+        "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+        "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+        "recourse": {
+          "v_P": 6,
+          "delta_greedy": 0,
+          "delta_synergy": 0,
+          "delta_subst": 0
+        },
+        "wall_s": {
+          "PACE-Opt": 4.620847670827061,
+          "Hub-Opt": 4.531479550991207
+        },
+        "iterations": {
+          "PACE-Opt": 3,
+          "Hub-Opt": 2
+        }
+      },
+      "queries": 25,
+      "input_s": 1.4922923289996106,
+      "stage": "finished",
+      "elapsed_s": 196.47730699900058,
+      "model_I_started_utc": "2026-12-06T07:55:29.048884+00:00",
+      "model_I_returned_utc": "2026-12-06T07:55:30.366678+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 1.1976422170009755,
+        "root_rounds": 3,
+        "root_basis_restarts": 2,
+        "integer_rounds": 1,
+        "paths": 222,
+        "rows": 460,
+        "active_columns": 3361,
+        "c_calls": 273,
+        "kernel": [
+          15854,
+          14018,
+          18467,
+          16601
+        ],
+        "preprocessing_s": 0.11009269999703974,
+        "total_s": 1.3153874489980808,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "73afe1950a6cb67127780caa6bde34a10e1286bcadf94e98a0b11db3c151bda1",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "port_leaks": 0,
+          "port_rational_leaks": 0,
+          "site_leaks": 14,
+          "site_rational_leaks": 14,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/10",
+            "site_decimal": 0.1
+          },
+          "wall_s": 0.9137634000035177
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 1.1976422170009755,
+        "root_rounds": 3,
+        "root_basis_restarts": 2,
+        "integer_rounds": 1,
+        "paths": 222,
+        "rows": 460,
+        "active_columns": 3361,
+        "c_calls": 273,
+        "kernel": [
+          15854,
+          14018,
+          18467,
+          16601
+        ],
+        "preprocessing_s": 0.11009269999703974,
+        "total_s": 1.3153874489980808,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 12,
+        "lower_bound": 12,
+        "wall_s": 6.766555958001845,
+        "root_rounds": 3,
+        "root_basis_restarts": 2,
+        "integer_rounds": 1,
+        "paths": 306,
+        "rows": 918,
+        "active_columns": 3386,
+        "c_calls": 231,
+        "kernel": [
+          15854,
+          14018,
+          18467,
+          16601
+        ],
+        "preprocessing_s": 0.17568260400003055,
+        "total_s": 6.959304505002365,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "b9a193c55f4705930112110cda654c4341bdc056cf0fa2a61e94513d95cf0785",
+          "selected_count": 12,
+          "cost": 12,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "7/200",
+            "site": "7/200",
+            "site_decimal": 0.035
+          },
+          "wall_s": 0.47683163699912257
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "b9a193c55f4705930112110cda654c4341bdc056cf0fa2a61e94513d95cf0785",
+        "selected_count": 12,
+        "cost": 12,
+        "queries": 25,
+        "site_leaks": 24,
+        "site_rational_leaks": 24,
+        "worst_escape": {
+          "port": "1",
+          "site": "1",
+          "site_decimal": 1.0
+        },
+        "wall_s": 0.9018257350035128
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 12,
+        "lower_bound": 12,
+        "wall_s": 2.0669855209998786,
+        "root_rounds": 3,
+        "root_basis_restarts": 2,
+        "integer_rounds": 1,
+        "paths": 381,
+        "rows": 1143,
+        "active_columns": 3452,
+        "c_calls": 231,
+        "kernel": [
+          8201,
+          6269,
+          15901,
+          13577
+        ],
+        "preprocessing_s": 0.12833029700050247,
+        "total_s": 2.2709911829988414,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "361f7966f2bcde6c849a5dc00c02bdfce14502d8d2a60dacc474f6471c8a07f1",
+          "selected_count": 12,
+          "cost": 12,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 2.108568772000581
+        }
+      },
+      "model_gap": 1,
+      "price": "1",
+      "k1_price": "1",
+      "price_change": "0",
+      "recourse": {
+        "status": "certified_by_equal_optima",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "greedy": 12,
+        "subset": 12
+      },
+      "cost_bounds": {
+        "P_port": [
+          11,
+          11
+        ],
+        "P_site": [
+          12,
+          12
+        ],
+        "Q_site": [
+          12,
+          12
+        ]
+      }
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "k2",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+        "OD_sha256": "705a70e9dd5e7bd991980e7bf1ee476bec9d52532eeeb53b59655a6a6de97069",
+        "costs_sha256": "5429907f102901eafd0b814d36990eb69f2d3c61aa83037659670828cdc5a08f",
+        "score_sha256": "54c241102591bde246b00274ace16f469ea302b19327d7152f29dfdfd4896bec"
+      },
+      "frozen_k1": {
+        "P": 37,
+        "Q": 65,
+        "OD_sha256": "705a70e9dd5e7bd991980e7bf1ee476bec9d52532eeeb53b59655a6a6de97069",
+        "costs_sha256": "5429907f102901eafd0b814d36990eb69f2d3c61aa83037659670828cdc5a08f",
+        "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+        "recourse": {
+          "v_P": 54,
+          "delta_greedy": 11,
+          "delta_synergy": 0,
+          "delta_subst": 17
+        },
+        "wall_s": {
+          "PACE-Opt": 3.0563299572095275,
+          "Hub-Opt": 3.2279873993247747
+        },
+        "iterations": {
+          "PACE-Opt": 2,
+          "Hub-Opt": 1
+        }
+      },
+      "queries": 25,
+      "input_s": 7.662791062000906,
+      "stage": "finished",
+      "elapsed_s": 44.362371372997586,
+      "model_I_started_utc": "2026-12-06T07:58:36.937351+00:00",
+      "model_I_returned_utc": "2026-12-06T07:58:40.050105+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 97,
+        "lower_bound": 97,
+        "wall_s": 2.9249973759979184,
+        "root_rounds": 19,
+        "root_basis_restarts": 18,
+        "integer_rounds": 1,
+        "paths": 267,
+        "rows": 267,
+        "active_columns": 3427,
+        "c_calls": 635,
+        "kernel": [
+          15854,
+          14023,
+          18467,
+          16606
+        ],
+        "preprocessing_s": 0.1772403260001738,
+        "total_s": 3.108421110002382,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "be75d5862c4660da8ef25b82561a12727e682369c672884f16f0507788ec9d19",
+          "selected_count": 60,
+          "cost": 97,
+          "queries": 25,
+          "port_leaks": 0,
+          "site_leaks": 3,
+          "worst_escape": {
+            "port": "49/400",
+            "site": "7/20",
+            "site_decimal": 0.35
+          },
+          "wall_s": 0.9678623609979695
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 97,
+        "lower_bound": 97,
+        "wall_s": 2.9249973759979184,
+        "root_rounds": 19,
+        "root_basis_restarts": 18,
+        "integer_rounds": 1,
+        "paths": 267,
+        "rows": 267,
+        "active_columns": 3427,
+        "c_calls": 635,
+        "kernel": [
+          15854,
+          14023,
+          18467,
+          16606
+        ],
+        "preprocessing_s": 0.1772403260001738,
+        "total_s": 3.108421110002382,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 100,
+        "lower_bound": 100,
+        "wall_s": 20.417860779001785,
+        "root_rounds": 2,
+        "root_basis_restarts": 1,
+        "integer_rounds": 2,
+        "paths": 274,
+        "rows": 274,
+        "active_columns": 3427,
+        "c_calls": 179,
+        "kernel": [
+          15854,
+          14023,
+          18467,
+          16606
+        ],
+        "preprocessing_s": 0.31140241300090565,
+        "total_s": 20.7314084919999,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "fee780ef1ecd003b3bfb39789aa84f8bd22e55de0fb6b1ec7979db230384dd4d",
+          "selected_count": 61,
+          "cost": 100,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.4044655040015641
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "fee780ef1ecd003b3bfb39789aa84f8bd22e55de0fb6b1ec7979db230384dd4d",
+        "selected_count": 61,
+        "cost": 100,
+        "queries": 25,
+        "site_leaks": 22,
+        "wall_s": 1.4391880680013855
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 156,
+        "lower_bound": 156,
+        "wall_s": 2.161869577001198,
+        "root_rounds": 6,
+        "root_basis_restarts": 5,
+        "integer_rounds": 2,
+        "paths": 468,
+        "rows": 468,
+        "active_columns": 3794,
+        "c_calls": 346,
+        "kernel": [
+          8201,
+          6276,
+          15901,
+          13590
+        ],
+        "preprocessing_s": 0.10743789800108061,
+        "total_s": 2.2837505919997056,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "2a9f9064c67c92ec0d3b8e868fae62227866ae90eee46bd2f02661885156bb91",
+          "selected_count": 86,
+          "cost": 156,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 1.0076832519989694
+        }
+      },
+      "model_gap": 3,
+      "price": "39/25",
+      "k1_price": "65/37",
+      "price_change": "-182/925",
+      "recourse": {
+        "greedy": 132,
+        "greedy_replay": {
+          "plan_sha256": "a04cb25b006a8439bee56f54fd185a71469ad8a4aabbf44b63bc8163d2a5c862",
+          "selected_count": 74,
+          "cost": 132,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.45550985100271646
+        },
+        "subset": 132,
+        "components": [
+          24,
+          0,
+          32
+        ],
+        "status": "optimal",
+        "restricted_solve": {
+          "status": "optimal",
+          "objective": 132,
+          "lower_bound": 132,
+          "wall_s": 0.5511970120023761,
+          "root_rounds": 2,
+          "root_basis_restarts": 1,
+          "integer_rounds": 1,
+          "paths": 66,
+          "rows": 66,
+          "active_columns": 82,
+          "c_calls": 135,
+          "kernel": [
+            275,
+            275,
+            8019,
+            8019
+          ],
+          "total_s": 0.5526370330007921
+        },
+        "subset_replay": {
+          "plan_sha256": "a04cb25b006a8439bee56f54fd185a71469ad8a4aabbf44b63bc8163d2a5c862",
+          "selected_count": 74,
+          "cost": 132,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.46076454499780084
+        }
+      },
+      "cost_bounds": {
+        "P_port": [
+          97,
+          97
+        ],
+        "P_site": [
+          100,
+          100
+        ],
+        "Q_site": [
+          156,
+          156
+        ]
+      }
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "p95",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+        "OD_sha256": "705a70e9dd5e7bd991980e7bf1ee476bec9d52532eeeb53b59655a6a6de97069",
+        "costs_sha256": "5429907f102901eafd0b814d36990eb69f2d3c61aa83037659670828cdc5a08f",
+        "score_sha256": "54c241102591bde246b00274ace16f469ea302b19327d7152f29dfdfd4896bec"
+      },
+      "frozen_k1": {
+        "P": 37,
+        "Q": 65,
+        "OD_sha256": "705a70e9dd5e7bd991980e7bf1ee476bec9d52532eeeb53b59655a6a6de97069",
+        "costs_sha256": "5429907f102901eafd0b814d36990eb69f2d3c61aa83037659670828cdc5a08f",
+        "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+        "recourse": {
+          "v_P": 54,
+          "delta_greedy": 11,
+          "delta_synergy": 0,
+          "delta_subst": 17
+        },
+        "wall_s": {
+          "PACE-Opt": 3.0563299572095275,
+          "Hub-Opt": 3.2279873993247747
+        },
+        "iterations": {
+          "PACE-Opt": 2,
+          "Hub-Opt": 1
+        }
+      },
+      "queries": 25,
+      "input_s": 7.782071431000077,
+      "stage": "finished",
+      "elapsed_s": 389.046499226999,
+      "model_I_started_utc": "2026-12-06T07:58:37.058198+00:00",
+      "model_I_returned_utc": "2026-12-06T07:58:51.567668+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 112,
+        "lower_bound": 112,
+        "wall_s": 14.24406247099978,
+        "root_rounds": 16,
+        "root_basis_restarts": 15,
+        "integer_rounds": 4,
+        "paths": 272,
+        "rows": 582,
+        "active_columns": 3516,
+        "c_calls": 637,
+        "kernel": [
+          15854,
+          14023,
+          18467,
+          16606
+        ],
+        "preprocessing_s": 0.2510831389990926,
+        "total_s": 14.505758283001342,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "54514bdbc1a7d37b762a3307b9ef564068ab05932c3ab92db01c1fb96dcb9020",
+          "selected_count": 63,
+          "cost": 112,
+          "queries": 25,
+          "port_leaks": 0,
+          "port_rational_leaks": 0,
+          "site_leaks": 10,
+          "site_rational_leaks": 10,
+          "worst_escape": {
+            "port": "343/8000",
+            "site": "7/20",
+            "site_decimal": 0.35
+          },
+          "wall_s": 6.257789414001309
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 112,
+        "lower_bound": 112,
+        "wall_s": 14.24406247099978,
+        "root_rounds": 16,
+        "root_basis_restarts": 15,
+        "integer_rounds": 4,
+        "paths": 272,
+        "rows": 582,
+        "active_columns": 3516,
+        "c_calls": 637,
+        "kernel": [
+          15854,
+          14023,
+          18467,
+          16606
+        ],
+        "preprocessing_s": 0.2510831389990926,
+        "total_s": 14.505758283001342,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 122,
+        "wall_s": 180.03674362799939,
+        "root_rounds": 10,
+        "root_basis_restarts": 9,
+        "integer_rounds": 3,
+        "paths": 336,
+        "rows": 1008,
+        "active_columns": 3602,
+        "c_calls": 427,
+        "kernel": [
+          15854,
+          14023,
+          18467,
+          16606
+        ],
+        "preprocessing_s": 0.14524404300027527,
+        "total_s": 180.2770619869989,
+        "cap_s": 180
+      },
+      "Q_site": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 184,
+        "wall_s": 179.97560483599955,
+        "root_rounds": 18,
+        "root_basis_restarts": 17,
+        "integer_rounds": 1,
+        "paths": 589,
+        "rows": 1766,
+        "active_columns": 3655,
+        "c_calls": 635,
+        "kernel": [
+          8201,
+          6276,
+          15901,
+          13590
+        ],
+        "preprocessing_s": 0.1618204180012981,
+        "total_s": 180.19347604499853,
+        "cap_s": 180
+      },
+      "cost_bounds": {
+        "P_port": [
+          112,
+          112
+        ],
+        "P_site": [
+          122,
+          null
+        ],
+        "Q_site": [
+          184,
+          null
+        ]
+      }
+    },
+    {
+      "city": "Utrecht",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+        "OD_sha256": "717d372e92d226cf1f6fb84c79b109056f5bd7e1a8bb03961ffaece971c823aa",
+        "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+        "score_sha256": "727597aa9f97028cec9da5e30cf8162150ccd8350c9b4b2f983e927793dd1a02"
+      },
+      "frozen_k1": {
+        "P": 7,
+        "Q": 8,
+        "OD_sha256": "717d372e92d226cf1f6fb84c79b109056f5bd7e1a8bb03961ffaece971c823aa",
+        "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+        "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+        "recourse": {
+          "v_P": 8,
+          "delta_greedy": 0,
+          "delta_synergy": 0,
+          "delta_subst": 1
+        },
+        "wall_s": {
+          "PACE-Opt": 6.117565420921892,
+          "Hub-Opt": 4.28862908994779
+        },
+        "iterations": {
+          "PACE-Opt": 1,
+          "Hub-Opt": 1
+        }
+      },
+      "queries": 25,
+      "input_s": 1.4288082900020527,
+      "stage": "finished",
+      "elapsed_s": 191.99601127999995,
+      "model_I_started_utc": "2026-12-06T07:55:29.048440+00:00",
+      "model_I_returned_utc": "2026-12-06T07:55:29.944418+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 13,
+        "lower_bound": 13,
+        "wall_s": 0.74484847200074,
+        "root_rounds": 6,
+        "root_basis_restarts": 5,
+        "integer_rounds": 2,
+        "paths": 210,
+        "rows": 210,
+        "active_columns": 2580,
+        "c_calls": 346,
+        "kernel": [
+          15350,
+          13887,
+          25342,
+          23233
+        ],
+        "preprocessing_s": 0.1469400850000966,
+        "total_s": 0.8938763389996893,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "32efd58fe9155666c723bdc6f50c8fbbcd78dc476a873ef9fc19d96a1d589625",
+          "selected_count": 13,
+          "cost": 13,
+          "queries": 25,
+          "port_leaks": 0,
+          "site_leaks": 13,
+          "worst_escape": {
+            "port": "49/400",
+            "site": "7/20",
+            "site_decimal": 0.35
+          },
+          "wall_s": 0.44852035000076285
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 13,
+        "lower_bound": 13,
+        "wall_s": 0.74484847200074,
+        "root_rounds": 6,
+        "root_basis_restarts": 5,
+        "integer_rounds": 2,
+        "paths": 210,
+        "rows": 210,
+        "active_columns": 2580,
+        "c_calls": 346,
+        "kernel": [
+          15350,
+          13887,
+          25342,
+          23233
+        ],
+        "preprocessing_s": 0.1469400850000966,
+        "total_s": 0.8938763389996893,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 15,
+        "lower_bound": 15,
+        "wall_s": 6.818794926999544,
+        "root_rounds": 1,
+        "root_basis_restarts": 0,
+        "integer_rounds": 1,
+        "paths": 210,
+        "rows": 210,
+        "active_columns": 2580,
+        "c_calls": 125,
+        "kernel": [
+          15350,
+          13887,
+          25342,
+          23233
+        ],
+        "preprocessing_s": 0.1886268439993728,
+        "total_s": 7.008986996999738,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "347c3b4a3ef0c732c7538381cc203024c7ea76ba7dfb416e3a0924835965afae",
+          "selected_count": 15,
+          "cost": 15,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.17145261399855372
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "347c3b4a3ef0c732c7538381cc203024c7ea76ba7dfb416e3a0924835965afae",
+        "selected_count": 15,
+        "cost": 15,
+        "queries": 25,
+        "site_leaks": 19,
+        "wall_s": 0.38789006099977996
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 16,
+        "lower_bound": 16,
+        "wall_s": 0.2787001450014941,
+        "root_rounds": 1,
+        "root_basis_restarts": 0,
+        "integer_rounds": 1,
+        "paths": 285,
+        "rows": 285,
+        "active_columns": 2688,
+        "c_calls": 125,
+        "kernel": [
+          11074,
+          9395,
+          22784,
+          20145
+        ],
+        "preprocessing_s": 0.12602637600139133,
+        "total_s": 0.4132057890019496,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "012f360854c6aaa85e9b6ca4889952b2ddc9e796b4ea5e676037a63d42781c3d",
+          "selected_count": 16,
+          "cost": 16,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.29898029200194287
+        }
+      },
+      "model_gap": 2,
+      "price": "16/15",
+      "k1_price": "8/7",
+      "price_change": "-8/105",
+      "recourse": {
+        "greedy": 15,
+        "greedy_replay": {
+          "plan_sha256": "e04a105ddf84c9d8a15450fe99e22db9ba6043d0c031d7f338681a82f9319094",
+          "selected_count": 15,
+          "cost": 15,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.1645094470004551
+        },
+        "subset": 15,
+        "components": [
+          1,
+          0,
+          0
+        ],
+        "status": "certified_by_global_bound"
+      },
+      "cost_bounds": {
+        "P_port": [
+          13,
+          13
+        ],
+        "P_site": [
+          15,
+          15
+        ],
+        "Q_site": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "city": "Utrecht",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+        "OD_sha256": "717d372e92d226cf1f6fb84c79b109056f5bd7e1a8bb03961ffaece971c823aa",
+        "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+        "score_sha256": "727597aa9f97028cec9da5e30cf8162150ccd8350c9b4b2f983e927793dd1a02"
+      },
+      "frozen_k1": {
+        "P": 7,
+        "Q": 8,
+        "OD_sha256": "717d372e92d226cf1f6fb84c79b109056f5bd7e1a8bb03961ffaece971c823aa",
+        "costs_sha256": "a303bebe2753d373121615850d550a223cd5f617536c9ef366ebd76f04b8f38e",
+        "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+        "recourse": {
+          "v_P": 8,
+          "delta_greedy": 0,
+          "delta_synergy": 0,
+          "delta_subst": 1
+        },
+        "wall_s": {
+          "PACE-Opt": 6.117565420921892,
+          "Hub-Opt": 4.28862908994779
+        },
+        "iterations": {
+          "PACE-Opt": 1,
+          "Hub-Opt": 1
+        }
+      },
+      "queries": 25,
+      "input_s": 1.4243193840011372,
+      "stage": "finished",
+      "elapsed_s": 207.56688335099898,
+      "model_I_started_utc": "2026-12-06T07:55:29.049052+00:00",
+      "model_I_returned_utc": "2026-12-06T07:55:32.507802+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 15,
+        "lower_bound": 15,
+        "wall_s": 3.342077626999526,
+        "root_rounds": 5,
+        "root_basis_restarts": 4,
+        "integer_rounds": 2,
+        "paths": 237,
+        "rows": 479,
+        "active_columns": 2501,
+        "c_calls": 350,
+        "kernel": [
+          15350,
+          13887,
+          25342,
+          23233
+        ],
+        "preprocessing_s": 0.1076415450006607,
+        "total_s": 3.4562728669989156,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "5c1ff811a558418081276048a2e4fa8d502ba6f4e6648d3f126c39dc2a910999",
+          "selected_count": 15,
+          "cost": 15,
+          "queries": 25,
+          "port_leaks": 0,
+          "port_rational_leaks": 0,
+          "site_leaks": 1,
+          "site_rational_leaks": 1,
+          "worst_escape": {
+            "port": "7/200",
+            "site": "1/10",
+            "site_decimal": 0.1
+          },
+          "wall_s": 1.2553205990006973
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 15,
+        "lower_bound": 15,
+        "wall_s": 3.342077626999526,
+        "root_rounds": 5,
+        "root_basis_restarts": 4,
+        "integer_rounds": 2,
+        "paths": 237,
+        "rows": 479,
+        "active_columns": 2501,
+        "c_calls": 350,
+        "kernel": [
+          15350,
+          13887,
+          25342,
+          23233
+        ],
+        "preprocessing_s": 0.1076415450006607,
+        "total_s": 3.4562728669989156,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 16,
+        "lower_bound": 16,
+        "wall_s": 15.555625697001233,
+        "root_rounds": 3,
+        "root_basis_restarts": 2,
+        "integer_rounds": 2,
+        "paths": 297,
+        "rows": 891,
+        "active_columns": 2581,
+        "c_calls": 239,
+        "kernel": [
+          15350,
+          13887,
+          25342,
+          23233
+        ],
+        "preprocessing_s": 0.1095875259998138,
+        "total_s": 15.681258167001943,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "9619165f0f36767a470b55eb8731509f400642e2b64aa09db98badab01878104",
+          "selected_count": 16,
+          "cost": 16,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 1.6334531790016626
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "9619165f0f36767a470b55eb8731509f400642e2b64aa09db98badab01878104",
+        "selected_count": 16,
+        "cost": 16,
+        "queries": 25,
+        "site_leaks": 25,
+        "site_rational_leaks": 25,
+        "worst_escape": {
+          "port": "1",
+          "site": "1",
+          "site_decimal": 1.0
+        },
+        "wall_s": 0.8056480340019334
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 17,
+        "lower_bound": 17,
+        "wall_s": 1.9031693199976871,
+        "root_rounds": 2,
+        "root_basis_restarts": 1,
+        "integer_rounds": 1,
+        "paths": 383,
+        "rows": 1149,
+        "active_columns": 3010,
+        "c_calls": 198,
+        "kernel": [
+          11074,
+          9395,
+          22784,
+          20145
+        ],
+        "preprocessing_s": 0.13179607999700238,
+        "total_s": 2.0716126049992454,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "e8b2522060dcec61b497b0f54eff2af71425a4d16f33980c241c2bace1225a5d",
+          "selected_count": 17,
+          "cost": 17,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 1.9922474730010435
+        }
+      },
+      "model_gap": 1,
+      "price": "17/16",
+      "k1_price": "8/7",
+      "price_change": "-9/112",
+      "recourse": {
+        "greedy": 16,
+        "greedy_replay": {
+          "plan_sha256": "bff1ecd90e87ba26e95ba506dff24c3fd41819245336a11e8cbe43a735663ea4",
+          "selected_count": 16,
+          "cost": 16,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 0.9800463819992729
+        },
+        "subset": 16,
+        "components": [
+          1,
+          0,
+          0
+        ],
+        "status": "certified_by_global_bound"
+      },
+      "cost_bounds": {
+        "P_port": [
+          15,
+          15
+        ],
+        "P_site": [
+          16,
+          16
+        ],
+        "Q_site": [
+          17,
+          17
+        ]
+      }
+    },
+    {
+      "city": "Utrecht",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "k2",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+        "OD_sha256": "7fb118e2e63d4920a42ec4aa1c8a346289ac10986c2109c2fde2d3786ebd1def",
+        "costs_sha256": "808877ad260706adf943de8873206b9c1a23225c9450610cbde77e4e99da774c",
+        "score_sha256": "727597aa9f97028cec9da5e30cf8162150ccd8350c9b4b2f983e927793dd1a02"
+      },
+      "frozen_k1": {
+        "P": 59,
+        "Q": 75,
+        "OD_sha256": "7fb118e2e63d4920a42ec4aa1c8a346289ac10986c2109c2fde2d3786ebd1def",
+        "costs_sha256": "808877ad260706adf943de8873206b9c1a23225c9450610cbde77e4e99da774c",
+        "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+        "recourse": {
+          "v_P": 71,
+          "delta_greedy": 4,
+          "delta_synergy": 0,
+          "delta_subst": 12
+        },
+        "wall_s": {
+          "PACE-Opt": 13.120267680846155,
+          "Hub-Opt": 11.158045422751456
+        },
+        "iterations": {
+          "PACE-Opt": 1,
+          "Hub-Opt": 1
+        }
+      },
+      "queries": 25,
+      "input_s": 2.835300359998655,
+      "stage": "finished",
+      "elapsed_s": 173.92396884499976,
+      "model_I_started_utc": "2026-12-06T07:58:32.119945+00:00",
+      "model_I_returned_utc": "2026-12-06T07:58:59.040743+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 130,
+        "lower_bound": 130,
+        "wall_s": 26.778514395999082,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 4,
+        "paths": 588,
+        "rows": 588,
+        "active_columns": 3799,
+        "c_calls": 878,
+        "kernel": [
+          15350,
+          13881,
+          25342,
+          23232
+        ],
+        "preprocessing_s": 0.133564113999455,
+        "total_s": 26.917387117002363,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "a8b0f5ebb851570540036542af84e055ba79111e5e03ef20915f634b0e898c75",
+          "selected_count": 78,
+          "cost": 130,
+          "queries": 25,
+          "port_leaks": 0,
+          "site_leaks": 7,
+          "worst_escape": {
+            "port": "49/400",
+            "site": "49/400",
+            "site_decimal": 0.1225
+          },
+          "wall_s": 0.6397453179997683
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 130,
+        "lower_bound": 130,
+        "wall_s": 26.778514395999082,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 4,
+        "paths": 588,
+        "rows": 588,
+        "active_columns": 3799,
+        "c_calls": 878,
+        "kernel": [
+          15350,
+          13881,
+          25342,
+          23232
+        ],
+        "preprocessing_s": 0.133564113999455,
+        "total_s": 26.917387117002363,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 135,
+        "lower_bound": 135,
+        "wall_s": 90.69768026400197,
+        "root_rounds": 15,
+        "root_basis_restarts": 14,
+        "integer_rounds": 10,
+        "paths": 806,
+        "rows": 806,
+        "active_columns": 4160,
+        "c_calls": 782,
+        "kernel": [
+          15350,
+          13881,
+          25342,
+          23232
+        ],
+        "preprocessing_s": 0.14669407499968656,
+        "total_s": 90.85433270900103,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "1d1fe8093788c68ec0b90391f1c060829fb32d9aa3a91dc4c15475165fe0a9d2",
+          "selected_count": 84,
+          "cost": 135,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.4207157119999465
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "1d1fe8093788c68ec0b90391f1c060829fb32d9aa3a91dc4c15475165fe0a9d2",
+        "selected_count": 84,
+        "cost": 135,
+        "queries": 25,
+        "site_leaks": 24,
+        "wall_s": 3.910198023000703
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 176,
+        "lower_bound": 176,
+        "wall_s": 43.43212272600067,
+        "root_rounds": 21,
+        "root_basis_restarts": 20,
+        "integer_rounds": 2,
+        "paths": 983,
+        "rows": 983,
+        "active_columns": 4182,
+        "c_calls": 752,
+        "kernel": [
+          11074,
+          9387,
+          22784,
+          20143
+        ],
+        "preprocessing_s": 0.2574072650022572,
+        "total_s": 43.74858195699926,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "b6982593c05563eb440d8a1258035f71776a4af9be2fdd3ee20d139a2db7ca09",
+          "selected_count": 94,
+          "cost": 176,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 1.0503088289988227
+        }
+      },
+      "model_gap": 5,
+      "price": "176/135",
+      "k1_price": "75/59",
+      "price_change": "259/7965",
+      "recourse": {
+        "greedy": 164,
+        "greedy_replay": {
+          "plan_sha256": "9a3e5258fe14f976bf974809389ac49dc0efd692ab0a4cae215d8e1794eacbbe",
+          "selected_count": 88,
+          "cost": 164,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.34829118299967377
+        },
+        "subset": 164,
+        "components": [
+          12,
+          0,
+          29
+        ],
+        "status": "optimal",
+        "restricted_solve": {
+          "status": "optimal",
+          "objective": 164,
+          "lower_bound": 164,
+          "wall_s": 0.17345735900016734,
+          "root_rounds": 3,
+          "root_basis_restarts": 2,
+          "integer_rounds": 1,
+          "paths": 107,
+          "rows": 107,
+          "active_columns": 90,
+          "c_calls": 190,
+          "kernel": [
+            214,
+            214,
+            6470,
+            6470
+          ],
+          "total_s": 0.17511567800102057
+        },
+        "subset_replay": {
+          "plan_sha256": "9a3e5258fe14f976bf974809389ac49dc0efd692ab0a4cae215d8e1794eacbbe",
+          "selected_count": 88,
+          "cost": 164,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.4606428019978921
+        }
+      },
+      "cost_bounds": {
+        "P_port": [
+          130,
+          130
+        ],
+        "P_site": [
+          135,
+          135
+        ],
+        "Q_site": [
+          176,
+          176
+        ]
+      }
+    },
+    {
+      "city": "Utrecht",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "p95",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+        "OD_sha256": "7fb118e2e63d4920a42ec4aa1c8a346289ac10986c2109c2fde2d3786ebd1def",
+        "costs_sha256": "808877ad260706adf943de8873206b9c1a23225c9450610cbde77e4e99da774c",
+        "score_sha256": "727597aa9f97028cec9da5e30cf8162150ccd8350c9b4b2f983e927793dd1a02"
+      },
+      "frozen_k1": {
+        "P": 59,
+        "Q": 75,
+        "OD_sha256": "7fb118e2e63d4920a42ec4aa1c8a346289ac10986c2109c2fde2d3786ebd1def",
+        "costs_sha256": "808877ad260706adf943de8873206b9c1a23225c9450610cbde77e4e99da774c",
+        "graphml_sha256": "e3be852d52fbc483c23788b234c33131c1ce2a8ae6a1afd32aa0ea792801a1ad",
+        "recourse": {
+          "v_P": 71,
+          "delta_greedy": 4,
+          "delta_synergy": 0,
+          "delta_subst": 12
+        },
+        "wall_s": {
+          "PACE-Opt": 13.120267680846155,
+          "Hub-Opt": 11.158045422751456
+        },
+        "iterations": {
+          "PACE-Opt": 1,
+          "Hub-Opt": 1
+        }
+      },
+      "queries": 25,
+      "input_s": 1.8931128889998945,
+      "stage": "finished",
+      "elapsed_s": 542.1850823159984,
+      "model_I_started_utc": "2026-12-06T07:58:32.212337+00:00",
+      "model_I_returned_utc": "2026-12-06T08:01:32.310859+00:00",
+      "P_port": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 179.93933418899906,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 0,
+        "paths": 505,
+        "rows": 1075,
+        "active_columns": 3656,
+        "c_calls": 769,
+        "kernel": [
+          15350,
+          13881,
+          25342,
+          23232
+        ],
+        "preprocessing_s": 0.1407683139987057,
+        "total_s": 180.0948041720003,
+        "cap_s": 180
+      },
+      "benchmark_model_I": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 179.93933418899906,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 0,
+        "paths": 505,
+        "rows": 1075,
+        "active_columns": 3656,
+        "c_calls": 769,
+        "kernel": [
+          15350,
+          13881,
+          25342,
+          23232
+        ],
+        "preprocessing_s": 0.1407683139987057,
+        "total_s": 180.0948041720003,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 148,
+        "wall_s": 179.88388587699956,
+        "root_rounds": 18,
+        "root_basis_restarts": 17,
+        "integer_rounds": 2,
+        "paths": 716,
+        "rows": 2148,
+        "active_columns": 4083,
+        "c_calls": 651,
+        "kernel": [
+          15350,
+          13881,
+          25342,
+          23232
+        ],
+        "preprocessing_s": 0.16653751299963915,
+        "total_s": 180.07488191200173,
+        "cap_s": 180
+      },
+      "Q_site": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 179.85399968300044,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 0,
+        "paths": 948,
+        "rows": 2844,
+        "active_columns": 4119,
+        "c_calls": 767,
+        "kernel": [
+          11074,
+          9387,
+          22784,
+          20143
+        ],
+        "preprocessing_s": 0.17390659499869798,
+        "total_s": 180.10066339699915,
+        "cap_s": 180
+      },
+      "cost_bounds": {
+        "P_port": [
+          59,
+          null
+        ],
+        "P_site": [
+          148,
+          null
+        ],
+        "Q_site": [
+          148,
+          null
+        ]
+      }
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "k2",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+        "OD_sha256": "44d45e02207b4adf84d7aadd2d00875ee2afb2ac03b4b325c38ebea303204f75",
+        "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+        "score_sha256": "5a19d00a85d52c45904c0ef011c3d536036c590fda0e5f40a6a1a708d2370571"
+      },
+      "frozen_k1": {
+        "P": 6,
+        "Q": 6,
+        "OD_sha256": "44d45e02207b4adf84d7aadd2d00875ee2afb2ac03b4b325c38ebea303204f75",
+        "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+        "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+        "recourse": {
+          "v_P": 6,
+          "delta_greedy": 0,
+          "delta_synergy": 0,
+          "delta_subst": 0
+        },
+        "wall_s": {
+          "PACE-Opt": 9.49363359902054,
+          "Hub-Opt": 6.965304646641016
+        },
+        "iterations": {
+          "PACE-Opt": 1,
+          "Hub-Opt": 6
+        }
+      },
+      "queries": 25,
+      "input_s": 2.2381752310029697,
+      "stage": "finished",
+      "elapsed_s": 194.67124153400073,
+      "model_I_started_utc": "2026-12-06T07:55:29.048680+00:00",
+      "model_I_returned_utc": "2026-12-06T07:55:29.690470+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 0.4670546510023996,
+        "root_rounds": 2,
+        "root_basis_restarts": 1,
+        "integer_rounds": 1,
+        "paths": 141,
+        "rows": 141,
+        "active_columns": 3115,
+        "c_calls": 194,
+        "kernel": [
+          26043,
+          23535,
+          39350,
+          35967
+        ],
+        "preprocessing_s": 0.16989035599908675,
+        "total_s": 0.6386578749988985,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "e211f9d2579b79d097b8111a1255e2671e28b247d542389bf392d8a437a53ef2",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "port_leaks": 0,
+          "site_leaks": 1,
+          "worst_escape": {
+            "port": "49/400",
+            "site": "1/5",
+            "site_decimal": 0.2
+          },
+          "wall_s": 0.40392565399815794
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 0.4670546510023996,
+        "root_rounds": 2,
+        "root_basis_restarts": 1,
+        "integer_rounds": 1,
+        "paths": 141,
+        "rows": 141,
+        "active_columns": 3115,
+        "c_calls": 194,
+        "kernel": [
+          26043,
+          23535,
+          39350,
+          35967
+        ],
+        "preprocessing_s": 0.16989035599908675,
+        "total_s": 0.6386578749988985,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 12,
+        "lower_bound": 12,
+        "wall_s": 8.22155045099862,
+        "root_rounds": 2,
+        "root_basis_restarts": 1,
+        "integer_rounds": 1,
+        "paths": 216,
+        "rows": 216,
+        "active_columns": 3823,
+        "c_calls": 200,
+        "kernel": [
+          26043,
+          23535,
+          39350,
+          35967
+        ],
+        "preprocessing_s": 0.19529605399657157,
+        "total_s": 8.422060608998436,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "20872b50b09d2c33eb6d779da8dccf74f3fc8d5b5621c9164ba145754f4c4e73",
+          "selected_count": 12,
+          "cost": 12,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.5141342190036085
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "20872b50b09d2c33eb6d779da8dccf74f3fc8d5b5621c9164ba145754f4c4e73",
+        "selected_count": 12,
+        "cost": 12,
+        "queries": 25,
+        "site_leaks": 5,
+        "wall_s": 0.7195372390015109
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 12,
+        "lower_bound": 12,
+        "wall_s": 0.5409195000029285,
+        "root_rounds": 2,
+        "root_basis_restarts": 1,
+        "integer_rounds": 1,
+        "paths": 258,
+        "rows": 258,
+        "active_columns": 3539,
+        "c_calls": 178,
+        "kernel": [
+          17533,
+          14639,
+          35538,
+          31221
+        ],
+        "preprocessing_s": 0.2765512000005401,
+        "total_s": 0.8267997879993345,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "cd0ec2e3d2d8b9603fde74c6fb1bada6c131f2106f3b40dac5e518de79e828ca",
+          "selected_count": 12,
+          "cost": 12,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.9553235870007484
+        }
+      },
+      "model_gap": 1,
+      "price": "1",
+      "k1_price": "1",
+      "price_change": "0",
+      "recourse": {
+        "status": "certified_by_equal_optima",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "greedy": 12,
+        "subset": 12
+      },
+      "cost_bounds": {
+        "P_port": [
+          11,
+          11
+        ],
+        "P_site": [
+          12,
+          12
+        ],
+        "Q_site": [
+          12,
+          12
+        ]
+      }
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 20,
+      "regime": "Esc",
+      "target": "p95",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+        "OD_sha256": "44d45e02207b4adf84d7aadd2d00875ee2afb2ac03b4b325c38ebea303204f75",
+        "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+        "score_sha256": "5a19d00a85d52c45904c0ef011c3d536036c590fda0e5f40a6a1a708d2370571"
+      },
+      "frozen_k1": {
+        "P": 6,
+        "Q": 6,
+        "OD_sha256": "44d45e02207b4adf84d7aadd2d00875ee2afb2ac03b4b325c38ebea303204f75",
+        "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+        "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+        "recourse": {
+          "v_P": 6,
+          "delta_greedy": 0,
+          "delta_synergy": 0,
+          "delta_subst": 0
+        },
+        "wall_s": {
+          "PACE-Opt": 9.49363359902054,
+          "Hub-Opt": 6.965304646641016
+        },
+        "iterations": {
+          "PACE-Opt": 1,
+          "Hub-Opt": 6
+        }
+      },
+      "queries": 25,
+      "input_s": 2.314070284999616,
+      "stage": "finished",
+      "elapsed_s": 220.17800165099834,
+      "model_I_started_utc": "2026-12-06T07:55:29.048515+00:00",
+      "model_I_returned_utc": "2026-12-06T07:55:30.782922+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 12,
+        "lower_bound": 12,
+        "wall_s": 1.499199972000497,
+        "root_rounds": 6,
+        "root_basis_restarts": 5,
+        "integer_rounds": 1,
+        "paths": 182,
+        "rows": 384,
+        "active_columns": 3676,
+        "c_calls": 316,
+        "kernel": [
+          26043,
+          23535,
+          39350,
+          35967
+        ],
+        "preprocessing_s": 0.2246968340004969,
+        "total_s": 1.7302038140005607,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "79c5c2821b6c933e12408174b833a2186048767250768cff4a22d9b7da4c31ca",
+          "selected_count": 12,
+          "cost": 12,
+          "queries": 25,
+          "port_leaks": 0,
+          "port_rational_leaks": 0,
+          "site_leaks": 1,
+          "site_rational_leaks": 1,
+          "worst_escape": {
+            "port": "1/50",
+            "site": "1/5",
+            "site_decimal": 0.2
+          },
+          "wall_s": 1.6152368170005502
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 12,
+        "lower_bound": 12,
+        "wall_s": 1.499199972000497,
+        "root_rounds": 6,
+        "root_basis_restarts": 5,
+        "integer_rounds": 1,
+        "paths": 182,
+        "rows": 384,
+        "active_columns": 3676,
+        "c_calls": 316,
+        "kernel": [
+          26043,
+          23535,
+          39350,
+          35967
+        ],
+        "preprocessing_s": 0.2246968340004969,
+        "total_s": 1.7302038140005607,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 13,
+        "lower_bound": 13,
+        "wall_s": 26.45037216900164,
+        "root_rounds": 2,
+        "root_basis_restarts": 1,
+        "integer_rounds": 1,
+        "paths": 248,
+        "rows": 744,
+        "active_columns": 3976,
+        "c_calls": 194,
+        "kernel": [
+          26043,
+          23535,
+          39350,
+          35967
+        ],
+        "preprocessing_s": 0.32279297900095116,
+        "total_s": 26.7864778309995,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "65ada69350ae76a161f5c6ecee1deda729026906158ba89d0d4867c5b62fe773",
+          "selected_count": 13,
+          "cost": 13,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "7/200",
+            "site": "7/200",
+            "site_decimal": 0.035
+          },
+          "wall_s": 1.8341445539990673
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "65ada69350ae76a161f5c6ecee1deda729026906158ba89d0d4867c5b62fe773",
+        "selected_count": 13,
+        "cost": 13,
+        "queries": 25,
+        "site_leaks": 20,
+        "site_rational_leaks": 20,
+        "worst_escape": {
+          "port": "1",
+          "site": "1",
+          "site_decimal": 1.0
+        },
+        "wall_s": 1.638292449999426
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 14,
+        "lower_bound": 14,
+        "wall_s": 1.7240842009996413,
+        "root_rounds": 3,
+        "root_basis_restarts": 2,
+        "integer_rounds": 1,
+        "paths": 317,
+        "rows": 951,
+        "active_columns": 4068,
+        "c_calls": 215,
+        "kernel": [
+          17533,
+          14639,
+          35538,
+          31221
+        ],
+        "preprocessing_s": 0.2922273320000386,
+        "total_s": 2.0411834529986663,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "1ebf517f006e7af91826342d793d44dc04ce0c952d72439cd37d1e72f50858da",
+          "selected_count": 14,
+          "cost": 14,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 1.69684536099885
+        }
+      },
+      "model_gap": 1,
+      "price": "14/13",
+      "k1_price": "1",
+      "price_change": "1/13",
+      "recourse": {
+        "greedy": 13,
+        "greedy_replay": {
+          "plan_sha256": "66ba724d82033594265cf7245d890c07e501d83a7e36552a83d4df17e0604a15",
+          "selected_count": 13,
+          "cost": 13,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 1.2515494920007768
+        },
+        "subset": 13,
+        "components": [
+          1,
+          0,
+          0
+        ],
+        "status": "certified_by_global_bound"
+      },
+      "cost_bounds": {
+        "P_port": [
+          12,
+          12
+        ],
+        "P_site": [
+          13,
+          13
+        ],
+        "Q_site": [
+          14,
+          14
+        ]
+      }
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "k2",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+        "OD_sha256": "cc1c432fff6781980085f963aa9c2945edcee7433efc2cdb44215c3aa59c1db0",
+        "costs_sha256": "d73c30d4bc239d551634d68f5f6cd225e11a0491534d097cbcf2fd5f6aad6994",
+        "score_sha256": "5a19d00a85d52c45904c0ef011c3d536036c590fda0e5f40a6a1a708d2370571"
+      },
+      "frozen_k1": {
+        "P": 77,
+        "Q": 105,
+        "OD_sha256": "cc1c432fff6781980085f963aa9c2945edcee7433efc2cdb44215c3aa59c1db0",
+        "costs_sha256": "d73c30d4bc239d551634d68f5f6cd225e11a0491534d097cbcf2fd5f6aad6994",
+        "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+        "recourse": {
+          "v_P": 98,
+          "delta_greedy": 7,
+          "delta_synergy": 0,
+          "delta_subst": 21
+        },
+        "wall_s": {
+          "PACE-Opt": 17.97562195826322,
+          "Hub-Opt": 16.822262573987246
+        },
+        "iterations": {
+          "PACE-Opt": 2,
+          "Hub-Opt": 3
+        }
+      },
+      "queries": 25,
+      "input_s": 2.9158332379993226,
+      "stage": "finished",
+      "elapsed_s": 264.05286338299993,
+      "model_I_started_utc": "2026-12-06T07:58:35.968680+00:00",
+      "model_I_returned_utc": "2026-12-06T07:59:00.611242+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 161,
+        "lower_bound": 161,
+        "wall_s": 24.388054359002126,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 4,
+        "paths": 566,
+        "rows": 566,
+        "active_columns": 5849,
+        "c_calls": 879,
+        "kernel": [
+          26043,
+          23533,
+          39350,
+          35969
+        ],
+        "preprocessing_s": 0.23648288399999728,
+        "total_s": 24.633692041003087,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "a90f4270ea8286e35e2c8a128bb1f5837963638edcd61d5ac30c9fadf8cbf6cf",
+          "selected_count": 88,
+          "cost": 161,
+          "queries": 25,
+          "port_leaks": 0,
+          "site_leaks": 6,
+          "worst_escape": {
+            "port": "49/400",
+            "site": "7/20",
+            "site_decimal": 0.35
+          },
+          "wall_s": 1.9223592029993597
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 161,
+        "lower_bound": 161,
+        "wall_s": 24.388054359002126,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 4,
+        "paths": 566,
+        "rows": 566,
+        "active_columns": 5849,
+        "c_calls": 879,
+        "kernel": [
+          26043,
+          23533,
+          39350,
+          35969
+        ],
+        "preprocessing_s": 0.23648288399999728,
+        "total_s": 24.633692041003087,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 174,
+        "wall_s": 179.8034409389984,
+        "root_rounds": 18,
+        "root_basis_restarts": 17,
+        "integer_rounds": 11,
+        "paths": 802,
+        "rows": 802,
+        "active_columns": 6359,
+        "c_calls": 870,
+        "kernel": [
+          26043,
+          23533,
+          39350,
+          35969
+        ],
+        "preprocessing_s": 0.2119492630008608,
+        "total_s": 180.02322587800154,
+        "cap_s": 180
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 234,
+        "lower_bound": 234,
+        "wall_s": 51.24329139400288,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 2,
+        "paths": 1170,
+        "rows": 1170,
+        "active_columns": 6697,
+        "c_calls": 817,
+        "kernel": [
+          17533,
+          14641,
+          35538,
+          31231
+        ],
+        "preprocessing_s": 0.3083420490002027,
+        "total_s": 51.58604133400149,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "c4f0fc62677d2a3ae3b1491c0fd7f5f0c3db6f9721f0b008b930c1ba05ddcace",
+          "selected_count": 110,
+          "cost": 234,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 2.9164071710001735
+        }
+      },
+      "cost_bounds": {
+        "P_port": [
+          161,
+          161
+        ],
+        "P_site": [
+          174,
+          234
+        ],
+        "Q_site": [
+          234,
+          234
+        ]
+      }
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 20,
+      "regime": "Prox",
+      "target": "p95",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+        "OD_sha256": "cc1c432fff6781980085f963aa9c2945edcee7433efc2cdb44215c3aa59c1db0",
+        "costs_sha256": "d73c30d4bc239d551634d68f5f6cd225e11a0491534d097cbcf2fd5f6aad6994",
+        "score_sha256": "5a19d00a85d52c45904c0ef011c3d536036c590fda0e5f40a6a1a708d2370571"
+      },
+      "frozen_k1": {
+        "P": 77,
+        "Q": 105,
+        "OD_sha256": "cc1c432fff6781980085f963aa9c2945edcee7433efc2cdb44215c3aa59c1db0",
+        "costs_sha256": "d73c30d4bc239d551634d68f5f6cd225e11a0491534d097cbcf2fd5f6aad6994",
+        "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+        "recourse": {
+          "v_P": 98,
+          "delta_greedy": 7,
+          "delta_synergy": 0,
+          "delta_subst": 21
+        },
+        "wall_s": {
+          "PACE-Opt": 17.97562195826322,
+          "Hub-Opt": 16.822262573987246
+        },
+        "iterations": {
+          "PACE-Opt": 2,
+          "Hub-Opt": 3
+        }
+      },
+      "queries": 25,
+      "input_s": 3.9531399440020323,
+      "stage": "finished",
+      "elapsed_s": 544.4666510860006,
+      "model_I_started_utc": "2026-12-06T07:58:40.009812+00:00",
+      "model_I_returned_utc": "2026-12-06T08:01:40.118120+00:00",
+      "P_port": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 179.77617912500136,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 0,
+        "paths": 631,
+        "rows": 1322,
+        "active_columns": 5839,
+        "c_calls": 767,
+        "kernel": [
+          26043,
+          23533,
+          39350,
+          35969
+        ],
+        "preprocessing_s": 0.3028546789973916,
+        "total_s": 180.1024022749989,
+        "cap_s": 180
+      },
+      "benchmark_model_I": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 179.77617912500136,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 0,
+        "paths": 631,
+        "rows": 1322,
+        "active_columns": 5839,
+        "c_calls": 767,
+        "kernel": [
+          26043,
+          23533,
+          39350,
+          35969
+        ],
+        "preprocessing_s": 0.3028546789973916,
+        "total_s": 180.1024022749989,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 179.85959195800024,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 0,
+        "paths": 929,
+        "rows": 2787,
+        "active_columns": 6507,
+        "c_calls": 735,
+        "kernel": [
+          26043,
+          23533,
+          39350,
+          35969
+        ],
+        "preprocessing_s": 0.3158910009988176,
+        "total_s": 180.21861360599723,
+        "cap_s": 180
+      },
+      "Q_site": {
+        "status": "time_limit",
+        "objective": null,
+        "lower_bound": 0,
+        "wall_s": 179.7122773480005,
+        "root_rounds": 25,
+        "root_basis_restarts": 24,
+        "integer_rounds": 0,
+        "paths": 1205,
+        "rows": 3615,
+        "active_columns": 6840,
+        "c_calls": 765,
+        "kernel": [
+          17533,
+          14641,
+          35538,
+          31231
+        ],
+        "preprocessing_s": 0.34865174000151455,
+        "total_s": 180.15828807100115,
+        "cap_s": 180
+      },
+      "cost_bounds": {
+        "P_port": [
+          77,
+          null
+        ],
+        "P_site": [
+          77,
+          null
+        ],
+        "Q_site": [
+          105,
+          null
+        ]
+      }
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 50,
+      "regime": "Esc",
+      "target": "k2",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+        "OD_sha256": "0f716613566dec6be61642c17d2725feec2e53512cb9af97c485539fa5b3ef83",
+        "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+        "score_sha256": "54c241102591bde246b00274ace16f469ea302b19327d7152f29dfdfd4896bec"
+      },
+      "frozen_k1": null,
+      "queries": 25,
+      "input_s": 2.384691240000393,
+      "stage": "finished",
+      "elapsed_s": 17.550445873999706,
+      "model_I_started_utc": "2026-12-06T07:58:31.663197+00:00",
+      "model_I_returned_utc": "2026-12-06T07:58:33.886923+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 10,
+        "lower_bound": 10,
+        "wall_s": 1.92748763200143,
+        "root_rounds": 7,
+        "root_basis_restarts": 6,
+        "integer_rounds": 2,
+        "paths": 300,
+        "rows": 300,
+        "active_columns": 3556,
+        "c_calls": 410,
+        "kernel": [
+          19322,
+          17486,
+          22023,
+          20157
+        ],
+        "preprocessing_s": 0.2788962619997619,
+        "total_s": 2.218429461001506,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "97ba79d2de0a0393a005ae326cafecfb592fa92478f034e915ac64d539432617",
+          "selected_count": 10,
+          "cost": 10,
+          "queries": 25,
+          "port_leaks": 0,
+          "site_leaks": 14,
+          "worst_escape": {
+            "port": "49/400",
+            "site": "49/400",
+            "site_decimal": 0.1225
+          },
+          "wall_s": 0.52136031000191
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 10,
+        "lower_bound": 10,
+        "wall_s": 1.92748763200143,
+        "root_rounds": 7,
+        "root_basis_restarts": 6,
+        "integer_rounds": 2,
+        "paths": 300,
+        "rows": 300,
+        "active_columns": 3556,
+        "c_calls": 410,
+        "kernel": [
+          19322,
+          17486,
+          22023,
+          20157
+        ],
+        "preprocessing_s": 0.2788962619997619,
+        "total_s": 2.218429461001506,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 9.428591592000885,
+        "root_rounds": 6,
+        "root_basis_restarts": 5,
+        "integer_rounds": 1,
+        "paths": 421,
+        "rows": 421,
+        "active_columns": 3653,
+        "c_calls": 304,
+        "kernel": [
+          19322,
+          17486,
+          22023,
+          20157
+        ],
+        "preprocessing_s": 0.2146442039993417,
+        "total_s": 9.65244184599942,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "cbf1aa97a2eb54cc16e2b8b0f7fac79b6f29ce1a947e241ffe6dd988fbc943b6",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.18991057899984298
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "cbf1aa97a2eb54cc16e2b8b0f7fac79b6f29ce1a947e241ffe6dd988fbc943b6",
+        "selected_count": 11,
+        "cost": 11,
+        "queries": 25,
+        "site_leaks": 25,
+        "wall_s": 0.39574920399900293
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 1.5928209580015391,
+        "root_rounds": 8,
+        "root_basis_restarts": 7,
+        "integer_rounds": 1,
+        "paths": 529,
+        "rows": 529,
+        "active_columns": 3637,
+        "c_calls": 356,
+        "kernel": [
+          8201,
+          6283,
+          18423,
+          15984
+        ],
+        "preprocessing_s": 0.12460068300060811,
+        "total_s": 1.7647991459998593,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "ced31cb80c3729c97426dc74a002109939db1334eb50154299b64fed76b4b78a",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.3997523510006431
+        }
+      },
+      "model_gap": 1,
+      "price": "1",
+      "recourse": {
+        "status": "certified_by_equal_optima",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "greedy": 11,
+        "subset": 11
+      },
+      "cost_bounds": {
+        "P_port": [
+          10,
+          10
+        ],
+        "P_site": [
+          11,
+          11
+        ],
+        "Q_site": [
+          11,
+          11
+        ]
+      }
+    },
+    {
+      "city": "Amsterdam",
+      "radius": 50,
+      "regime": "Esc",
+      "target": "p95",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "41f0872376331cd294e3c37e1a925dbd663fd2a3438bea447c5cbc976ea08ebf",
+        "OD_sha256": "0f716613566dec6be61642c17d2725feec2e53512cb9af97c485539fa5b3ef83",
+        "costs_sha256": "a062ab96ff5ed468263fc723978433a6965c2a0f5b78e097cfc39e3a997e1b1a",
+        "score_sha256": "54c241102591bde246b00274ace16f469ea302b19327d7152f29dfdfd4896bec"
+      },
+      "frozen_k1": null,
+      "queries": 25,
+      "input_s": 2.63080500399883,
+      "stage": "finished",
+      "elapsed_s": 33.086627147997206,
+      "model_I_started_utc": "2026-12-06T07:58:31.913375+00:00",
+      "model_I_returned_utc": "2026-12-06T07:58:34.815600+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 10,
+        "lower_bound": 10,
+        "wall_s": 2.684805081000377,
+        "root_rounds": 6,
+        "root_basis_restarts": 5,
+        "integer_rounds": 1,
+        "paths": 240,
+        "rows": 482,
+        "active_columns": 3445,
+        "c_calls": 328,
+        "kernel": [
+          19322,
+          17486,
+          22023,
+          20157
+        ],
+        "preprocessing_s": 0.19542599000124028,
+        "total_s": 2.897321914002532,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "f7e2eace1d8fd28b71a987b43e95990ea0339bebd8cf6e4537e9bcc902585d51",
+          "selected_count": 10,
+          "cost": 10,
+          "queries": 25,
+          "port_leaks": 0,
+          "port_rational_leaks": 0,
+          "site_leaks": 14,
+          "site_rational_leaks": 14,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/10",
+            "site_decimal": 0.1
+          },
+          "wall_s": 1.4102670590000344
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 10,
+        "lower_bound": 10,
+        "wall_s": 2.684805081000377,
+        "root_rounds": 6,
+        "root_basis_restarts": 5,
+        "integer_rounds": 1,
+        "paths": 240,
+        "rows": 482,
+        "active_columns": 3445,
+        "c_calls": 328,
+        "kernel": [
+          19322,
+          17486,
+          22023,
+          20157
+        ],
+        "preprocessing_s": 0.19542599000124028,
+        "total_s": 2.897321914002532,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 10.234178799000802,
+        "root_rounds": 4,
+        "root_basis_restarts": 3,
+        "integer_rounds": 1,
+        "paths": 365,
+        "rows": 1095,
+        "active_columns": 3692,
+        "c_calls": 276,
+        "kernel": [
+          19322,
+          17486,
+          22023,
+          20157
+        ],
+        "preprocessing_s": 0.25298794799891766,
+        "total_s": 10.508743519996642,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "0db36f130843055245329ff55448268cf91fab957a0a58244c49dbc50f8db1a4",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 0.9196419499967305
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "0db36f130843055245329ff55448268cf91fab957a0a58244c49dbc50f8db1a4",
+        "selected_count": 11,
+        "cost": 11,
+        "queries": 25,
+        "site_leaks": 10,
+        "site_rational_leaks": 10,
+        "worst_escape": {
+          "port": "7/20",
+          "site": "7/20",
+          "site_decimal": 0.35
+        },
+        "wall_s": 1.3819608600024367
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 12,
+        "lower_bound": 12,
+        "wall_s": 8.299456685999758,
+        "root_rounds": 7,
+        "root_basis_restarts": 6,
+        "integer_rounds": 2,
+        "paths": 475,
+        "rows": 1425,
+        "active_columns": 3634,
+        "c_calls": 366,
+        "kernel": [
+          8201,
+          6283,
+          18423,
+          15984
+        ],
+        "preprocessing_s": 0.2041861500001687,
+        "total_s": 8.579933045999496,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "5c1b246f1bb4e3f6d89b3f036359c4645dfba8b0d37c8296e1c37279647656b2",
+          "selected_count": 12,
+          "cost": 12,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 2.068546491998859
+        }
+      },
+      "model_gap": 1,
+      "price": "12/11",
+      "recourse": {
+        "greedy": 12,
+        "greedy_replay": {
+          "plan_sha256": "5c1b246f1bb4e3f6d89b3f036359c4645dfba8b0d37c8296e1c37279647656b2",
+          "selected_count": 12,
+          "cost": 12,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 1.0027793370027211
+        },
+        "subset": 12,
+        "components": [
+          0,
+          0,
+          1
+        ],
+        "status": "optimal",
+        "restricted_solve": {
+          "status": "optimal",
+          "objective": 12,
+          "lower_bound": 12,
+          "wall_s": 0.14150901500033797,
+          "root_rounds": 2,
+          "root_basis_restarts": 1,
+          "integer_rounds": 1,
+          "paths": 7,
+          "rows": 17,
+          "active_columns": 12,
+          "c_calls": 173,
+          "kernel": [
+            80,
+            80,
+            1448,
+            1448
+          ],
+          "total_s": 0.14215038700058358
+        },
+        "subset_replay": {
+          "plan_sha256": "5c1b246f1bb4e3f6d89b3f036359c4645dfba8b0d37c8296e1c37279647656b2",
+          "selected_count": 12,
+          "cost": 12,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 1.2799581920007768
+        }
+      },
+      "cost_bounds": {
+        "P_port": [
+          10,
+          10
+        ],
+        "P_site": [
+          11,
+          11
+        ],
+        "Q_site": [
+          12,
+          12
+        ]
+      }
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 50,
+      "regime": "Esc",
+      "target": "k2",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+        "OD_sha256": "44d45e02207b4adf84d7aadd2d00875ee2afb2ac03b4b325c38ebea303204f75",
+        "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+        "score_sha256": "5a19d00a85d52c45904c0ef011c3d536036c590fda0e5f40a6a1a708d2370571"
+      },
+      "frozen_k1": null,
+      "queries": 25,
+      "input_s": 3.692363889000262,
+      "stage": "finished",
+      "elapsed_s": 12.865888227999676,
+      "model_I_started_utc": "2026-12-06T07:58:42.122640+00:00",
+      "model_I_returned_utc": "2026-12-06T07:58:44.190526+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 10,
+        "lower_bound": 10,
+        "wall_s": 1.7139100230015174,
+        "root_rounds": 4,
+        "root_basis_restarts": 3,
+        "integer_rounds": 1,
+        "paths": 230,
+        "rows": 230,
+        "active_columns": 4960,
+        "c_calls": 292,
+        "kernel": [
+          36533,
+          34046,
+          53411,
+          50070
+        ],
+        "preprocessing_s": 0.34303631900183973,
+        "total_s": 2.0618599230001564,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "4f1ddc708607ec1beff09563f0ccc6ea95e63eef608365a1125acfeb4a76a422",
+          "selected_count": 10,
+          "cost": 10,
+          "queries": 25,
+          "port_leaks": 0,
+          "site_leaks": 0,
+          "worst_escape": {
+            "port": "7/200",
+            "site": "7/200",
+            "site_decimal": 0.035
+          },
+          "wall_s": 0.9625940430014452
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 10,
+        "lower_bound": 10,
+        "wall_s": 1.7139100230015174,
+        "root_rounds": 4,
+        "root_basis_restarts": 3,
+        "integer_rounds": 1,
+        "paths": 230,
+        "rows": 230,
+        "active_columns": 4960,
+        "c_calls": 292,
+        "kernel": [
+          36533,
+          34046,
+          53411,
+          50070
+        ],
+        "preprocessing_s": 0.34303631900183973,
+        "total_s": 2.0618599230001564,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "certified_by_replay",
+        "certificate_source": "P_port",
+        "objective": 10,
+        "replay": {
+          "plan_sha256": "4f1ddc708607ec1beff09563f0ccc6ea95e63eef608365a1125acfeb4a76a422",
+          "selected_count": 10,
+          "cost": 10,
+          "queries": 25,
+          "port_leaks": 0,
+          "site_leaks": 0,
+          "worst_escape": {
+            "port": "7/200",
+            "site": "7/200",
+            "site_decimal": 0.035
+          },
+          "wall_s": 0.9625940430014452
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "4f1ddc708607ec1beff09563f0ccc6ea95e63eef608365a1125acfeb4a76a422",
+        "selected_count": 10,
+        "cost": 10,
+        "queries": 25,
+        "site_leaks": 25,
+        "wall_s": 1.4007601690027514
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 1.4900177590025123,
+        "root_rounds": 3,
+        "root_basis_restarts": 2,
+        "integer_rounds": 2,
+        "paths": 478,
+        "rows": 478,
+        "active_columns": 5483,
+        "c_calls": 308,
+        "kernel": [
+          17533,
+          14609,
+          45084,
+          40232
+        ],
+        "preprocessing_s": 0.3827860540004622,
+        "total_s": 1.9004161449993262,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "7f5b4cf5145d44eaaaa3b5b6ddebef657ed08fd8d73a080f642ae641d9f63f72",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.9456184459995711
+        }
+      },
+      "model_gap": 0,
+      "price": "11/10",
+      "recourse": {
+        "greedy": 11,
+        "greedy_replay": {
+          "plan_sha256": "7f5b4cf5145d44eaaaa3b5b6ddebef657ed08fd8d73a080f642ae641d9f63f72",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.4748102729972743
+        },
+        "subset": 11,
+        "components": [
+          0,
+          0,
+          1
+        ],
+        "status": "optimal",
+        "restricted_solve": {
+          "status": "optimal",
+          "objective": 11,
+          "lower_bound": 11,
+          "wall_s": 0.10523039499821607,
+          "root_rounds": 1,
+          "root_basis_restarts": 0,
+          "integer_rounds": 1,
+          "paths": 7,
+          "rows": 7,
+          "active_columns": 11,
+          "c_calls": 100,
+          "kernel": [
+            74,
+            74,
+            1485,
+            1485
+          ],
+          "total_s": 0.10568450799837592
+        },
+        "subset_replay": {
+          "plan_sha256": "7f5b4cf5145d44eaaaa3b5b6ddebef657ed08fd8d73a080f642ae641d9f63f72",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "site_leaks": 0,
+          "wall_s": 0.695115769001859
+        }
+      },
+      "cost_bounds": {
+        "P_port": [
+          10,
+          10
+        ],
+        "P_site": [
+          10,
+          10
+        ],
+        "Q_site": [
+          11,
+          11
+        ]
+      }
+    },
+    {
+      "city": "Rotterdam",
+      "radius": 50,
+      "regime": "Esc",
+      "target": "p95",
+      "method": "fast",
+      "input": {
+        "graphml_sha256": "6bd5b93de1e00ee3ec89c5964dddf53846691fa755027aca3e2c473a2c3e6fb9",
+        "OD_sha256": "44d45e02207b4adf84d7aadd2d00875ee2afb2ac03b4b325c38ebea303204f75",
+        "costs_sha256": "b9833d5aab3ec4d0a13a3f70c7473f5a29b94439ad891563f4490deb3b641cc2",
+        "score_sha256": "5a19d00a85d52c45904c0ef011c3d536036c590fda0e5f40a6a1a708d2370571"
+      },
+      "frozen_k1": null,
+      "queries": 25,
+      "input_s": 3.494728606001445,
+      "stage": "finished",
+      "elapsed_s": 68.49542359599945,
+      "model_I_started_utc": "2026-12-06T07:58:44.613870+00:00",
+      "model_I_returned_utc": "2026-12-06T07:58:47.719519+00:00",
+      "P_port": {
+        "status": "optimal",
+        "objective": 10,
+        "lower_bound": 10,
+        "wall_s": 2.754026785998576,
+        "root_rounds": 5,
+        "root_basis_restarts": 4,
+        "integer_rounds": 1,
+        "paths": 220,
+        "rows": 444,
+        "active_columns": 5259,
+        "c_calls": 319,
+        "kernel": [
+          36533,
+          34046,
+          53411,
+          50070
+        ],
+        "preprocessing_s": 0.32973422999930335,
+        "total_s": 3.097916927999904,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "0fe72dcf87ab3a1761a844e6d6d4afe674b9e2cb41ccab64870628a0580e8070",
+          "selected_count": 10,
+          "cost": 10,
+          "queries": 25,
+          "port_leaks": 0,
+          "port_rational_leaks": 0,
+          "site_leaks": 1,
+          "site_rational_leaks": 1,
+          "worst_escape": {
+            "port": "1/50",
+            "site": "1/5",
+            "site_decimal": 0.2
+          },
+          "wall_s": 2.1836635190011293
+        }
+      },
+      "benchmark_model_I": {
+        "status": "optimal",
+        "objective": 10,
+        "lower_bound": 10,
+        "wall_s": 2.754026785998576,
+        "root_rounds": 5,
+        "root_basis_restarts": 4,
+        "integer_rounds": 1,
+        "paths": 220,
+        "rows": 444,
+        "active_columns": 5259,
+        "c_calls": 319,
+        "kernel": [
+          36533,
+          34046,
+          53411,
+          50070
+        ],
+        "preprocessing_s": 0.32973422999930335,
+        "total_s": 3.097916927999904,
+        "cap_s": 180
+      },
+      "P_site": {
+        "status": "optimal",
+        "objective": 10,
+        "lower_bound": 10,
+        "wall_s": 37.51556032299777,
+        "root_rounds": 1,
+        "root_basis_restarts": 0,
+        "integer_rounds": 1,
+        "paths": 220,
+        "rows": 660,
+        "active_columns": 5259,
+        "c_calls": 125,
+        "kernel": [
+          36533,
+          34046,
+          53411,
+          50070
+        ],
+        "preprocessing_s": 0.31414757200036547,
+        "total_s": 37.84506218200113,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "7a6db9a08bc318c52067ac11162acc657b557748d057ca343d75b05167ccc65f",
+          "selected_count": 10,
+          "cost": 10,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "1/25",
+            "site": "1/25",
+            "site_decimal": 0.04
+          },
+          "wall_s": 2.5570836309998413
+        }
+      },
+      "P_site_plan_on_Q": {
+        "plan_sha256": "7a6db9a08bc318c52067ac11162acc657b557748d057ca343d75b05167ccc65f",
+        "selected_count": 10,
+        "cost": 10,
+        "queries": 25,
+        "site_leaks": 23,
+        "site_rational_leaks": 23,
+        "worst_escape": {
+          "port": "1",
+          "site": "1",
+          "site_decimal": 1.0
+        },
+        "wall_s": 2.09779610500118
+      },
+      "Q_site": {
+        "status": "optimal",
+        "objective": 11,
+        "lower_bound": 11,
+        "wall_s": 9.053733566001029,
+        "root_rounds": 4,
+        "root_basis_restarts": 3,
+        "integer_rounds": 2,
+        "paths": 441,
+        "rows": 1323,
+        "active_columns": 5843,
+        "c_calls": 313,
+        "kernel": [
+          17533,
+          14609,
+          45084,
+          40232
+        ],
+        "preprocessing_s": 0.3058114259983995,
+        "total_s": 9.414818730998377,
+        "cap_s": 180,
+        "replay": {
+          "plan_sha256": "e881d53ceb1b7d4c12277134f37144d59db4312733bf2a8d7704b5c463857c28",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "7/200",
+            "site": "7/200",
+            "site_decimal": 0.035
+          },
+          "wall_s": 3.0458388199986075
+        }
+      },
+      "model_gap": 0,
+      "price": "11/10",
+      "recourse": {
+        "greedy": 11,
+        "greedy_replay": {
+          "plan_sha256": "e881d53ceb1b7d4c12277134f37144d59db4312733bf2a8d7704b5c463857c28",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "7/200",
+            "site": "7/200",
+            "site_decimal": 0.035
+          },
+          "wall_s": 1.9070171079983993
+        },
+        "subset": 11,
+        "components": [
+          0,
+          0,
+          1
+        ],
+        "status": "optimal",
+        "restricted_solve": {
+          "status": "optimal",
+          "objective": 11,
+          "lower_bound": 11,
+          "wall_s": 0.17468566699972143,
+          "root_rounds": 1,
+          "root_basis_restarts": 0,
+          "integer_rounds": 1,
+          "paths": 8,
+          "rows": 24,
+          "active_columns": 11,
+          "c_calls": 100,
+          "kernel": [
+            72,
+            72,
+            1414,
+            1414
+          ],
+          "total_s": 0.17531738500110805
+        },
+        "subset_replay": {
+          "plan_sha256": "e881d53ceb1b7d4c12277134f37144d59db4312733bf2a8d7704b5c463857c28",
+          "selected_count": 11,
+          "cost": 11,
+          "queries": 25,
+          "site_leaks": 0,
+          "site_rational_leaks": 0,
+          "worst_escape": {
+            "port": "7/200",
+            "site": "7/200",
+            "site_decimal": 0.035
+          },
+          "wall_s": 1.9540646099994774
+        }
+      },
+      "cost_bounds": {
+        "P_port": [
+          10,
+          10
+        ],
+        "P_site": [
+          10,
+          10
+        ],
+        "Q_site": [
+          11,
+          11
+        ]
+      }
+    }
+  ]
+}

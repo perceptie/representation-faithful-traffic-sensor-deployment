@@ -1,0 +1,28 @@
+\begin{table}[tbp]
+\tbl{Site selection and minimum additions in Amsterdam (Prox-Hetero, $r=20$\,m).}{%
+\begin{minipage}{\linewidth}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Plan & $R$ (m) & Sites & Cost & Misses & Added cost & Total cost \\
+\midrule
+Physical $P$ & --- & 28 & 37 & 0/25 & 0 & 37 \\
+Private components & --- & 28 & 37 & 0/25 & 0 & 37 \\
+Site hubs $Q$ & --- & 44 & 65 & 0/25 & 0 & 65 \\
+Best subset of $Q$ plan & --- & 36 & 54 & 0/25 & 0 & 54 \\
+\addlinespace
+Drop & 20 & 39 & 61 & 0/25 & 0 & 61 \\
+Absorb (spatial study) & 20 & 38 & 54 & 5/25 & 5 & 59 \\
+Absorb (detour study) & 20 & 38 & 54 & 8/25 & 8 & 62 \\
+Nearest endpoint & 0 & 24 & 27 & 13/25 & 18 & 45 \\
+Both endpoints & 0 & 23 & 26 & 15/25 & 22 & 48 \\
+\bottomrule
+\end{tabular*}
+\end{minipage}}
+\label{tab:amsterdam}
+\begin{tabnote}
+\noindent All rows use the same 25 short trips (Prox, 300--2,000\,m), prices from one to ten (Hetero) and no length limit. The hub plan and subset come from the cost study. The two absorption plans are tied on the same map. Misses count pairs with an uncovered route on $P$. Added cost is the least extra expenditure for full coverage with all selected sites retained.
+\end{tabnote}
+\end{table}

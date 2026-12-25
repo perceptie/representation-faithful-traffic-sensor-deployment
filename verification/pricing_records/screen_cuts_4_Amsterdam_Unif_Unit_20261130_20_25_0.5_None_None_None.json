@@ -1,0 +1,97 @@
+{
+  "case": "4_Amsterdam_Unif_Unit_20261130_20_25_0.5_None_None_None",
+  "mode": "cuts",
+  "kind": "screen",
+  "cap_s": 4.0,
+  "solve_start": 3001580.727827282,
+  "state": "hard_limit",
+  "result": {
+    "mwu": {
+      "dual_lb": 4.0,
+      "rounds": 10,
+      "seed_rows": 27,
+      "median_round_ms": 3.598133334890008,
+      "init_ms": 22.278438322246075,
+      "wall_s": 0.054010752122849226
+    },
+    "init_primal_s": 0.21467457013204694,
+    "root": [
+      {
+        "build_s": 0.07656909106299281,
+        "write_mps_s": 0.05261396802961826,
+        "read_solution_s": 0.006401066202670336,
+        "launch_s": 0.0006730440072715282,
+        "wait_s": 0.03356387000530958,
+        "wall_s": 0.17901907209306955,
+        "nodes": null,
+        "simplex_iterations": 125.0,
+        "cbc_wall_s": null,
+        "cbc_cpu_s": 0.03,
+        "integer": false,
+        "cols": 2643,
+        "optimal": true
+      },
+      {
+        "build_s": 0.10754184192046523,
+        "write_mps_s": 0.0920233279466629,
+        "read_solution_s": 0.0129152643494308,
+        "launch_s": 0.0008759340271353722,
+        "wait_s": 0.07202418008819222,
+        "wall_s": 0.3003082680515945,
+        "nodes": null,
+        "simplex_iterations": 240.0,
+        "cbc_wall_s": null,
+        "cbc_cpu_s": 0.06,
+        "integer": false,
+        "cols": 4023,
+        "optimal": true
+      }
+    ],
+    "master": [],
+    "cut_passes": [
+      {
+        "tight": 0,
+        "conflict_edges": 0,
+        "odd_sources": 0,
+        "odd_complete": true,
+        "clique_complete": true,
+        "triples_examined": 0,
+        "connected_triples_complete": true,
+        "new_cuts": 0,
+        "pre_objective": 12.166666669
+      },
+      {
+        "tight": 0,
+        "conflict_edges": 0,
+        "odd_sources": 0,
+        "odd_complete": true,
+        "clique_complete": true,
+        "triples_examined": 0,
+        "connected_triples_complete": true,
+        "new_cuts": 0,
+        "pre_objective": 12.7840808962
+      }
+    ],
+    "misses": {
+      "fractional_queries": 50,
+      "positive_occurrence_discounts": 0,
+      "oracle_violated": 0,
+      "oracle_clear": 0,
+      "oracle_unknown": 0,
+      "additive_hit": 25,
+      "v2_pricing_miss_witness": 0,
+      "unperturbed_miss_witness": 0
+    },
+    "raw_exact": null,
+    "raw_lower": 12.784080914687776,
+    "strengthened_lower": null,
+    "exact_root_rational": null,
+    "upper": 25,
+    "lower": 12.784080914687776,
+    "status": "time_limit",
+    "wall_s": 0.9206333262845874,
+    "path_rows": 186,
+    "extra_by_family": {}
+  },
+  "observed_s": 4.020803089719266
+}

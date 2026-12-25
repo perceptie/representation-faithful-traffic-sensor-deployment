@@ -1,0 +1,755 @@
+{
+  "exhaustive_random": {
+    "binary_deletion": 672,
+    "independent_certified_plan_site_and_probability_replay": 239,
+    "independent_port_separation": 1344
+  },
+  "suite1_certified_cost_comparisons": 20,
+  "suite2_cost_comparisons": 50,
+  "theorem_6": {
+    "at_115": "zP=1; zQ=1+M",
+    "cost_family": "c(A)=1, c(B)=M for any positive integer M. For L in [100,115,130], the successive ratios are [1,M+1,1].",
+    "enumerated": [
+      {
+        "L": 100,
+        "P_feasible_masks": [
+          1,
+          3
+        ],
+        "Q_feasible_masks": [
+          1,
+          3
+        ],
+        "zero_SCC_feasible_masks": [
+          1,
+          3
+        ]
+      },
+      {
+        "L": 115,
+        "P_feasible_masks": [
+          1,
+          3
+        ],
+        "Q_feasible_masks": [
+          3
+        ],
+        "zero_SCC_feasible_masks": [
+          3
+        ]
+      },
+      {
+        "L": 130,
+        "P_feasible_masks": [
+          3
+        ],
+        "Q_feasible_masks": [
+          3
+        ],
+        "zero_SCC_feasible_masks": [
+          3
+        ]
+      },
+      {
+        "L": 150,
+        "P_feasible_masks": [
+          3
+        ],
+        "Q_feasible_masks": [
+          3
+        ],
+        "zero_SCC_feasible_masks": [
+          3
+        ]
+      },
+      {
+        "L": 200,
+        "P_feasible_masks": [
+          3
+        ],
+        "Q_feasible_masks": [
+          3
+        ],
+        "zero_SCC_feasible_masks": [
+          3
+        ]
+      },
+      {
+        "L": null,
+        "P_feasible_masks": [
+          3
+        ],
+        "Q_feasible_masks": [
+          3
+        ],
+        "zero_SCC_feasible_masks": [
+          3
+        ]
+      }
+    ],
+    "minimality_scope": "For disjoint footprints, distinct unowned terminals, and strictly positive finite optima in a one-OD deletion audit: a nontrivial private site SCC needs two ports; a finite ratio above one needs another selectable site and thus a third port. Five original vertices attain these bounds. No minimum over different modelling conventions is asserted.",
+    "nonmonotone_on_prespecified_grid": {
+      "M": 10,
+      "approach": 60,
+      "enumerated": [
+        {
+          "L": 115,
+          "ratio": "1",
+          "zP": 1,
+          "zQ": 1
+        },
+        {
+          "L": 130,
+          "ratio": "11",
+          "zP": 1,
+          "zQ": 11
+        },
+        {
+          "L": 150,
+          "ratio": "1",
+          "zP": 11,
+          "zQ": 11
+        }
+      ],
+      "spacing": 25
+    },
+    "other_arcs": [
+      [
+        "s",
+        "A",
+        50
+      ],
+      [
+        "A",
+        "t",
+        50
+      ],
+      [
+        "s",
+        "B1",
+        55
+      ],
+      [
+        "B2",
+        "t",
+        55
+      ]
+    ],
+    "positive_SCC_after_select_A": {
+      "L": 115,
+      "P_distance": 130,
+      "quotient_distance": 110
+    },
+    "private_SCC_arcs": [
+      [
+        "B1",
+        "B2",
+        20
+      ],
+      [
+        "B2",
+        "B1",
+        20
+      ]
+    ],
+    "ratios_for_sample_costs": [
+      {
+        "M": 1,
+        "ratios": [
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "M": 2,
+        "ratios": [
+          "1",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "M": 10,
+        "ratios": [
+          "1",
+          "11",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "M": 100,
+        "ratios": [
+          "1",
+          "101",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "M": 10000,
+        "ratios": [
+          "1",
+          "10001",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "shortest_physical": 100,
+    "vertices": [
+      "s",
+      "t",
+      "A",
+      "B1",
+      "B2"
+    ],
+    "zero_SCC_replay_plan_threshold_comparisons": 24
+  },
+  "unrestricted_checks": [
+    {
+      "city": "Winterswijk",
+      "od_and_cost_sha256_equal": true,
+      "representation": "P",
+      "suite1": 71,
+      "suite1_bound": 71,
+      "suite1_case_sha256": "6fad620c3d6c182b7cff1b2b007897d1dfe338947117c9bd09c4ff74cd6df0a8",
+      "suite1_status": "optimal",
+      "suite2": 71,
+      "suite2_case_sha256": "17d719b01049bc29cd53d05455669a98a83d66860c040e1ad79aa2c9e88007b5",
+      "suite4": 71,
+      "workload": "Prox"
+    },
+    {
+      "city": "Winterswijk",
+      "od_and_cost_sha256_equal": true,
+      "representation": "Q",
+      "suite1": 78,
+      "suite1_bound": 78,
+      "suite1_case_sha256": "6fad620c3d6c182b7cff1b2b007897d1dfe338947117c9bd09c4ff74cd6df0a8",
+      "suite1_status": "optimal",
+      "suite2": 78,
+      "suite2_case_sha256": "17d719b01049bc29cd53d05455669a98a83d66860c040e1ad79aa2c9e88007b5",
+      "suite4": 78,
+      "workload": "Prox"
+    },
+    {
+      "city": "Winterswijk",
+      "od_and_cost_sha256_equal": true,
+      "representation": "edge",
+      "suite2": 85,
+      "suite2_case_sha256": "17d719b01049bc29cd53d05455669a98a83d66860c040e1ad79aa2c9e88007b5",
+      "suite4": 85,
+      "workload": "Prox"
+    },
+    {
+      "city": "Winterswijk",
+      "od_and_cost_sha256_equal": true,
+      "representation": "absorb",
+      "suite2": 65,
+      "suite2_case_sha256": "55ad48b3fb102a725d54f5cccf38142e08647e90e765508eb609559a2d97e7bf",
+      "suite4": 65,
+      "workload": "Prox"
+    },
+    {
+      "city": "Winterswijk",
+      "od_and_cost_sha256_equal": true,
+      "representation": "snap",
+      "suite2": 36,
+      "suite2_case_sha256": "00999aeba825a1d31527a825c3522a0d72812cbc8f27cddcfc62a4b913f7c48b",
+      "suite4": 36,
+      "workload": "Prox"
+    },
+    {
+      "city": "Winterswijk",
+      "od_and_cost_sha256_equal": true,
+      "representation": "P",
+      "suite1": 11,
+      "suite1_bound": 11,
+      "suite1_case_sha256": "36060dbc104f67d9f821d43463b1148580393cc42ccd03e2fd98770fe8d53d9b",
+      "suite1_status": "optimal",
+      "suite2": 11,
+      "suite2_case_sha256": "67a69c30c0fc676709fdb8b6b969487dc6913815216f61bee238cf894bf6b8d3",
+      "suite4": 11,
+      "workload": "Esc"
+    },
+    {
+      "city": "Winterswijk",
+      "od_and_cost_sha256_equal": true,
+      "representation": "Q",
+      "suite1": 13,
+      "suite1_bound": 13,
+      "suite1_case_sha256": "36060dbc104f67d9f821d43463b1148580393cc42ccd03e2fd98770fe8d53d9b",
+      "suite1_status": "optimal",
+      "suite2": 13,
+      "suite2_case_sha256": "67a69c30c0fc676709fdb8b6b969487dc6913815216f61bee238cf894bf6b8d3",
+      "suite4": 13,
+      "workload": "Esc"
+    },
+    {
+      "city": "Winterswijk",
+      "od_and_cost_sha256_equal": true,
+      "representation": "edge",
+      "suite2": 13,
+      "suite2_case_sha256": "67a69c30c0fc676709fdb8b6b969487dc6913815216f61bee238cf894bf6b8d3",
+      "suite4": 13,
+      "workload": "Esc"
+    },
+    {
+      "city": "Winterswijk",
+      "od_and_cost_sha256_equal": true,
+      "representation": "absorb",
+      "suite2": 9,
+      "suite2_case_sha256": "4cc703a69a5bd6f5a9afc0044d32072ea307858f5ecadf0d3057e7454f8a8248",
+      "suite4": 9,
+      "workload": "Esc"
+    },
+    {
+      "city": "Winterswijk",
+      "od_and_cost_sha256_equal": true,
+      "representation": "snap",
+      "suite2": 9,
+      "suite2_case_sha256": "3501614b1c70ae2f2322a442cbaa8c48b83c60acb79c92047dda1a0f8b9d2538",
+      "suite4": 9,
+      "workload": "Esc"
+    },
+    {
+      "city": "Manhattan",
+      "od_and_cost_sha256_equal": true,
+      "representation": "P",
+      "suite1": 112,
+      "suite1_bound": 112,
+      "suite1_case_sha256": "56e3733568a0dd88c9f2853cff3fceb6ebd02c3522587502821a620502a57863",
+      "suite1_status": "optimal",
+      "suite2": 112,
+      "suite2_case_sha256": "94b3c868c059beee06d4f3cd5058d3edff6aad34d1d0dd942bd288765d3d3973",
+      "suite4": 112,
+      "workload": "Prox"
+    },
+    {
+      "city": "Manhattan",
+      "od_and_cost_sha256_equal": true,
+      "representation": "Q",
+      "suite1": 131,
+      "suite1_bound": 131,
+      "suite1_case_sha256": "56e3733568a0dd88c9f2853cff3fceb6ebd02c3522587502821a620502a57863",
+      "suite1_status": "optimal",
+      "suite2": 131,
+      "suite2_case_sha256": "94b3c868c059beee06d4f3cd5058d3edff6aad34d1d0dd942bd288765d3d3973",
+      "suite4": 131,
+      "workload": "Prox"
+    },
+    {
+      "city": "Manhattan",
+      "od_and_cost_sha256_equal": true,
+      "representation": "edge",
+      "suite2": 131,
+      "suite2_case_sha256": "94b3c868c059beee06d4f3cd5058d3edff6aad34d1d0dd942bd288765d3d3973",
+      "suite4": 131,
+      "workload": "Prox"
+    },
+    {
+      "city": "Manhattan",
+      "od_and_cost_sha256_equal": true,
+      "representation": "absorb",
+      "suite2": 123,
+      "suite2_case_sha256": "0110c14d65e09c487b34a957e96020893749aca7c99450355e4e05ed6d60c7a7",
+      "suite4": 123,
+      "workload": "Prox"
+    },
+    {
+      "city": "Manhattan",
+      "od_and_cost_sha256_equal": true,
+      "representation": "snap",
+      "suite2": 43,
+      "suite2_case_sha256": "a475eb07d7c191fa129e5da018fedff40b7106c2944e07af74e745b7229a4336",
+      "suite4": 43,
+      "workload": "Prox"
+    },
+    {
+      "city": "Manhattan",
+      "od_and_cost_sha256_equal": true,
+      "representation": "P",
+      "suite1": 8,
+      "suite1_bound": 8,
+      "suite1_case_sha256": "2246a53ad1f2de3bf5b8421e891c83624b562226dd360db9832d44fc71f7146f",
+      "suite1_status": "optimal",
+      "suite2": 8,
+      "suite2_case_sha256": "8430e158b576f57bc19d01d1b399cb8b6de183a595c5f5f4d866f54cece6462e",
+      "suite4": 8,
+      "workload": "Esc"
+    },
+    {
+      "city": "Manhattan",
+      "od_and_cost_sha256_equal": true,
+      "representation": "Q",
+      "suite1": 8,
+      "suite1_bound": 8,
+      "suite1_case_sha256": "2246a53ad1f2de3bf5b8421e891c83624b562226dd360db9832d44fc71f7146f",
+      "suite1_status": "optimal",
+      "suite2": 8,
+      "suite2_case_sha256": "8430e158b576f57bc19d01d1b399cb8b6de183a595c5f5f4d866f54cece6462e",
+      "suite4": 8,
+      "workload": "Esc"
+    },
+    {
+      "city": "Manhattan",
+      "od_and_cost_sha256_equal": true,
+      "representation": "edge",
+      "suite2": 8,
+      "suite2_case_sha256": "8430e158b576f57bc19d01d1b399cb8b6de183a595c5f5f4d866f54cece6462e",
+      "suite4": 8,
+      "workload": "Esc"
+    },
+    {
+      "city": "Manhattan",
+      "od_and_cost_sha256_equal": true,
+      "representation": "absorb",
+      "suite2": 8,
+      "suite2_case_sha256": "78027fd14a82ff11693885ecbe32fe114f35e72ccdcb49779b7ca0efb20f5b0c",
+      "suite4": 8,
+      "workload": "Esc"
+    },
+    {
+      "city": "Manhattan",
+      "od_and_cost_sha256_equal": true,
+      "representation": "snap",
+      "suite2": 6,
+      "suite2_case_sha256": "c9ff40e22ce469dff41ecba92d4a9d87139b7b3f7270001588c546769aba4b05",
+      "suite4": 6,
+      "workload": "Esc"
+    },
+    {
+      "city": "Amsterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "P",
+      "suite1": 37,
+      "suite1_bound": 37,
+      "suite1_case_sha256": "3eb7a9eb1d5316d1372dd75777c60d08b4e36ec952f6feb11d6598e13d5a4b29",
+      "suite1_status": "optimal",
+      "suite2": 37,
+      "suite2_case_sha256": "42a19dab2bacf8708fb53be6ead8fd667343c230c73366e43b2f7fad2be40ca4",
+      "suite4": 37,
+      "workload": "Prox"
+    },
+    {
+      "city": "Amsterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "Q",
+      "suite1": 65,
+      "suite1_bound": 65,
+      "suite1_case_sha256": "3eb7a9eb1d5316d1372dd75777c60d08b4e36ec952f6feb11d6598e13d5a4b29",
+      "suite1_status": "optimal",
+      "suite2": 65,
+      "suite2_case_sha256": "42a19dab2bacf8708fb53be6ead8fd667343c230c73366e43b2f7fad2be40ca4",
+      "suite4": 65,
+      "workload": "Prox"
+    },
+    {
+      "city": "Amsterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "edge",
+      "suite2": 61,
+      "suite2_case_sha256": "42a19dab2bacf8708fb53be6ead8fd667343c230c73366e43b2f7fad2be40ca4",
+      "suite4": 61,
+      "workload": "Prox"
+    },
+    {
+      "city": "Amsterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "absorb",
+      "suite2": 54,
+      "suite2_case_sha256": "e591c825b8915e4e789bb2d6bdac777897a51b76f176d02f3f311249c1a42034",
+      "suite4": 54,
+      "workload": "Prox"
+    },
+    {
+      "city": "Amsterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "snap",
+      "suite2": 27,
+      "suite2_case_sha256": "3f403fd89f7f126fbd1cbd165cda251a1af79ba207a9b03ae5e556c99fa28ff3",
+      "suite4": 27,
+      "workload": "Prox"
+    },
+    {
+      "city": "Amsterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "P",
+      "suite1": 9,
+      "suite1_bound": 9,
+      "suite1_case_sha256": "3be1773f3c2a548f3e0840ac3c451b7987bd103a5a269dd81cd8b3beae4e8e42",
+      "suite1_status": "optimal",
+      "suite2": 9,
+      "suite2_case_sha256": "02a2817779954e9e63e3c3b1223d477d26bd1fd1eadd85aef58092494bcf2f3d",
+      "suite4": 9,
+      "workload": "Esc"
+    },
+    {
+      "city": "Amsterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "Q",
+      "suite1": 12,
+      "suite1_bound": 12,
+      "suite1_case_sha256": "3be1773f3c2a548f3e0840ac3c451b7987bd103a5a269dd81cd8b3beae4e8e42",
+      "suite1_status": "optimal",
+      "suite2": 12,
+      "suite2_case_sha256": "02a2817779954e9e63e3c3b1223d477d26bd1fd1eadd85aef58092494bcf2f3d",
+      "suite4": 12,
+      "workload": "Esc"
+    },
+    {
+      "city": "Amsterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "edge",
+      "suite2": 11,
+      "suite2_case_sha256": "02a2817779954e9e63e3c3b1223d477d26bd1fd1eadd85aef58092494bcf2f3d",
+      "suite4": 11,
+      "workload": "Esc"
+    },
+    {
+      "city": "Amsterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "absorb",
+      "suite2": 11,
+      "suite2_case_sha256": "9a6cce2773b9bf7f0899879c7245a37e029733d83a9d095da134869732b36fac",
+      "suite4": 11,
+      "workload": "Esc"
+    },
+    {
+      "city": "Amsterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "snap",
+      "suite2": 8,
+      "suite2_case_sha256": "8b30e84b272ff2ff44492923e1e08ffaed1c1ca3370d21183c5e02e30e923f75",
+      "suite4": 8,
+      "workload": "Esc"
+    },
+    {
+      "city": "Utrecht",
+      "od_and_cost_sha256_equal": true,
+      "representation": "P",
+      "suite1": 59,
+      "suite1_bound": 59,
+      "suite1_case_sha256": "c97532dacdd4ae78c9734741c90a2b572633600630234ba19cdd8cf5d13d3584",
+      "suite1_status": "optimal",
+      "suite2": 59,
+      "suite2_case_sha256": "659342eb0c038b36227cafa4762b6e3835b3aae81bd51823c2458c77a5e68c2d",
+      "suite4": 59,
+      "workload": "Prox"
+    },
+    {
+      "city": "Utrecht",
+      "od_and_cost_sha256_equal": true,
+      "representation": "Q",
+      "suite1": 75,
+      "suite1_bound": 75,
+      "suite1_case_sha256": "c97532dacdd4ae78c9734741c90a2b572633600630234ba19cdd8cf5d13d3584",
+      "suite1_status": "optimal",
+      "suite2": 75,
+      "suite2_case_sha256": "659342eb0c038b36227cafa4762b6e3835b3aae81bd51823c2458c77a5e68c2d",
+      "suite4": 75,
+      "workload": "Prox"
+    },
+    {
+      "city": "Utrecht",
+      "od_and_cost_sha256_equal": true,
+      "representation": "edge",
+      "suite2": 70,
+      "suite2_case_sha256": "659342eb0c038b36227cafa4762b6e3835b3aae81bd51823c2458c77a5e68c2d",
+      "suite4": 70,
+      "workload": "Prox"
+    },
+    {
+      "city": "Utrecht",
+      "od_and_cost_sha256_equal": true,
+      "representation": "absorb",
+      "suite2": 60,
+      "suite2_case_sha256": "41ede63ba64cbea1d99b5e8906d4b1c1ab800a9be3974b88131959528187b5f7",
+      "suite4": 60,
+      "workload": "Prox"
+    },
+    {
+      "city": "Utrecht",
+      "od_and_cost_sha256_equal": true,
+      "representation": "snap",
+      "suite2": 37,
+      "suite2_case_sha256": "c6aff143c444e76c2eaa94d23cb3eec5c615359f19aeef11481f2fdac50a2c65",
+      "suite4": 37,
+      "workload": "Prox"
+    },
+    {
+      "city": "Utrecht",
+      "od_and_cost_sha256_equal": true,
+      "representation": "P",
+      "suite1": 13,
+      "suite1_bound": 13,
+      "suite1_case_sha256": "28505a272a7c451e9aefacfbea3067d230646342481634f70962525c0bd9de6f",
+      "suite1_status": "optimal",
+      "suite2": 13,
+      "suite2_case_sha256": "008bc4a8a68da49e361b25ffed0218ab476da4fabeb0284187b8011f7aca5913",
+      "suite4": 13,
+      "workload": "Esc"
+    },
+    {
+      "city": "Utrecht",
+      "od_and_cost_sha256_equal": true,
+      "representation": "Q",
+      "suite1": 14,
+      "suite1_bound": 14,
+      "suite1_case_sha256": "28505a272a7c451e9aefacfbea3067d230646342481634f70962525c0bd9de6f",
+      "suite1_status": "optimal",
+      "suite2": 14,
+      "suite2_case_sha256": "008bc4a8a68da49e361b25ffed0218ab476da4fabeb0284187b8011f7aca5913",
+      "suite4": 14,
+      "workload": "Esc"
+    },
+    {
+      "city": "Utrecht",
+      "od_and_cost_sha256_equal": true,
+      "representation": "edge",
+      "suite2": 16,
+      "suite2_case_sha256": "008bc4a8a68da49e361b25ffed0218ab476da4fabeb0284187b8011f7aca5913",
+      "suite4": 16,
+      "workload": "Esc"
+    },
+    {
+      "city": "Utrecht",
+      "od_and_cost_sha256_equal": true,
+      "representation": "absorb",
+      "suite2": 16,
+      "suite2_case_sha256": "8a57da1022031cf0a70ec08d8824985914bfb1969ce9f2f1318ba7f414299b3f",
+      "suite4": 16,
+      "workload": "Esc"
+    },
+    {
+      "city": "Utrecht",
+      "od_and_cost_sha256_equal": true,
+      "representation": "snap",
+      "suite2": 12,
+      "suite2_case_sha256": "03c9b94e54e128427506baf973abff126b3f9c0cfec1f064b05b8052eb47d503",
+      "suite4": 12,
+      "workload": "Esc"
+    },
+    {
+      "city": "Rotterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "P",
+      "suite1": 77,
+      "suite1_bound": 77,
+      "suite1_case_sha256": "9f7ff802237423e0c8e0f5bdeccbebcc8806920ce619614bf3adc61584fb4de1",
+      "suite1_status": "optimal",
+      "suite2": 77,
+      "suite2_case_sha256": "796d6567ebb06241ce2a4c168ece5ff77b569083f66060e80079d0dbd905ac87",
+      "suite4": 77,
+      "workload": "Prox"
+    },
+    {
+      "city": "Rotterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "Q",
+      "suite1": 105,
+      "suite1_bound": 105,
+      "suite1_case_sha256": "9f7ff802237423e0c8e0f5bdeccbebcc8806920ce619614bf3adc61584fb4de1",
+      "suite1_status": "optimal",
+      "suite2": 105,
+      "suite2_case_sha256": "796d6567ebb06241ce2a4c168ece5ff77b569083f66060e80079d0dbd905ac87",
+      "suite4": 105,
+      "workload": "Prox"
+    },
+    {
+      "city": "Rotterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "edge",
+      "suite2": 101,
+      "suite2_case_sha256": "796d6567ebb06241ce2a4c168ece5ff77b569083f66060e80079d0dbd905ac87",
+      "suite4": 101,
+      "workload": "Prox"
+    },
+    {
+      "city": "Rotterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "absorb",
+      "suite2": 82,
+      "suite2_case_sha256": "2b2f502c92a6ecce3e50d15f7d24c055c16c223520e59617c85157f7fd7d8579",
+      "suite4": 82,
+      "workload": "Prox"
+    },
+    {
+      "city": "Rotterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "snap",
+      "suite2": 44,
+      "suite2_case_sha256": "5ee6345947ab8f86a309bcc2b8bbbe2b61e6f17878b95a0fbe93508540d52120",
+      "suite4": 44,
+      "workload": "Prox"
+    },
+    {
+      "city": "Rotterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "P",
+      "suite1": 9,
+      "suite1_bound": 9,
+      "suite1_case_sha256": "0b5954ed4946db8746e5cb6fd291427e384a96eb66ec84e7057656ed0127082f",
+      "suite1_status": "optimal",
+      "suite2": 9,
+      "suite2_case_sha256": "aeab9265bc81517b86c3fa945daa01822d5593704ea9d0c354e0c9c4ebee89ea",
+      "suite4": 9,
+      "workload": "Esc"
+    },
+    {
+      "city": "Rotterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "Q",
+      "suite1": 15,
+      "suite1_bound": 15,
+      "suite1_case_sha256": "0b5954ed4946db8746e5cb6fd291427e384a96eb66ec84e7057656ed0127082f",
+      "suite1_status": "optimal",
+      "suite2": 15,
+      "suite2_case_sha256": "aeab9265bc81517b86c3fa945daa01822d5593704ea9d0c354e0c9c4ebee89ea",
+      "suite4": 15,
+      "workload": "Esc"
+    },
+    {
+      "city": "Rotterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "edge",
+      "suite2": 9,
+      "suite2_case_sha256": "aeab9265bc81517b86c3fa945daa01822d5593704ea9d0c354e0c9c4ebee89ea",
+      "suite4": 9,
+      "workload": "Esc"
+    },
+    {
+      "city": "Rotterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "absorb",
+      "suite2": 8,
+      "suite2_case_sha256": "dd075df0adf0f5d2c1e5bcaf55591f2f38ca6d038acacdb88dedebcb4a5f7c1f",
+      "suite4": 8,
+      "workload": "Esc"
+    },
+    {
+      "city": "Rotterdam",
+      "od_and_cost_sha256_equal": true,
+      "representation": "snap",
+      "suite2": 8,
+      "suite2_case_sha256": "383da865511e2f9bc5cb6cf285c2a810339f399ecd26b46798f722e85d4f4d2b",
+      "suite4": 8,
+      "workload": "Esc"
+    }
+  ],
+  "unrestricted_cost_discrepancies": 0
+}

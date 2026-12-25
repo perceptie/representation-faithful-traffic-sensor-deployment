@@ -1,0 +1,51 @@
+\begin{table}[tbp]
+\tbl{Minimum cost and violations after changing the reading rule or the map.}{%
+\begin{minipage}{\linewidth}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+ &  & \multicolumn{3}{c}{Minimum cost} & \multicolumn{2}{c}{I($P$) $\to$ II($P$)} & II($P$) $\to$ II($Q$) \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(l){8-8}
+City & Trips & I($P$) & II($P$) & II($Q$) & Pairs & Worst miss & Pairs \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{$r=20$\,m, $\tau_q=2$ target}} \\
+Winterswijk & Esc & 11 & 11 & 11 & 0/25 & --- & 25/25 \\
+ & Prox & 146 & 149 & 165 & 2/25 & --- & 21/25 \\
+Manhattan & Esc & 9 & 10 & 11 & 25/25 & --- & 25/25 \\
+ & Prox & $260^{*}$ & 266 & 296 & 9/25 & --- & 21/25 \\
+Amsterdam & Esc & 11 & 12 & 12 & 14/25 & --- & 14/25 \\
+ & Prox & 97 & 100 & 156 & 3/25 & --- & 22/25 \\
+Utrecht & Esc & 13 & 15 & 16 & 13/25 & --- & 19/25 \\
+ & Prox & 130 & 135 & 176 & 7/25 & --- & 24/25 \\
+Rotterdam & Esc & 11 & 12 & 12 & 1/25 & --- & 5/25 \\
+ & Prox & 161 & $175^{*}$ & 234 & 6/25 & --- & 22/25 \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{$r=20$\,m, 95\% target}} \\
+Winterswijk & Esc & 12 & 12 & 12 & 0/25 & 4.00\%\,$\to$\,4.00\% & 22/25 \\
+ & Prox & $181^{*}$ & $[185,188]$ & $[203,208]$ & 4/25 & 4.29\%\,$\to$\,20.00\% & 21/25 \\
+Manhattan & Esc & 10 & 11 & $13^{*}$ & 25/25 & 4.00\%\,$\to$\,20.00\% & 25/25 \\
+ & Prox & $[342,353]$ & $[347,363]$ & $[390,411]$ & 10/25 & 4.29\%\,$\to$\,20.00\% & 21/25 \\
+Amsterdam & Esc & 11 & 12 & 12 & 14/25 & 4.00\%\,$\to$\,10.00\% & 24/25 \\
+ & Prox & 112 & $123^{*}$ & $185^{*}$ & 10/25 & 4.29\%\,$\to$\,35.00\% & 21/25 \\
+Utrecht & Esc & 15 & 16 & 17 & 1/25 & 3.50\%\,$\to$\,10.00\% & 25/25 \\
+ & Prox & $146^{*}$ & $150^{*}$ & $205^{*}$ & 8/25 & 4.00\%\,$\to$\,20.00\% & 23/25 \\
+Rotterdam & Esc & 12 & 13 & 14 & 1/25 & 2.00\%\,$\to$\,20.00\% & 20/25 \\
+ & Prox & $187^{*}$ & $204^{*}$ & $[277,280]$ & 7/25 & 4.29\%\,$\to$\,20.00\% & 23/25 \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{$r=50$\,m, $\tau_q=2$ target}} \\
+Amsterdam & Esc & 10 & 11 & 11 & 14/25 & --- & 25/25 \\
+Rotterdam & Esc & 10 & 10 & 11 & 0/25 & --- & 25/25 \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{$r=50$\,m, 95\% target}} \\
+Amsterdam & Esc & 10 & 11 & 12 & 14/25 & 4.00\%\,$\to$\,10.00\% & 10/25 \\
+Rotterdam & Esc & 10 & 10 & 11 & 1/25 & 2.00\%\,$\to$\,20.00\% & 23/25 \\
+\bottomrule
+\end{tabular*}
+\end{minipage}}
+\label{tab:reliability}
+\begin{tabnote}
+\noindent Esc uses Unit costs and Prox uses Hetero costs. Stars mark optima certified after the 180\,s runs. Brackets give bounds. For each arrow, the model on the right evaluates the plan chosen on the left. For intervals we use the plan at the upper bound. Pairs count trips with an eligible route below target. Worst miss is the largest route miss probability under each reading rule.
+\end{tabnote}
+\end{table}

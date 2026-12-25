@@ -1,0 +1,1060 @@
+{
+  "rows": [
+    {
+      "case": "4_Amsterdam_Unif_Unit_20261130_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 316,
+      "wall_s": 0.0027107601054012775,
+      "admission": {
+        "utc": "2026-12-01T06:22:23.701397+00:00",
+        "total_lwp": 287,
+        "runnable": 20,
+        "sampled_cpu_gt_5pct": 26,
+        "active_union": 28,
+        "interval_s": 0.9182828683406115
+      }
+    },
+    {
+      "case": "5a_Amsterdam_Esc_Unit_20261130_20_10_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 165,
+      "wall_s": 0.0012776600196957588,
+      "admission": null
+    },
+    {
+      "case": "5a_Amsterdam_Esc_Unit_20261130_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 333,
+      "wall_s": 0.0011780289933085442,
+      "admission": null
+    },
+    {
+      "case": "5a_Amsterdam_Esc_Unit_20261130_20_50_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 663,
+      "wall_s": 0.0018012979999184608,
+      "admission": null
+    },
+    {
+      "case": "5a_Amsterdam_Esc_Unit_20261130_20_100_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1258,
+      "wall_s": 0.002446128986775875,
+      "admission": null
+    },
+    {
+      "case": "5a_Amsterdam_Esc_Unit_20261130_20_200_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 2372,
+      "wall_s": 0.00598142808303237,
+      "admission": null
+    },
+    {
+      "case": "5a_Amsterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 321,
+      "wall_s": 0.0007408917881548405,
+      "admission": null
+    },
+    {
+      "case": "5a_Amsterdam_Prox_Unit_20261130_20_50_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 808,
+      "wall_s": 0.0021848944015800953,
+      "admission": null
+    },
+    {
+      "case": "5a_Amsterdam_Prox_Unit_20261130_20_100_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 1,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 1,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1379,
+      "wall_s": 0.004122872371226549,
+      "admission": null
+    },
+    {
+      "case": "5b_phase_Grid_Esc_Hetero_20261130_20_25_0.5_None_20_1",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 5645,
+      "wall_s": 0.01981868501752615,
+      "admission": null
+    },
+    {
+      "case": "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_1",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 3,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 3,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 7115,
+      "wall_s": 0.022150506731122732,
+      "admission": null
+    },
+    {
+      "case": "5b_phase_Grid_Esc_Hetero_20261130_20_25_0.5_None_20_2",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 2597,
+      "wall_s": 0.010115345008671284,
+      "admission": null
+    },
+    {
+      "case": "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_2",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 3174,
+      "wall_s": 0.010869708843529224,
+      "admission": {
+        "utc": "2026-12-01T06:23:04.504536+00:00",
+        "total_lwp": 284,
+        "runnable": 17,
+        "sampled_cpu_gt_5pct": 26,
+        "active_union": 28,
+        "interval_s": 0.8905601697042584
+      }
+    },
+    {
+      "case": "5b_phase_Grid_Esc_Hetero_20261130_20_25_0.5_None_20_3",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1553,
+      "wall_s": 0.006212935782968998,
+      "admission": null
+    },
+    {
+      "case": "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_3",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1854,
+      "wall_s": 0.007027811370790005,
+      "admission": null
+    },
+    {
+      "case": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_20_3",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1553,
+      "wall_s": 0.006142576690763235,
+      "admission": null
+    },
+    {
+      "case": "5b_phase_Grid_Esc_Hetero_20261130_20_25_0.5_None_20_4",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1128,
+      "wall_s": 0.003984498325735331,
+      "admission": null
+    },
+    {
+      "case": "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_4",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1383,
+      "wall_s": 0.005233092233538628,
+      "admission": null
+    },
+    {
+      "case": "5b_phase_Grid_Esc_Hetero_20261130_20_25_0.5_None_20_6",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 961,
+      "wall_s": 0.0034505343064665794,
+      "admission": null
+    },
+    {
+      "case": "5b_phase_Grid_Prox_Unit_20261130_20_25_0.5_None_20_6",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1178,
+      "wall_s": 0.0048806373961269855,
+      "admission": null
+    },
+    {
+      "case": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_30_3",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 2004,
+      "wall_s": 0.0069518787786364555,
+      "admission": null
+    },
+    {
+      "case": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_40_3",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1991,
+      "wall_s": 0.006903389003127813,
+      "admission": null
+    },
+    {
+      "case": "5b_size_Grid_Esc_Unit_20261130_20_25_0.5_None_50_3",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 2236,
+      "wall_s": 0.0095465830527246,
+      "admission": null
+    },
+    {
+      "case": "4_Manhattan_Unif_Unit_20261132_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 1,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 1,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1067,
+      "wall_s": 0.002652993891388178,
+      "admission": null
+    },
+    {
+      "case": "4_Manhattan_Unif_Unit_20261131_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1385,
+      "wall_s": 0.004816117696464062,
+      "admission": {
+        "utc": "2026-12-01T06:24:13.602340+00:00",
+        "total_lwp": 301,
+        "runnable": 32,
+        "sampled_cpu_gt_5pct": 32,
+        "active_union": 35,
+        "interval_s": 0.9234528983943164
+      }
+    },
+    {
+      "case": "4_Manhattan_Prox_Unit_20261131_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1565,
+      "wall_s": 0.0062499986961483955,
+      "admission": null
+    },
+    {
+      "case": "4_Manhattan_Unif_Unit_20261130_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 867,
+      "wall_s": 0.003319293260574341,
+      "admission": null
+    },
+    {
+      "case": "4_Manhattan_Prox_Unit_20261130_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1142,
+      "wall_s": 0.004386110231280327,
+      "admission": null
+    },
+    {
+      "case": "4_Rotterdam_Unif_Unit_20261130_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1682,
+      "wall_s": 0.006914922967553139,
+      "admission": null
+    },
+    {
+      "case": "4_Rotterdam_Unif_Unit_20261131_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1327,
+      "wall_s": 0.005476811900734901,
+      "admission": null
+    },
+    {
+      "case": "4_Rotterdam_Unif_Unit_20261132_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 2266,
+      "wall_s": 0.008607855997979641,
+      "admission": null
+    },
+    {
+      "case": "5a_Rotterdam_Esc_Unit_20261130_20_10_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 520,
+      "wall_s": 0.0019565988332033157,
+      "admission": null
+    },
+    {
+      "case": "5a_Rotterdam_Esc_Unit_20261130_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1413,
+      "wall_s": 0.007741120178252459,
+      "admission": null
+    },
+    {
+      "case": "5a_Rotterdam_Esc_Unit_20261130_20_50_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 2478,
+      "wall_s": 0.008375344797968864,
+      "admission": null
+    },
+    {
+      "case": "5a_Rotterdam_Esc_Unit_20261130_20_100_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 4810,
+      "wall_s": 0.017027540132403374,
+      "admission": null
+    },
+    {
+      "case": "5a_Rotterdam_Esc_Unit_20261130_20_200_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 10489,
+      "wall_s": 0.042774900794029236,
+      "admission": null
+    },
+    {
+      "case": "5a_Rotterdam_Prox_Unit_20261130_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1836,
+      "wall_s": 0.005949988961219788,
+      "admission": {
+        "utc": "2026-12-01T06:26:39.139926+00:00",
+        "total_lwp": 314,
+        "runnable": 32,
+        "sampled_cpu_gt_5pct": 33,
+        "active_union": 36,
+        "interval_s": 0.9210094017907977
+      }
+    },
+    {
+      "case": "5a_Rotterdam_Prox_Unit_20261130_20_50_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 3450,
+      "wall_s": 0.009311281144618988,
+      "admission": null
+    },
+    {
+      "case": "5a_Rotterdam_Prox_Unit_20261130_20_100_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 6170,
+      "wall_s": 0.016164187341928482,
+      "admission": null
+    },
+    {
+      "case": "4_Utrecht_Prox_Unit_20261132_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 2193,
+      "wall_s": 0.0069626690819859505,
+      "admission": null
+    },
+    {
+      "case": "4_Utrecht_Unif_Unit_20261131_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 2336,
+      "wall_s": 0.00729582691565156,
+      "admission": null
+    },
+    {
+      "case": "4_Utrecht_Unif_Unit_20261132_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 2472,
+      "wall_s": 0.006824594922363758,
+      "admission": null
+    },
+    {
+      "case": "5a_Utrecht_Esc_Unit_20261130_20_10_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 469,
+      "wall_s": 0.0013137650676071644,
+      "admission": null
+    },
+    {
+      "case": "5a_Utrecht_Esc_Unit_20261130_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1346,
+      "wall_s": 0.003648878075182438,
+      "admission": null
+    },
+    {
+      "case": "5a_Utrecht_Esc_Unit_20261130_20_50_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 3136,
+      "wall_s": 0.008621660061180592,
+      "admission": null
+    },
+    {
+      "case": "5a_Utrecht_Esc_Unit_20261130_20_100_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 6621,
+      "wall_s": 0.02225089306011796,
+      "admission": null
+    },
+    {
+      "case": "5a_Utrecht_Esc_Unit_20261130_20_200_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 14062,
+      "wall_s": 0.04177068220451474,
+      "admission": null
+    },
+    {
+      "case": "5a_Utrecht_Prox_Unit_20261130_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 1634,
+      "wall_s": 0.004870209377259016,
+      "admission": null
+    },
+    {
+      "case": "5a_Utrecht_Prox_Unit_20261130_20_50_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 3587,
+      "wall_s": 0.013028257992118597,
+      "admission": {
+        "utc": "2026-12-01T06:26:48.639552+00:00",
+        "total_lwp": 298,
+        "runnable": 30,
+        "sampled_cpu_gt_5pct": 32,
+        "active_union": 34,
+        "interval_s": 0.8866547849029303
+      }
+    },
+    {
+      "case": "5a_Utrecht_Prox_Unit_20261130_20_100_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 8498,
+      "wall_s": 0.03241392923519015,
+      "admission": null
+    },
+    {
+      "case": "1_Winterswijk_Unif_Unit_20261130_20_25_0.5_None_None_None",
+      "all_walks": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "minimal_paths": {
+        "rows2": 0,
+        "rows3": 0,
+        "odd_possible": false,
+        "triangles": 0,
+        "triples_potential": 0
+      },
+      "states": 2604,
+      "wall_s": 0.007901362143456936,
+      "admission": null
+    }
+  ],
+  "elapsed_s": 284.92808368895203
+}

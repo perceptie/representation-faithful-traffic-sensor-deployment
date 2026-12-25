@@ -1,0 +1,43 @@
+{
+  "case": "5a_Amsterdam_Esc_Unit_20261130_20_10_0.5_None_None_None",
+  "mode": "cuts",
+  "kind": "screen",
+  "cap_s": 4.0,
+  "solve_start": 3001728.40430242,
+  "state": "hard_limit",
+  "result": {
+    "mwu": {
+      "dual_lb": 2.5,
+      "rounds": 10,
+      "seed_rows": 18,
+      "median_round_ms": 8.254391141235828,
+      "init_ms": 13.204506132751703,
+      "wall_s": 0.09559806063771248
+    },
+    "init_primal_s": 0.10677235526964068,
+    "root": [],
+    "master": [],
+    "cut_passes": [],
+    "misses": {
+      "fractional_queries": 0,
+      "positive_occurrence_discounts": 0,
+      "oracle_violated": 0,
+      "oracle_clear": 0,
+      "oracle_unknown": 0,
+      "additive_hit": 0,
+      "v2_pricing_miss_witness": 0,
+      "unperturbed_miss_witness": 0
+    },
+    "raw_exact": null,
+    "raw_lower": 2.5,
+    "strengthened_lower": null,
+    "exact_root_rational": null,
+    "upper": 10,
+    "lower": 2.5,
+    "status": "time_limit",
+    "wall_s": 0.21638782508671284,
+    "path_rows": 73,
+    "extra_by_family": {}
+  },
+  "observed_s": 4.0024180021137
+}

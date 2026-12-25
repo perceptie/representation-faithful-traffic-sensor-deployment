@@ -1,0 +1,18 @@
+\begin{table}[tbp]
+\tbl{Tests for preserving all original endpoint pairs under every deployment.}{%
+\footnotesize\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+Criterion & Literal identification & Explicit hub transfer $p\to h_a\to r$\\
+\midrule
+Perfect detection & Private SCC for $B$ & Connector using only $O(p)\cup O(r)$\\
+Shared outcome (II) & Private SCC for $B$ & Connector using only $O(p)\cup O(r)$\\
+Independent trials (I) & Unowned SCC only & Internal counts $\le\eta e_a$\\
+\bottomrule
+\end{tabular*}}
+\label{tab:rules}
+\begin{tabnote}
+\noindent Literal identification requires the same owner set $B$. An explicit hub retains both ports. Its charge in I is zero ($\eta=0$) or one encounter ($\eta=1$). Scores range over all nonnegative weights. To preserve every absolute length limit, use only zero-length arcs in each test.
+\end{tabnote}
+\end{table}

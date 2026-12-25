@@ -1,0 +1,28 @@
+\documentclass[suppldata]{interact}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\rmdefault}{ptm}
+\usepackage{amsmath,amssymb,graphicx}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Coverage under a fixed budget | Online supplementary material},pdfauthor={Zixi Wang and Weimin Wu}}
+\input{figure-style}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\brokenpenalty=10000
+\begin{document}
+\articletype{Online supplementary material}
+\title{How road network simplification affects the cost\\and coverage of traffic sensor deployments}
+\author{\name{Zixi Wang and Weimin Wu}}
+\maketitle
+\section*{Coverage under a fixed budget}
+For each budget $B$, we choose sites on the hub graph $Q$ and replay this plan $S_Q^B$ on the physical network $P$. Let $V_P(S_Q^B)$ denote the coverage attained on the roads and $\Phi_P(B)$ the maximum coverage attainable there. We measure the share lost through the choice of locations as
+\[
+   \frac{\Phi_P(B)-V_P(S_Q^B)}{\Phi_P(B)}.
+\]
+We repeat both optimizations with equal trip weights and with gravity weights that give shorter trips more weight.
+
+\figplate[!ht]{figS1_budgets}{(a) Differences in relative coverage loss (percentage points, gravity minus equal weights). Stacking separates close values. Both losses vanish in 30 cases. (b) Share of nominal half budgets with either loss above each threshold, grouped by full-coverage optima $z_Q$ and $z_P$. Few exceed 25\%.}{budget}
+
+\noindent Figure~\ref{fig:budget}(a) covers all 80 matched budgets. Relative loss is greater under gravity weights in 29 cases and under equal weights in 21. The four marked differences just above zero are smaller than 0.3 percentage points.
+
+Figure~\ref{fig:budget}(b) isolates the 60 nominal half budgets. Rounding puts $B/z_P$ between 40\% and 66.7\%, where $z_P$ and $z_Q$ are the minimum costs of full coverage on the two graphs. At a threshold of zero, 7 of the 27 inputs with equal costs and 29 of the 33 with higher hub costs lose coverage under at least one weighting. Table~B2 of the article reports the counts.
+\end{document}

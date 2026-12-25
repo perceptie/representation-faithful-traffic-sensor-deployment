@@ -1,0 +1,83 @@
+% Two registered overview/detail pairs. No graphic re-tracing of a road or a transfer.
+\board{339}
+\input{projection}
+\node[sheet] at (0,9) {(a)\enspace Physical plan on $Q$, \WideCost\ units};
+
+\node[sheet] at (250,9) {(b)\enspace Absorption plan on $P$, \NearCost\ units};
+
+\begin{scope}
+ \frameA\runA\overpass\arrowA
+ \draw[detail] (centerA) circle[radius=8.1bp];
+ \sourceMark{sA}\targetmark{tA}
+ \node at ($(sA)+(-8.6,0)$) {\glow{$s$}};
+ \node at ($(tA)+(13.4,1.8)$) {\glow{$t$}};
+ \node[font=\labfont\bfseries] at ($(centerA)+(-12,-8.8)$) {\glow{(c)}};
+ \compass{northA}\scaleA
+ \node[anchor=base west,font=\labfont\bfseries] at (5,26) {\glow{\LongKm\ km}};
+\end{scope}
+\begin{scope}
+ \frameB\runB\arrowB
+ \draw[detail] (centerB) circle[radius=7.45bp];
+ \sourceMark{sB}\targetmark{tB}
+ \node at ($(sB)+(8,-1.7)$) {\glow{$s$}};
+ \node at ($(tB)+(8,1.7)$) {\glow{$t$}};
+ \node[font=\labfont\bfseries] at ($(centerB)+(-12.5,-7.8)$) {\glow{(d)}};
+ \compass{northB}\scaleB
+ \node[anchor=base west,font=\labfont\bfseries] at (255,26) {\glow{\ShortKm\ km}};
+\end{scope}
+\node[sheet] at (0,155.8) {(c)\enspace Hub transfer at site \HubSite};
+\node[sheet] at (206.225,155.8) {(d)\enspace Site \AbsSite\ in cluster \ClusterID};
+\begin{scope}
+ \frameC
+ \draw[extent] (centerC) circle[radius=\footRadius bp];
+ \runC\arrowC
+ \draw[transfer] (pC)--(rC);
+ \draw[white,line width=1.05bp,-{Stealth[color=navy,fill=white,line width=.62bp,length=7bp,width=6.25bp]}] ($(pC)!.40!(rC)$)--($(pC)!.84!(rC)$);
+ \draw[rim] ($(pC)!.36!(rC)+(.84,-1.17)$)--(125.8,216.5)--(181.6,216.5);
+ \node[font=\labfont\bfseries,anchor=base] at (168.8,212.5) {\glow{\HubGap~m}};
+ \draw[rim] (tC)--(148.5,252.3);
+ \node at (154,252.5) {\glow{$t$}};
+ % Terminal is 4.55 bp from the exit. Preserve both centres and leave a gap.
+ \draw[fill=white,draw=navy,line width=.62bp] (tC) ++(0,-2.34)--++(2.34,2.34)--++(-2.34,2.34)--++(-2.34,-2.34)--cycle;
+ \handoff{pC}\handoff{rC}
+ \node at ($(pC)+(-9,-1.7)$) {\glow{$p$}};
+ \node at ($(rC)+(-7,6.9)$) {\glow{$r$}};
+ \scaleC
+\end{scope}
+\begin{scope}
+ \frameD
+ \begin{scope}\clip \mesh;\hullwash\end{scope}
+ \draw[white,dash pattern=on 2.1bp off 1.9bp,line width=.64bp] \mesh;
+ \runD\arrowD\ports
+ \draw[rim] ($(junction)+(4.5,5.6)$)--(344,254);
+ \draw[detail] (junction) circle[radius=6.55bp];
+ \filldraw[fill=navy,draw=white,line width=.7bp] (junction) circle[radius=1.55bp];
+ \begin{scope}
+  \clip (334,253) rectangle (402,303.5);
+  \fill[white] (334,253) rectangle (402,303.5);
+  \arms\microPath
+  \draw[lead,line width=.85bp,-{Stealth[length=3bp,width=3.1bp]}] ($(lostM)!.19!(joinM)$)--($(lostM)!.791!(joinM)$);
+  \filldraw[fill=navy,draw=white,line width=.75bp] (joinM) circle[radius=2.35bp];
+  \begin{scope}[shift={(lostM)}]\portat(0,0);\end{scope}
+  \node[font=\subfont,anchor=base west] at (341,264.8) {1261};
+  \node[font=\subfont,anchor=base west] at (369.6,292.8) {3481};
+  \node[font=\subfont\bfseries,anchor=base east] at (398.6,301.1) {\PortGap~m};
+ \end{scope}
+ \draw[navy,line width=.72bp] (334,253) rectangle (402,303.5);
+ \scaleD
+\end{scope}
+\draw[evade] (2,318.65)--(18,318.65);
+\node[anchor=west] at (23,318.65) {Evading route};
+\draw[transfer] (78,318.65)--(94,318.65);
+\node[anchor=west] at (99,318.65) {Model transfer};
+\draw[navy,dash pattern=on 1.95bp off 1.65bp,line width=.85bp] (164,318.65) circle[radius=4.2bp];
+\node[anchor=west] at (172,318.65) {20\,m radius};
+\portat(226,318.65);
+\node[anchor=west] at (234,318.65) {Absorbed port};
+\fill[lead] (296,314.3) rectangle (316,323);
+\draw[white,dash pattern=on 2.1bp off 1.9bp,line width=.68bp] (297,318.65)--(315,318.65);
+\node[anchor=west] at (321,318.65) {Junction group hull};
+\draw[rulegrey,line width=.42bp] (0,326.6)--(406.47,326.6);
+\node[font=\subfont,text=lead,anchor=base west] at (0,336.3) {2024 \textcopyright\ Samenwerkingsverband Beeldmateriaal / PDOK (CC BY 4.0)};
+\node[font=\subfont,text=lead,anchor=base east] at (406.47,336.3) {\textcopyright\ OpenStreetMap contributors / ODbL 1.0};
+\finishboard

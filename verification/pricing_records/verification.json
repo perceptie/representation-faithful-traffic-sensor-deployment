@@ -1,0 +1,54 @@
+{
+  "random_single_od": 32,
+  "exact_pricing_checks": 256,
+  "random_valid_cut_binary_evaluations": 0,
+  "targeted_cut_binary_evaluations": {
+    "odd": 11,
+    "clique": 5,
+    "three_row": 45
+  },
+  "triangle_single_OD_two_ports": {
+    "LP": "3/2",
+    "IP": 2
+  },
+  "triangle_multi_OD_one_port": {
+    "LP": "3/2",
+    "IP": 2
+  },
+  "double_count_counterexample": true,
+  "hub_price": [
+    [
+      2,
+      1,
+      2
+    ],
+    [
+      4,
+      1,
+      4
+    ],
+    [
+      8,
+      1,
+      8
+    ]
+  ],
+  "multi_od_unbounded": [
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      5,
+      3,
+      10
+    ],
+    [
+      9,
+      3,
+      18
+    ]
+  ],
+  "wall_s": 0.11855032434687018
+}

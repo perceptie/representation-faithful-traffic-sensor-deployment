@@ -1,0 +1,89 @@
+{
+  "case": "4_Utrecht_Prox_Unit_20261132_20_25_0.5_None_None_None",
+  "mode": "cuts",
+  "kind": "screen",
+  "cap_s": 4.0,
+  "solve_start": 3001598.535021578,
+  "state": "hard_limit",
+  "result": {
+    "mwu": {
+      "dual_lb": 3.0,
+      "rounds": 10,
+      "seed_rows": 30,
+      "median_round_ms": 1.2192977592349052,
+      "init_ms": 7.550291251391172,
+      "wall_s": 0.01875600963830948
+    },
+    "init_primal_s": 0.3458243999630213,
+    "root": [],
+    "master": [
+      {
+        "build_s": 0.04102982301265001,
+        "write_mps_s": 0.0355568821541965,
+        "read_solution_s": 0.0029503158293664455,
+        "launch_s": 0.0008732606656849384,
+        "wait_s": 0.11936433101072907,
+        "wall_s": 0.20405672024935484,
+        "nodes": 0.0,
+        "simplex_iterations": 833.0,
+        "cbc_wall_s": null,
+        "cbc_cpu_s": 0.1,
+        "integer": true,
+        "cols": 1839,
+        "optimal": true
+      },
+      {
+        "build_s": 0.05208301031962037,
+        "write_mps_s": 0.039783394895493984,
+        "read_solution_s": 0.003197306767106056,
+        "launch_s": 0.0008288430981338024,
+        "wait_s": 0.45066427113488317,
+        "wall_s": 0.552275497931987,
+        "nodes": 0.0,
+        "simplex_iterations": 375.0,
+        "cbc_wall_s": null,
+        "cbc_cpu_s": 0.43,
+        "integer": true,
+        "cols": 2011,
+        "optimal": true
+      },
+      {
+        "build_s": 0.1638376726768911,
+        "write_mps_s": 0.03178390767425299,
+        "read_solution_s": 0.003917521797120571,
+        "launch_s": 0.0007181311957538128,
+        "wait_s": 0.3578079999424517,
+        "wall_s": 0.563519787043333,
+        "nodes": 0.0,
+        "simplex_iterations": 25.0,
+        "cbc_wall_s": null,
+        "cbc_cpu_s": 0.34,
+        "integer": true,
+        "cols": 2056,
+        "optimal": true
+      }
+    ],
+    "cut_passes": [],
+    "misses": {
+      "fractional_queries": 0,
+      "positive_occurrence_discounts": 0,
+      "oracle_violated": 0,
+      "oracle_clear": 0,
+      "oracle_unknown": 0,
+      "additive_hit": 0,
+      "v2_pricing_miss_witness": 0,
+      "unperturbed_miss_witness": 0
+    },
+    "raw_exact": null,
+    "raw_lower": 3.0,
+    "strengthened_lower": null,
+    "exact_root_rational": null,
+    "upper": 48,
+    "lower": 28,
+    "status": "time_limit",
+    "wall_s": 3.2457430977374315,
+    "path_rows": 206,
+    "extra_by_family": {}
+  },
+  "observed_s": 4.035601558163762
+}
